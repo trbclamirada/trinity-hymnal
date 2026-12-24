@@ -2,6 +2,7 @@
 import '../style.css'
 import icon from '../icon.png'
 import { BOOKS } from '../lib/books.js'
+import { PRIVATE } from '../lib/root.js'
 const { title, book, wide } = Astro.props
 ---
 <!doctype html>
@@ -27,7 +28,7 @@ const { title, book, wide } = Astro.props
 </head>
 <body style={book && `--accent-l:${book.accent};--accent-d:${book.dark}`} data-book={book?.id}>
   <header class="top">
-    <nav aria-label="Hymnals">{BOOKS.map((b) => <a href={`/${b.id}/`} aria-current={b.id === book?.id ? 'true' : undefined}>{b.title}</a>)}</nav>
+    <nav aria-label="Hymnals">{BOOKS.map((b) => <a href={`/${b.id}/`} aria-current={b.id === book?.id ? 'true' : undefined}>{b.title}</a>)}{PRIVATE && <b style="align-self:center">Private copy</b>}</nav>
     <div class="icons"><button id="theme" type="button" aria-label="Switch between light and dark" title="Light or dark" onclick="toggleTheme()"></button><button id="find" type="button">Search <kbd>/</kbd></button></div>
   </header>
   <main class={wide ? 'wide' : ''}><slot /></main>

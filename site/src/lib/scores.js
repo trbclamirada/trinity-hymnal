@@ -3,13 +3,12 @@
 // this book's words fitted under the melody and moved to this book's key. The page plays them with
 // pulpweaver4-music-player. SCORES=none (or a comma list like trinity-baptist/3) in the environment limits which.
 import fs from 'node:fs'
-import path from 'node:path'
 import { readMusicXml, tuneToAbc, engraveAbc } from 'pulpweaver4-music'
 import { toHtml } from 'hast-util-to-html'
 import { moved } from 'pulpweaver4-music-player'
 import { pageOptions } from './engraving.js'
+import { ROOT } from './root.js'
 
-const ROOT = path.resolve(process.cwd(), '..')
 const ONLY = process.env.SCORES ? new Set(process.env.SCORES.split(',')) : null
 const on = (book, slug) => !ONLY || ONLY.has(`${book}/${slug}`)
 const read = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d)

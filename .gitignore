@@ -2,3 +2,5 @@ node_modules/
 dist/
 .astro/
 .wrangler/
+# Every hymn, copyrighted ones too, and their build: never commit it (private_export.py in the workshop project writes it)
+/private/

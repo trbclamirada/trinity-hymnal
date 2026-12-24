@@ -14,5 +14,9 @@ npm run dev       # or: npm run build && npm run preview
 npm run deploy    # build and publish to Cloudflare (the church's account)
 ```
 
+`npm run dev:private`, `build:private` and `preview:private` (port 4330) show `private/data/` instead of `data/`: every hymn, with the page
+scans, for checking on one computer. The workshop's `private_export.py` writes it. All of `private/` is ignored by git, its build goes to
+`private/dist` rather than the `dist` that is deployed (`--ignore-lock` lets them run beside the public ones), and a pre-push hook which that script installs refuses a push with any of it.
+
 To publish on every push instead: Cloudflare → Workers & Pages → trbc-hymnal → Settings → Build → Connect this repository, with root
 directory `site`, build command `npm run build` and deploy command `npx wrangler deploy`. (Deploy once by hand first, so the Worker exists.)

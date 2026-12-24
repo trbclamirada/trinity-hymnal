@@ -2,13 +2,15 @@
 import Base from '../layouts/Base.astro'
 import Offline from '../layouts/Offline.astro'
 import { BOOKS, load } from '../lib/books.js'
+import { PRIVATE } from '../lib/root.js'
 ---
 <Base title="Trinity Hymnal · Trinity Reformed Baptist Church">
   <h1>Hymnal</h1>
-  <p class="quiet">Public-domain hymns and psalms from the hymnal sung at <a href="https://trbclamirada.org/">Trinity Reformed Baptist Church</a> in La Mirada, California.</p>
+  {PRIVATE ? <p class="quiet">Every hymn, with copyrighted words and page scans, for checking on this computer only. Not for publishing.</p>
+  : <p class="quiet">Public-domain hymns and psalms from the hymnal sung at <a href="https://trbclamirada.org/">Trinity Reformed Baptist Church</a> in La Mirada, California.</p>}
   <ul class="shelf">{BOOKS.map((b) => <li><a href={`/${b.id}/`} style={`--c:${b.accent}`}><strong>{b.title}</strong><span>{b.edition}</span><span>{load(b.id).hymns.length} hymns</span></a></li>)}</ul>
   <p class="quiet">Type a number anywhere to go to that hymn, or press <kbd>/</kbd> to search every word.</p>
   <Offline />
-  <p class="small">Songs that are or may be under copyright are only named: the search finds them by number or title, but their words and music are not here. This site is not connected with the book's publisher.</p>
+  {!PRIVATE && <p class="small">Songs that are or may be under copyright are only named: the search finds them by number or title, but their words and music are not here. This site is not connected with the book's publisher.</p>}
   <p class="small">The music is engraved from openly licensed notation, credited under each tune: <a href="http://hymntime.com/tch/">the Cyber Hymnal™</a>, <a href="https://ccel.org/cceh/">the Christian Classics Ethereal Hymnary</a>, <a href="https://hymnshare.org/">HymnShare</a>, <a href="https://openhymnal.org/">the Open Hymnal Project</a> and <a href="https://commontune.org/">Common Tune</a>. Its harmony may differ from the book's.</p>
 </Base>

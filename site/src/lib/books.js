@@ -1,7 +1,6 @@
 // Every hymnal is data/<id>/hymns.json. To add one, produce that file and add a line here.
 import fs from 'node:fs'
-import path from 'node:path'
-const ROOT = path.resolve(process.cwd(), '..')
+import { ROOT } from './root.js'
 export const BOOKS = [
   { id: 'trinity-baptist', title: 'Trinity Hymnal', edition: 'Baptist Edition, 1995', accent: '#1f3f7a', dark: '#9db8ee' },
   { id: 'hymns-of-grace', title: 'Hymns of Grace', edition: '2015, selected pages', accent: '#6d2436', dark: '#e3a3b1' },

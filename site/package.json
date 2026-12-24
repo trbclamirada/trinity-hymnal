@@ -6,6 +6,9 @@
   "dev": "astro dev",
   "build": "astro build",
   "preview": "astro preview",
+  "dev:private": "HYMNAL_PRIVATE=1 astro dev --ignore-lock",
+  "build:private": "HYMNAL_PRIVATE=1 astro build",
+  "preview:private": "HYMNAL_PRIVATE=1 astro preview --ignore-lock",
   "deploy": "astro build && npx wrangler deploy"
  },
  "dependencies": {
