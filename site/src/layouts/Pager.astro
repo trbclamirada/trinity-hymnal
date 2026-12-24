@@ -1,36 +1,96 @@
 ---
-// A long index as one section at a time, picked from the list beside it (above it on a phone). Give it groups with an id,
+// A long index: every section, or one at a time, picked from the list beside it (not on a phone) or from the bar above it, a
+// box to search the sections, between previous and next. Give it groups with an id,
 // a head and optionally `under` (a heading the list shows before the first of them); the slot holds one <section id> each.
 const { groups, short } = Astro.props
 ---
 <div class="split">
   <nav class:list={['jump', { short }]} aria-label="Sections">
     <button type="button" class="all" aria-pressed="false" hidden>Show all</button>
-    {groups.map((g, i) => <>{g.under && g.under !== groups[i - 1]?.under && <b>{g.under}</b>}<a href={`#${g.id}`}>{g.head}</a></>)}
+    {groups.map((g, i) => <>{g.under && g.under !== groups[i - 1]?.under && <b>{g.under}</b>}<a href={`#${g.id}`} data-under={g.under || undefined}>{g.head}</a></>)}
   </nav>
-  <div class="pages"><slot /></div>
+  <div class="pages">
+    <div class="turn" hidden>
+      <a rel="prev"><span aria-hidden="true">←</span> <span class="word">Previous</span></a>
+      <input type="text" aria-label="Section" placeholder="All sections" autocomplete="off" spellcheck="false" inputmode={short ? 'none' : undefined} />
+      <a rel="next"><span class="word">Next</span> <span aria-hidden="true">→</span></a>
+    </div>
+    <slot />
+  </div>
 </div>
 <script is:inline>
   {
     const nav = document.querySelector('.split > .jump'), secs = [...document.querySelectorAll('.pages > section')], links = [...nav.querySelectorAll('a')], all = nav.querySelector('.all')
-    const key = 'section:' + location.pathname
-    let every = false
+    const split = nav.parentElement, bar = split.querySelector('.turn'), box = bar.querySelector('input'), prev = bar.querySelector('[rel=prev]'), next = bar.querySelector('[rel=next]')
+    const key = 'only:' + location.pathname
+    let every = true, cur, held = -1
+    // Previous or next: a link to that section, or a dead one at either end
+    const aim = (a, word, to) => {
+      if (to) { a.href = to.hash; a.title = to.textContent; a.setAttribute('aria-label', `${word}: ${to.textContent}`); a.removeAttribute('aria-disabled') }
+      else { a.removeAttribute('href'); a.removeAttribute('title'); a.setAttribute('aria-label', word); a.setAttribute('aria-disabled', 'true') }
+    }
+    const turns = () => { const i = links.findIndex((a) => a.hash === '#' + cur.id); aim(prev, 'Previous', links[i - 1]); aim(next, 'Next', links[i + 1]); return i }
     const show = (sec) => {
+      cur = sec
+      const i = turns()
+      box.value = box.dataset.now = every ? '' : links[i]?.textContent || ''
       for (const s of secs) s.hidden = !every && s !== sec
       for (const a of links) if (!every && a.hash === '#' + sec.id) { a.setAttribute('aria-current', 'true'); const n = nav.getBoundingClientRect(), r = a.getBoundingClientRect(); if (r.top < n.top || r.bottom > n.bottom) nav.scrollTop += r.top - n.top - n.height / 3; if (r.left < n.left || r.right > n.right) nav.scrollLeft += r.left - n.left - 16 } else a.removeAttribute('aria-current')
       all.setAttribute('aria-pressed', every)
-      if (sec) try { sessionStorage[key] = sec.id } catch {}
+      try { sessionStorage[key] = every ? '' : sec.id } catch {}
     }
     const target = () => document.getElementById(decodeURIComponent(location.hash.slice(1)))
-    const follow = () => { const t = target(), sec = t?.closest('.pages > section'); if (!sec) return false; show(sec); if (t !== sec || every) t.scrollIntoView(); else scrollTo(0, 0); return true }
+    // Turning to a section keeps the bar where it is on the screen, so that next can be pressed again and again
+    const top = () => { const y = split.getBoundingClientRect().top + scrollY; if (scrollY > y) scrollTo(0, y) }
+    const follow = (turn) => { const t = target(), sec = t?.closest('.pages > section'); if (!sec) return false; show(sec); if (t !== sec || every) { t.scrollIntoView(); held = scrollY } else if (turn) top(); else scrollTo(0, 0); return true }
+    // While all are shown, previous and next go from the section being read. After a turn that is the one turned to, even if the page ends before it reaches the top
+    const spy = () => {
+      if (!every || Math.abs(scrollY - held) < 2) return
+      held = -1
+      const now = secs.filter((s) => s.getBoundingClientRect().top < 90).at(-1) || secs[0]
+      if (now !== cur) { cur = now; turns() }
+    }
     if (secs.length > 1) {
-      all.hidden = false
-      all.addEventListener('click', () => { every = !every; show(secs.find((s) => !s.hidden) || secs[0]) })
-      addEventListener('hashchange', follow)
-      for (const a of links) a.addEventListener('click', () => { if (a.hash === location.hash) follow() })
+      all.hidden = bar.hidden = false; split.classList.add('ready')
+      all.addEventListener('click', () => { every = !every; held = -1; show(cur); if (every) spy(); else top() })
+      addEventListener('hashchange', () => follow(true))
+      for (const a of links) a.addEventListener('click', () => { if (a.hash === location.hash) follow(true) })
       let last; try { last = sessionStorage[key] } catch {}
-      if (!follow()) show(secs.find((s) => s.id === last) || secs.find((s) => s.querySelectorAll('li, dt').length > 1) || secs[0])
-      addEventListener('load', () => { if (location.hash) follow() })
+      const only = last && secs.find((s) => s.id === last)
+      every = !only
+      if (!follow()) show(only || secs[0])
+      addEventListener('scroll', spy, { passive: true })
+      // Coming back from a hymn, the browser returns to the place left
+      addEventListener('load', () => { if (location.hash && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') follow() })
+    }
+  }
+</script>
+<script>
+  import { combobox } from '../lib/dropdown.js'
+  const nav = document.querySelector('.split.ready > .jump'), box = document.querySelector<HTMLInputElement>('.turn input')!
+  if (nav) {
+    const all = nav.querySelector<HTMLButtonElement>('.all')!, every = () => all.getAttribute('aria-pressed') === 'true'
+    const plain = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase()
+    let group = ''
+    const secs = [...nav.querySelectorAll<HTMLElement>('b, a')].flatMap((x) => {
+      if (x.tagName === 'B') { group = x.textContent!; return [] }
+      // The heading above a section belongs to it only while the section's own `under` says so
+      return [{ a: x as HTMLAnchorElement, label: x.textContent!, group: x.dataset.under ? group : '' }]
+    })
+    combobox(box, (typed: string) => {
+      const words = plain(typed).split(/\s+/).filter(Boolean)
+      const out = secs.filter((s) => { const t = plain(`${s.group} ${s.label}`); return words.every((w) => t.includes(w)) }).map((s) => ({
+        label: s.label, group: s.group, on: !every() && s.a.getAttribute('aria-current') === 'true',
+        pick: () => { if (every()) all.click(); s.a.click(); box.value = box.dataset.now!; box.blur() },
+      }))
+      if (!words.length) return [{ label: 'All sections', group: '', on: every(), pick: () => { if (!every()) all.click(); box.blur() } }, ...out]
+      return out.length ? out : [{ label: 'No section matches', group: '', on: false, stay: true, pick: () => {} }]
+    }, () => { box.value = box.dataset.now! }, true)
+    // On a touch screen the box empties for typing, with the section as its hint: selected text there gets handles that cover the list
+    if (matchMedia('(pointer: coarse)').matches) {
+      const hint = box.placeholder
+      box.addEventListener('focus', () => { box.placeholder = box.dataset.now || hint; box.value = '' })
+      box.addEventListener('blur', () => { box.placeholder = hint; box.value = box.dataset.now! })
     }
   }
 </script>
