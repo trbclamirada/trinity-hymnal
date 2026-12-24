@@ -1,13 +1,14 @@
 // A hymn as slides: a title, then each verse as words or as engraved music. Runs in the browser. One design,
 // 1280 x 720 px, draws the thumbnails, the show, the presenter's previews and the PowerPoint.
 // A deck is what src/lib/deck.js gives for a hymn; a look is { font, bg, name, verse, count, italic }; `italic` is for refrains, on slides of words.
+import { halves } from '../phrases.js'
 export const W = 1280, H = 720, WIDE = 1120
 const BODY = 600, LEAD = 1.35, MAX = 60, WHOLE = 44, MIN = 34
 export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '000000', ink: 'F2F3F6' } }
 const cqw = (px) => `${(px / W) * 100}cqw`
 export const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e }
 
-// --- Words: the largest size at which every slide fits, wrapping long lines
+// --- Words: the largest size at which every slide fits, with whole lines if they needn't be small for it, or else the long ones broken where a phrase ends
 const pen = document.createElement('canvas').getContext('2d')
 /** The reader's font: `css` for the page, `file` for PowerPoint. None chosen: the site's serif, and Georgia, which every Windows and Mac machine has. */
 export const fontOf = (name) => (name ? { css: `"${name.replace(/["\\;{}<>]/g, '')}", Georgia, serif`, file: name } : { css: getComputedStyle(document.documentElement).getPropertyValue('--serif'), file: 'Georgia' })
@@ -22,18 +23,25 @@ function rows(line, size, font, wide = WIDE) {
   return n
 }
 const whole = (lines, size, font) => fonts(font).every((f) => lines.every((l) => rows(l, size, f) === 1))
-const fits = (lines, size, font) => fonts(font).every((f) => lines.reduce((n, l) => n + rows(l, size, f), 0) * size * LEAD <= BODY)
-/** For a phone: the largest px size at which every slide of words fits `w` x `h`, lines unbroken; if that is under 18, up to 22 with them broken. */
-export function fill(slides, w, h, font) {
-  const all = slides.filter((s) => s.kind === 'words'), f = fontOf(font).css
-  const ok = (size, whole) => all.every((s) => { const n = s.lines.map((l) => rows(l, size, f, w)); return s.lines.every((l, i) => (whole ? n[i] === 1 && width(l, size, f) <= w : true)) && n.reduce((a, b) => a + b, 0) * size * LEAD <= h })
-  const best = (from, whole) => { let size = from; while (size > 10 && !ok(size, whole)) size--; return size }
-  const one = best(96, true)
-  return one >= 18 ? one : Math.max(one, best(22, false))
+const broken = new Map()
+/** Learns where a hymn's lines break: a line's place shows better beside the same line of the other verses. */
+function learn({ stanzas, refrain }) { for (const s of [stanzas, refrain?.length ? [refrain] : []]) halves(s).forEach((h, v) => h.forEach((x, i) => broken.set(s[v][i], x))) }
+/** The lines as they are set at a size: those too long are broken, and if that is most of them, so are the others nearly as long. */
+function laid(lines, size, faces, wide = WIDE) {
+  const over = (l) => faces.some((f) => rows(l, size, f, wide) > 1 || width(l, size, f) > wide)
+  const split = (l) => { if (!broken.has(l)) broken.set(l, halves([[l]])[0][0]); return broken.get(l) }
+  const cut = (l) => { const x = over(l) ? split(l) : [l]; return x.length > 1 ? x.flatMap(cut) : x }
+  const long = lines.filter(over), near = long.length * 2 > lines.length ? (0.75 * long.reduce((n, l) => n + l.length, 0)) / long.length : Infinity
+  return lines.flatMap((l) => (l.length >= near ? split(l).flatMap(cut) : cut(l)))
 }
-function halve(line) {
-  const mid = line.length / 2, at = [...line.matchAll(/[.;:!?,]?\s+/g)].map((m) => [Math.abs(m.index - mid) - (m[0].trim() ? 25 : 0), m.index + m[0].length]).sort((a, b) => a[0] - b[0])[0]
-  return at ? [line.slice(0, at[1]).trim(), line.slice(at[1]).trim()] : null
+const fits = (lines, size, font) => { const set = laid(lines, size, fonts(font)); return fonts(font).every((f) => set.reduce((n, l) => n + rows(l, size, f), 0) * size * LEAD <= BODY) }
+/** For a phone: the largest px size at which every slide of words fits `w` x `h`, lines unbroken; if that is under 18, up to 22 with them broken. Gives { px, lines }, `lines` being what gives a slide's lines at that size. */
+export function fill(slides, w, h, font) {
+  const all = slides.filter((s) => s.kind === 'words'), f = fontOf(font).css, lines = (s, size) => laid(s.sung, size, [f], w)
+  const ok = (size, whole) => all.every((s) => { const x = whole ? s.sung : lines(s, size); return (!whole || x.every((l) => width(l, size, f) <= w)) && x.reduce((n, l) => n + rows(l, size, f, w), 0) * size * LEAD <= h })
+  const best = (from, whole) => { let size = from; while (size > 10 && !ok(size, whole)) size--; return size }
+  const one = best(96, true), px = one >= 18 ? one : Math.max(one, best(22, false))
+  return { px, lines: (s) => lines(s, px) }
 }
 function chunks(lines, font) {
   const n = lines.length, k = n <= 6 ? 1 : Math.ceil(n / 5), per = Math.ceil(n / k)
@@ -42,7 +50,7 @@ function chunks(lines, font) {
 function shrink(lines, font) {
   if (fits(lines, MIN, font)) return [lines]
   if (lines.length > 1) { const m = Math.ceil(lines.length / 2); return [lines.slice(0, m), lines.slice(m)].flatMap((x) => shrink(x, font)) }
-  const h = halve(lines[0]); return h ? h.flatMap((l) => shrink([l], font)) : [lines]
+  const h = halves([lines])[0][0]; return h.length > 1 ? h.flatMap((l) => shrink([l], font)) : [lines]
 }
 
 // --- Music: one verse at a time, two systems a slide, with bigger words than on the page
@@ -99,6 +107,7 @@ export async function build(deck, o) {
 }
 async function make(deck, o) {
   const set = deck.settings[o.tune], slides = [], warnings = new Set()
+  if (o.mode !== 'music') learn(set)
   const last = o.verses.at(-1), label = (v) => (set.stanzas.length > 1 ? `Verse ${v + 1}` : '')
   slides.push({ kind: 'title', credits: [set.tune, ...set.credits, ...deck.copyright, ...(o.mode === 'music' ? [set.source] : [])].filter(Boolean) })
   for (const v of o.verses) {
@@ -113,9 +122,10 @@ async function make(deck, o) {
       if (amenAfter(set, v, o.amen && v === last) === 'add') slides.at(-1).lines.push('Amen.')
     }
   }
-  const words = slides.filter((s) => s.kind === 'words'), music = slides.filter((s) => s.kind === 'music')
-  let size = MAX; while (size > MIN && !words.every((s) => fits(s.lines, size, o.font) && (size <= WHOLE || whole(s.lines, size, o.font)))) size -= 2
-  for (const s of words) { s.size = size; while (s.size > 20 && !fits(s.lines, s.size, o.font)) s.size -= 2 }
+  const words = slides.filter((s) => s.kind === 'words' && (s.sung = s.lines)), music = slides.filter((s) => s.kind === 'music')
+  const largest = (from, to, ok) => { let n = from; while (n > to && !ok(n)) n -= 2; return n }, fit = (n) => words.every((s) => fits(s.lines, n, o.font)), one = (n) => fit(n) && words.every((s) => whole(s.lines, n, o.font))
+  let size = largest(MAX, WHOLE, one); if (!one(size)) size = largest(MAX, MIN, fit)
+  for (const s of words) { s.size = size; while (s.size > 20 && !fits(s.lines, s.size, o.font)) s.size -= 2; s.lines = laid(s.sung, s.size, fonts(o.font)) }
   const GAP = 14
   const scale = Math.min(...music.map((s) => Math.min((W - 60) / Math.max(...s.systems.map((y) => y.width)), (H - 70 - GAP) / s.systems.reduce((n, y) => n + y.height, 0))))
   for (const s of music) {
@@ -137,7 +147,7 @@ export function draw(deck, slides, i, look, px) {
     no.style.fontSize = cqw(72); name.style.fontSize = cqw(titleSize(deck, look.font)); box.append(no, name)
     s.credits.forEach((c, n) => { const p = el('p', { textContent: c }); p.style.cssText = `font-size:${cqw(20)};opacity:.75;${n ? '' : `margin-top:${cqw(36)}`}`; box.append(p) })
   } else if (s.kind === 'words') {
-    for (const l of s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${px ? `${px}px` : cqw(s.size)};${s.refrain && look.italic ? 'font-style:italic' : ''}`; box.append(p) }
+    for (const l of px ? px.lines(s) : s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${px ? `${px.px}px` : cqw(s.size)};${s.refrain && look.italic ? 'font-style:italic' : ''}`; box.append(p) }
   } else for (const b of s.boxes) {
     const d = el('div', { innerHTML: b.svg })
     d.style.cssText = `position:absolute;left:${cqw(b.x)};top:${cqw(b.y)};width:${cqw(b.w)}`
