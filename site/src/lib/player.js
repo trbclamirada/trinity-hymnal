@@ -22,9 +22,9 @@ const headsIn = (el) => [...el.querySelectorAll('.note[data-onset]')].map((x) =>
 
 function setup(fig, deck) {
   const $ = (q) => fig.querySelector(q), set = deck?.settings[+fig.dataset.tune]
-  const go = $('.go'), where = $('.where'), verses = $('.verses'), parts = $('.parts'), bpm = $('.bpm input'), reset = $('.bpm .reset'), key = $('.key'), capo = $('.capo')
+  const go = $('.go'), where = $('.where'), verses = $('.verses'), parts = $('.parts'), bpm = $('.bpm input'), reset = $('.reset'), key = $('.key'), capo = $('.capo')
   let timing = JSON.parse($('.timing').textContent), shift = 0, chords = [], run = 0
-  const written = JSON.parse(fig.dataset.key || 'null')
+  const allVerses = verses.options[verses.options.length - 1].value, written = JSON.parse(fig.dataset.key || 'null')
 
   // --- The parts: a press silences one, a double press leaves only that one
   const names = timing.voices.length === 4 ? voiceNames(4) : timing.voices, on = names.map(() => true)
@@ -35,15 +35,15 @@ function setup(fig, deck) {
     b.addEventListener('dblclick', () => { const only = !on.some((x, j) => x && j !== i) && on[i]; on.forEach((_, j) => { on[j] = only || j === i }); mix() })
     parts.append(b)
   })
-  const mix = () => on.forEach((x, i) => { p.setVoice(i, x); parts.children[i].setAttribute('aria-pressed', x) })
+  const mix = () => { on.forEach((x, i) => { p.setVoice(i, x); parts.children[i].setAttribute('aria-pressed', x) }); changed() }
 
   // --- The tempo, counted in the tune's own beat
   const unit = timing.halfBeat ? 2 : 1, own = Math.round(timing.quarterBpm / unit)
   let tempo = own
-  const pace = () => { p.setRate(tempo === own ? 1 : (tempo * unit) / p.bpm); bpm.value = tempo; reset.hidden = tempo === own }
+  const pace = () => { p.setRate(tempo === own ? 1 : (tempo * unit) / p.bpm); bpm.value = tempo; changed() }
   const setTempo = (n) => { tempo = Math.max(MIN_BPM, Math.min(MAX_BPM, Math.round(n) || own)); pace() }
   bpm.min = MIN_BPM; bpm.max = MAX_BPM
-  bpm.addEventListener('change', () => setTempo(+bpm.value)); reset.addEventListener('click', () => { setTempo(own); bpm.focus() })
+  bpm.addEventListener('change', () => setTempo(+bpm.value))
   $('.slower').addEventListener('click', () => setTempo(tempo - 4)); $('.faster').addEventListener('click', () => setTempo(tempo + 4))
 
   // --- Playing
@@ -63,7 +63,8 @@ function setup(fig, deck) {
     const heads = headsIn(fig), k = keyNow(), was = capo.value
     chords = chordsOf(heads, beats(set?.abc, heads))
     const best = suggestedCapo(chords.map((c) => c.chord))?.capo, shapes = (n) => { if (!k) return ''; const [tonic, mode] = keyName(moved(k, -n)).split(' '); return ` (${tonic}${mode === 'minor' ? 'm' : ''} shapes)` }
-    capo.replaceChildren(new Option('Hidden', ''), new Option('No capo', '0'), ...[1, 2, 3, 4, 5, 6, 7].map((n) => new Option(`Capo ${n}${shapes(n)}${n === best ? ' ★ easiest' : ''}`, n)))
+    capo.replaceChildren(new Option('Hidden', ''), new Option('No capo', '0'), ...[1, 2, 3, 4, 5, 6, 7].map((n) => new Option(`Capo ${n}${shapes(n)}`, n)))
+    if (best) capo.options[best + 1].dataset.note = '★ easiest'
     capo.value = was; capo.dispatchEvent(new Event('relabel'))
   }
   function drawChords() {
@@ -81,11 +82,11 @@ function setup(fig, deck) {
       }
     }
   }
-  capo.addEventListener('change', drawChords)
+  capo.addEventListener('change', () => { drawChords(); changed() })
 
   // --- Another key: engraved again, going on from the same place
   if (key) key.addEventListener('change', async () => {
-    const me = ++run, to = +key.value
+    const me = ++run, to = +key.value; changed()
     where.textContent = 'Engraving…'
     try {
       const [{ engraveAbc }, { toHtml }] = await Promise.all([import('pulpweaver4-music'), import('hast-util-to-html')])
@@ -94,11 +95,16 @@ function setup(fig, deck) {
       const now = e.systems.map((s) => { const d = document.createElement('div'); d.className = 'music-system'; d.innerHTML = toHtml(s.svg); return d })
       old[0].before(...now); old.forEach((x) => x.remove())
       timing = e.timing; shift = to; remake(at, playing); findChords(); drawChords()
-    } catch (err) { if (me !== run) return; console.error(err); key.value = shift; key.dispatchEvent(new Event('relabel')); where.textContent = `Could not change the key: ${err.message}` }
+    } catch (err) { if (me !== run) return; console.error(err); key.value = shift; key.dispatchEvent(new Event('relabel')); changed(); where.textContent = `Could not change the key: ${err.message}` }
   })
 
-  findChords(); mix(); pace()
+  // --- Everything as the hymn has it. The button stays in its place, and can be pressed once something differs
+  const choose = (select, value) => { if (select && select.value !== value) { select.value = value; select.dispatchEvent(new Event('change')) } }
+  const changed = () => { reset.disabled = on.every(Boolean) && tempo === own && verses.value === allVerses && (!key || key.value === '0') && capo.value === '' }
+  reset.addEventListener('click', () => { on.fill(true); mix(); setTempo(own); choose(verses, allVerses); choose(capo, ''); choose(key, '0') })
+
   for (const x of fig.querySelectorAll('.dock :disabled:not(.asslides), .mix :disabled')) x.disabled = false
+  findChords(); mix(); pace()
 }
 
 export function setupScores() {

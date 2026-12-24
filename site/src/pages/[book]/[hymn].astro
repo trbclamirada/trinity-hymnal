@@ -41,8 +41,9 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
       {players.map((p, i) => <div id={`p-tune${i}`} role={players.length > 1 ? 'tabpanel' : undefined} aria-labelledby={players.length > 1 ? `t-tune${i}` : undefined} hidden={i > 0}>{p.score ? <figure class="score" data-tune={p.i} data-key={JSON.stringify(p.score.key)}>
         <div class="mix small">
           <span class="parts" role="group" aria-label="Parts"></span>
-          <span class="bpm" role="group" aria-label="Tempo"><button type="button" class="slower" aria-label="Slower" disabled>−</button><label><input type="number" inputmode="numeric" disabled /> BPM</label><button type="button" class="faster" aria-label="Faster" disabled>+</button><button type="button" class="reset" title="Back to the usual tempo" aria-label="Back to the usual tempo" hidden>↺</button></span>
+          <span class="bpm" role="group" aria-label="Tempo"><button type="button" class="slower" aria-label="Slower" disabled>−</button><label><input type="number" inputmode="numeric" disabled /> BPM</label><button type="button" class="faster" aria-label="Faster" disabled>+</button></span>
           {deck?.settings[p.i].abc && <label>Key <select class="key" disabled>{[...SHIFTS].reverse().map((n) => <option value={n} selected={n === 0}>{shiftLabel(p.score.key || undefined, n)}</option>)}</select></label>}
+          <button type="button" class="reset" title="Every part, and this hymn's own tempo, key and verses, without chords" disabled>Reset</button>
           <label>Chords and capo <select class="capo" disabled><option value="">Hidden</option></select></label>
         </div>
         <div class="dock"><button type="button" class="go" disabled>Play</button>{deck && <button type="button" class="asslides" data-tune={p.i} data-mode="music" disabled title="Show the notes and words as slides, from the first verse">Quick Slides</button>}<span class="where small" aria-live="polite"></span>

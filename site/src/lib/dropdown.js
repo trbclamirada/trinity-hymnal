@@ -49,7 +49,7 @@ export function dropdown(select) {
   const say = () => { label.textContent = select.selectedOptions[0]?.textContent || ''; if (named) b.setAttribute('aria-label', `${named}: ${label.textContent}`) }
   if (select.isConnected) select.before(box); box.append(b, select); select.hidden = true; say()
   const set = (i) => { if (i === select.selectedIndex) return; select.selectedIndex = i; say(); select.dispatchEvent(new Event('change', { bubbles: true })) }
-  const m = menu(box, b, () => [...select.options].map((o, i) => ({ label: o.textContent, on: o.selected, pick: () => set(i) })), () => select.selectedIndex)
+  const m = menu(box, b, () => [...select.options].map((o, i) => ({ label: o.textContent, note: o.dataset.note, on: o.selected, pick: () => set(i) })), () => select.selectedIndex)
   let typed = '', wait
   b.addEventListener('click', (e) => { e.preventDefault(); if (m.isOpen()) m.shut(); else { b.focus(); m.show() } }) // preventDefault: a <label> round it would click twice
   b.addEventListener('keydown', (e) => {
