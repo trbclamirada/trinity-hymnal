@@ -1,0 +1,14 @@
+X:1
+T:NUN KOMM, DER HEIDEN HEILAND
+M:4/4
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S]  G G F B | (A/G/) A G2 | G B c3/2 B/ | c d B2 | B c d B | c (B/A/) G2 | G G F B | (A/G/) A G2 |]
+[V:A] D E D F | E/G/ ^F G2 | D D E3/2 D/ | F F F2 | D F F G | G/A/ G/^F/ G2 | E E D D | ^F/G/ F G2 |]
+[V:T] B, C A, D | C/B,/ A, B,2 | B, B, G,3/2 B,/ | A, B, D2 | F, A, B, B, | E D B,2 | B, C A, B, | D/B,/ A, B,2 |]
+[V:B] G,, C, D, B,, | C,/G,,/ D, G,,2 | G, G, C,3/2 G,/ | F, B,, B,,2 | B,, F,, B,, E, | C, D, G,,2 | E, C, D, G,, | D, D, G,,2 |]

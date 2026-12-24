@@ -1,0 +1,16 @@
+X:1
+T:WIR PFLÜGEN
+%%metre 7.6.7.6 D refrain
+M:4/4
+L:1/4
+Q:1/4=112
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | A A E E | c2 A E | D C B, A, | E3 A | G F E c | (B A) G E | F c B ^D | E3 E | B B c c | d2 B B | e e d c | B3 E | A A E E | F2 C C | D3/2 B,/ E G | A4 | A A A A | B2 B B | c3/2 e/ d c | B3 B | c B c3/2 B/ | A G A3/2 E/ | (F B A) G | A4 |]
+[V:A] E | A A E E | c2 A E | D C B, A, | E3 E | E ^D E E | (E ^D) E E | E E ^D B, | B,3 E | E E E E | E2 E E | E E E E | E3 E | A A E E | F2 C C | D3/2 B,/ E D | C4 | C C C C | E2 E G | A3/2 A/ G A | G3 E | E E E3/2 E/ | C ^E F3/2 =E/ | (D F E2) | E4 |]
+[V:T] E, | A, A, E, E, | C2 A, E, | D, C, B,, A,, | E,3 A, | B, B, B, A, | G, F, E, B, | C F, F, A, | G,3 E, | G, G, A, A, | A,2 G, G, | A, A, G, A, | G,3 E, | A, A, E, E, | F,2 C, C, | D,3/2 B,,/ E, B, | A,4 | E, E, A, C | G,2 G, E | E3/2 E/ E E | E3 B, | A, G, A,3/2 G,/ | F, C C3/2 A,/ | (A, D C) B, | C4 |]
+[V:B] E, | A, A, E, E, | C2 A, E, | D, C, B,, A,, | E,3 C, | B,, A,, G,, A,, | B,,2 C, G,, | A,, A,, B,, B,, | E,3 E, | D, D, C, C, | B,,2 E, D, | C, C, B,, A,, | E,3 E, | A, A, E, E, | F,2 C, C, | D,3/2 B,,/ E, E, | A,,4 | A,, E, C, A,, | E,2 E, E, | A,3/2 C/ B, A, | E,3 E, | A, E, A,3/2 E,/ | F, C, F,3/2 C,/ | (D, B,, E,2) | A,,4 |]

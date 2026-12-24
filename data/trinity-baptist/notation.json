@@ -68,7 +68,6 @@
   "confident": true,
   "notes": [
    "Checked against the scanned page: this is the tune printed there.",
-   "The book's words did not fit the notes exactly: stanza 1, line 2: too few syllables for the tune (30 syllables, 44 notes in all): “In the high and heav'nly places Be the sounding anthem raised.”; stanza 2, line 2: too few syllables for the tune (30 syllables, 44 notes in all): “Excellent his might and greatness; Fitting praises then proclaim.”; stanza 3, line 2: too few syllables for the tune (30 syllables, 44 notes in all): “Praise with harp and praise with organ, Let his glorious praise abound.”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SB) were split from the chords on each staff; it is a melody with keyboard accompaniment, shown here as the melody over the accompaniment's bass line."
   ]
  },
@@ -364,10 +363,9 @@
   "url": "https://hymnshare.org/tune/u4TCVFzx3VPo/adeste-fideles",
   "key": "G major",
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 46 syllables but the tune has 54 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (46 syllables, 54 notes in all): “In beauty of holiness worship the Lord.”; stanza 2, line 4: too few syllables for the tune (45 syllables, 54 notes in all): “Jehovah as King is enthroned on high!”; stanza 3, line 4: too few syllables for the tune (46 syllables, 54 notes in all): “Jehovah the cedars of Lebanon breaks.”"
+   "Checked against the scanned page: this is the tune printed there."
   ]
  },
  "37|": {
@@ -386,19 +384,17 @@
   ]
  },
  "41|": {
-  "file": "cceh-001042.abc",
-  "source": "cceh",
-  "from": "nwc",
-  "id": "001042",
-  "name": "VATER UNSER",
+  "file": "hymnshare-uHZgJzsC2SiA.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "uHZgJzsC2SiA",
+  "name": "Vater Unser",
   "meter": "8.8.8.8.8.8",
-  "url": "https://www.ccel.org/cceh/0010/x001042.htm",
-  "key": null,
-  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "url": "https://hymnshare.org/tune/uHZgJzsC2SiA/vater-unser",
+  "key": "C minor",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
-  "notes": [
-   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
-  ]
+  "notes": []
  },
  "43|": {
   "file": "cyberhymnal-nwc-ardudwy.abc",
@@ -1096,7 +1092,7 @@
   ]
  },
  "104|": {
-  "file": "cyberhymnal-nwc-hearteverfaithful.abc",
+  "file": "cyberhymnal-nwc-hearteverfaithful-104.abc",
   "source": "cyberhymnal",
   "from": "nwc",
   "id": "nwc-hearteverfaithful",
@@ -1108,8 +1104,7 @@
   "confident": true,
   "notes": [
    "Checked against the scanned page: this is the tune printed there, which the source calls Heart Ever Faithful.",
-   "The source's ending is longer than the page's.",
-   "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (52 syllables, 63 notes in all): “The wonders of thy hand.”; stanza 2, line 8: too few syllables for the tune (52 syllables, 63 notes in all): “To thee, creation's Lord.”; stanza 3, line 8: too few syllables for the tune (52 syllables, 63 notes in all): “One ceaseless song to thee.”",
+   "The third line repeats the first and the last notes are lower than in the source, as on the page.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -1569,7 +1564,7 @@
   "notes": []
  },
  "144|": {
-  "file": "cyberhymnal-sympathy.abc",
+  "file": "cyberhymnal-sympathy-144.abc",
   "source": "cyberhymnal",
   "from": "midi",
   "id": "sympathy",
@@ -1578,9 +1573,10 @@
   "url": "http://hymntime.com/tch/mid/s/y/m/p/sympathy.mid",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: matched by tune name only (the source gives no meter).",
+   "Checked against the scanned page: this is the tune printed there.",
+   "The refrain's words were set under its notes from the page.",
    "Converted from MIDI: the voices were split from two staves, the barlines placed by rhythm (pickup 3/2 quarters) and accidentals spelled from the key signature; slurs (which notes share a syllable) were guessed from the meter, so the words may sit on the wrong notes."
   ]
  },
@@ -1808,17 +1804,19 @@
   "notes": []
  },
  "165|": {
-  "file": "hymnshare-rYsH9UGbprQh.musicxml",
-  "source": "hymnshare",
+  "file": "openhymnal-50.abc",
+  "source": "openhymnal",
   "from": null,
-  "id": "rYsH9UGbprQh",
-  "name": "Nun Komm, der Heiden Heiland",
+  "id": "50",
+  "name": "Nun Komm, Der Heiden Heiland",
   "meter": "7.7.7.7",
-  "url": "https://hymnshare.org/tune/rYsH9UGbprQh/nun-komm-der-heiden-heiland",
-  "key": "A minor",
-  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "url": "https://openhymnal.org/",
+  "key": null,
+  "license": "Public domain (Open Hymnal Project; terms in the ABC file: public domain.  This score is a part of the Open Hymnal Project, 2007 Revision.)",
   "confident": true,
-  "notes": []
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there."
+  ]
  },
  "167|": {
   "file": "hymnshare-P2msL6C1BmLe.musicxml",
@@ -3054,19 +3052,20 @@
   ]
  },
  "272|": {
-  "file": "hymnshare-y67Kwl4rWzAk.musicxml",
-  "source": "hymnshare",
+  "file": "commontune-glasgow-272.abc",
+  "source": "commontune",
   "from": null,
-  "id": "y67Kwl4rWzAk",
-  "name": "Glasgow",
+  "id": "glasgow",
+  "name": "GLASGOW",
   "meter": "C.M.",
-  "url": "https://hymnshare.org/tune/y67Kwl4rWzAk/glasgow",
-  "key": "G major",
-  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
-  "confident": false,
+  "url": "https://commontune.org/api/corpus/tunes/glasgow",
+  "key": null,
+  "license": "CC0 1.0 compilation (commontune.org); encoding: PD-dedication",
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 28 syllables but the tune has 37 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (28 syllables, 37 notes in all): “And draw the wond'ring eyes.”; stanza 2, line 4: too few syllables for the tune (28 syllables, 37 notes in all): “And to his house we'll go.”; stanza 3, line 4: too few syllables for the tune (28 syllables, 37 notes in all): “Shall all the world command.”"
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs were added to the source as the page has them, so each syllable is under its note.",
+   "Converted from Common Tune's LilyPond."
   ]
  },
  "274|": {
@@ -3109,7 +3108,7 @@
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": true,
   "notes": [
-   "The book's words did not fit the notes exactly: stanza 1, line 2: fewer syllables than notes (6 syllables, 7 notes): “Our tribes devoutly say,”; stanza 1, line 3: fewer syllables than notes (9 syllables, 10 notes): “Up, Israel! to the temple haste,”; stanza 3, line 3: fewer syllables than notes (8 syllables, 10 notes): “Thou holy city of our God,”",
+   "The book's words did not fit the notes exactly: stanza 1, line 2: fewer syllables than notes (6 syllables, 7 notes): “Our tribes devoutly say,”; stanza 1, line 3: fewer syllables than notes (9 syllables, 10 notes): “Up, Israel! to the temple haste,”; stanza 3, line 2: fewer syllables than notes (6 syllables, 7 notes): “For they shall prosp'rous be,”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -3553,7 +3552,7 @@
   ]
  },
  "313|": {
-  "file": "cyberhymnal-nwc-staustell.abc",
+  "file": "cyberhymnal-nwc-staustell-313.abc",
   "source": "cyberhymnal",
   "from": "nwc",
   "id": "nwc-staustell",
@@ -3562,10 +3561,10 @@
   "url": "http://hymntime.com/tch/nwc/s/t/a/u/StAustell.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 28 syllables but the tune has 32 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (28 syllables, 32 notes in all): “Christ before the mercy-seat.”; stanza 2, line 4: too few syllables for the tune (28 syllables, 32 notes in all): “Thee, the Lord my Righteousness.”; stanza 3, line 4: too few syllables for the tune (28 syllables, 32 notes in all): “Hear, for Jesus intercedes.”",
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs were added to the source as the page has them, so each syllable is under its note.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -3706,10 +3705,9 @@
   "url": "https://www.ccel.org/cceh/0008/x000815.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 40 syllables but the tune has 48 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 6: too few syllables for the tune (40 syllables, 48 notes in all): “I soar to reach immortal joys.”; stanza 2, line 6: too few syllables for the tune (41 syllables, 48 notes in all): “And learn to know and fear the Lord.”; stanza 3, line 6: too few syllables for the tune (41 syllables, 48 notes in all): “Nor Sabbaths e'er be spent in vain.”",
+   "Checked against the scanned page: this is the tune printed there.",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
   ]
  },
@@ -4369,10 +4367,9 @@
   "url": "http://hymntime.com/tch/nwc/z/i/o/n/Zion.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 41 syllables but the tune has 52 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 6: too few syllables for the tune (41 syllables, 52 notes in all): “'Tis thine arm alone that saves.”; stanza 2, line 6: too few syllables for the tune (41 syllables, 52 notes in all): “Lead them safely by thy hand.”; stanza 3, line 6: too few syllables for the tune (41 syllables, 52 notes in all): “Hear their sighs and count their tears.”",
+   "Checked against the scanned page: this is the tune printed there.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
   ]
  },
@@ -4449,7 +4446,6 @@
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": true,
   "notes": [
-   "The book's words did not fit the notes exactly: stanza 1, line 2: more syllables than notes (5 syllables, 4 notes): “Ye wanderers, come;”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -5182,7 +5178,7 @@
   ]
  },
  "448|": {
-  "file": "cyberhymnal-nwc-haddam.abc",
+  "file": "cyberhymnal-nwc-haddam-448.abc",
   "source": "cyberhymnal",
   "from": "nwc",
   "id": "nwc-haddam",
@@ -5191,11 +5187,10 @@
   "url": "http://hymntime.com/tch/nwc/h/a/d/d/Haddam.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: the source gives meter 6.6.6.8.8, the book 6. 6. 6. 6. 8. 8.; a different tune of the same name is possible.",
-   "Unsure: a stanza has 40 syllables but the tune has 50 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 6: too few syllables for the tune (40 syllables, 50 notes in all): “And fill the heart with great delight.”; stanza 2, line 6: too few syllables for the tune (40 syllables, 50 notes in all): “Are wholly truth and righteousness.”; stanza 3, line 6: too few syllables for the tune (40 syllables, 50 notes in all): “In keeping them is great reward.”",
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs were added to the source as the page has them, so each syllable is under its note.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -5247,7 +5242,7 @@
   ]
  },
  "452|": {
-  "file": "cceh-000698.abc",
+  "file": "cceh-000698-452.abc",
   "source": "cceh",
   "from": "nwc",
   "id": "000698",
@@ -5256,11 +5251,10 @@
   "url": "https://www.ccel.org/cceh/0006/x000698.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: the source gives meter 11.11.11.11+11, the book 6. 5. 6. 5. D.; a different tune of the same name is possible.",
-   "Unsure: a stanza has 44 syllables but the tune has 66 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (44 syllables, 66 notes in all): “All we yield to thee.”; stanza 2, line 8: too few syllables for the tune (44 syllables, 66 notes in all): “Hast gone up on high.”; stanza 3, line 8: too few syllables for the tune (44 syllables, 66 notes in all): “Circle round thy throne.”",
+   "Checked against the scanned page: this is the tune printed there.",
+   "The source also has a refrain, which this hymn doesn't; it is left out.",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -5462,8 +5456,8 @@
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": false,
   "notes": [
-   "Unsure: a different tune of the same name. Its melody is not the one on the scanned page, and no open source has that one.",
-   "The book's words did not fit the notes exactly: stanza 1, line 6: fewer syllables than notes (6 syllables, 7 notes): “Lasts but a little hour.”; stanza 2, line 6: fewer syllables than notes (6 syllables, 7 notes): “To save us and his Word.”; stanza 4, line 6: fewer syllables than notes (6 syllables, 7 notes): “World without end. Amen.”",
+   "A different tune of the same name: its melody is not the one on the scanned page, and no open source has that one.",
+   "The book's words did not fit the notes exactly: stanza 1, line 6: too few syllables for the tune (44 syllables, 45 notes in all): “Lasts but a little hour.”; stanza 2, line 6: too few syllables for the tune (44 syllables, 45 notes in all): “To save us and his Word.”; stanza 3, line 6: too few syllables for the tune (44 syllables, 45 notes in all): “Our vict'ry cannot fail.”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -5492,10 +5486,9 @@
   "url": "https://www.ccel.org/cceh/0012/x001235.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 30 syllables but the tune has 41 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (30 syllables, 41 notes in all): “Friend of helpless sinners, hear:”; stanza 2, line 4: too few syllables for the tune (30 syllables, 41 notes in all): “From the pride that lurks within,”; stanza 3, line 4: too few syllables for the tune (30 syllables, 41 notes in all): “In each dark and trying hour,”",
+   "Checked against the scanned page: this is the tune printed there.",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -5913,19 +5906,20 @@
   "notes": []
  },
  "505|": {
-  "file": "hymnshare-HyCBEfegAJZ2.musicxml",
-  "source": "hymnshare",
-  "from": null,
-  "id": "HyCBEfegAJZ2",
-  "name": "All the Way",
-  "meter": "8.7.8.7 D. with repeat",
-  "url": "https://hymnshare.org/tune/HyCBEfegAJZ2/all-the-way",
-  "key": "A♭ major",
-  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
-  "confident": false,
+  "file": "cceh-000214-505.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000214",
+  "name": "ALL THE WAY",
+  "meter": "8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0002/x000214.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 60 syllables but the tune has 75 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (60 syllables, 75 notes in all): “Jesus doeth all things well.”; stanza 2, line 8: too few syllables for the tune (60 syllables, 75 notes in all): “Lo, a spring of joy I see!”; stanza 3, line 8: too few syllables for the tune (60 syllables, 75 notes in all): “Jesus led me all the way!”"
+   "Checked against the scanned page: this is the tune printed there.",
+   "The source repeats the last two lines, which this hymn doesn't; the repeat is left out.",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "506|": {
@@ -6580,7 +6574,6 @@
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
   "confident": true,
   "notes": [
-   "The book's words did not fit the notes exactly: stanza 3, line 5: more syllables than notes (9 syllables, 8 notes): “Ah! what could give the sufferer rest,”",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -6914,7 +6907,7 @@
   ]
  },
  "580|": {
-  "file": "cyberhymnal-nwc-villedehavre.abc",
+  "file": "cyberhymnal-nwc-villedehavre-580.abc",
   "source": "cyberhymnal",
   "from": "nwc",
   "id": "nwc-villedehavre",
@@ -6923,12 +6916,10 @@
   "url": "http://hymntime.com/tch/nwc/v/i/l/l/VilleDeHavre.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “It is well with my soul;” to Ville de Havre, which the book calls IT IS WELL; the composer (Philip Paul Bliss, 1876) agrees.",
-   "Unsure: the source gives no meter, so the match could not be checked by meter.",
-   "Unsure: a stanza has 54 syllables but the tune has 61 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 6: too few syllables for the tune (54 syllables, 61 notes in all): “It is well, it is well with my soul.”",
+   "Checked against the scanned page: this is the tune printed there, which the source calls Ville de Havre.",
+   "The lower voices' echoes in the refrain are left out of the top voice, as on the page.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -7337,7 +7328,7 @@
   ]
  },
  "611|": {
-  "file": "cyberhymnal-nwc-staustell.abc",
+  "file": "cyberhymnal-nwc-staustell-611.abc",
   "source": "cyberhymnal",
   "from": "nwc",
   "id": "nwc-staustell",
@@ -7346,10 +7337,10 @@
   "url": "http://hymntime.com/tch/nwc/s/t/a/u/StAustell.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 28 syllables but the tune has 32 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (28 syllables, 32 notes in all): “Father, and Redeemer, hear.”; stanza 2, line 4: too few syllables for the tune (28 syllables, 32 notes in all): “Press towards our glorious prize.”; stanza 3, line 4: too few syllables for the tune (28 syllables, 32 notes in all): “Arm us, Saviour, for the war.”",
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs were added to the source as the page has them, so each syllable is under its note.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -7384,19 +7375,18 @@
   ]
  },
  "614|": {
-  "file": "hymnshare-_g8n1ByEY7ha.musicxml",
-  "source": "hymnshare",
-  "from": null,
-  "id": "_g8n1ByEY7ha",
-  "name": "Wir Pflügen",
-  "meter": "7.6.7.6 D. with refrain",
-  "url": "https://hymnshare.org/tune/_g8n1ByEY7ha/wir-pflugen",
-  "key": "A major",
-  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
-  "confident": false,
+  "file": "cyberhymnal-nwc-wirpflugen.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-wirpflugen",
+  "name": "Wir pflügen",
+  "meter": "7.6.7.6 D refrain",
+  "url": "http://hymntime.com/tch/nwc/w/i/r/p/WirPflugen.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 64 syllables but the tune has 79 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 10: too few syllables for the tune (64 syllables, 79 notes in all): “For all his love.”"
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "615|": {
@@ -7425,6 +7415,22 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "617|": {
+  "file": "cceh-000780.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000780",
+  "name": "RUSSIAN HYMN",
+  "meter": "11.10.11.9",
+  "url": "https://www.ccel.org/cceh/0007/x000780.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 1: fewer syllables than notes (11 syllables, 12 notes): “God the All-terrible! King, who ordainest”; stanza 2, line 1: fewer syllables than notes (11 syllables, 12 notes): “God the Omnipotent! Mighty Avenger,”; stanza 3, line 1: fewer syllables than notes (11 syllables, 12 notes): “God the All-merciful! earth hath forsaken”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "618|": {
@@ -7717,7 +7723,6 @@
   "confident": true,
   "notes": [
    "Checked against the scanned page: this is the tune printed there, which the source calls Jesus Loves Even Me.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (40 syllables, 69 notes in all): “This is the dearest, that Jesus loves me.”; stanza 2, line 4: too few syllables for the tune (40 syllables, 69 notes in all): “When I remember that Jesus loves me.”; stanza 3, line 4: too few syllables for the tune (40 syllables, 69 notes in all): “\"O what a wonder that Jesus loves me.\"”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
   ]
  },
@@ -7933,7 +7938,7 @@
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": false,
   "notes": [
-   "A different tune: no open source has the book's tune Victory through Grace (John R. Sweeney, 1837-1899), so this is the tune the Cyber Hymnal uses for “Conquering Now and Still to Conquer”: Conquering Now and Still to Conquer (John Robson Sweney).",
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Conquering Now and Still to Conquer” to Conquering Now and Still to Conquer, which the book calls Victory through Grace; the composer (John Robson Sweney) agrees.",
    "Unsure: the source gives no meter, so the match could not be checked by meter.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
@@ -7950,7 +7955,7 @@
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
   "confident": true,
   "notes": [
-   "The book's words did not fit the notes exactly: stanza 2, line 3: more syllables than notes (7 syllables, 6 notes): “With thy tenderest blessing”; stanza 4, line 1: more syllables than notes (7 syllables, 6 notes): “Comfort every sufferer”",
+   "The book's words did not fit the notes exactly: stanza 2, line 3: more syllables than notes (7 syllables, 6 notes): “With thy tenderest blessing”",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -8058,10 +8063,9 @@
   "url": "https://www.ccel.org/cceh/0009/x000993.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: a stanza has 38 syllables but the tune has 73 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (38 syllables, 73 notes in all): “The Light of the world is Jesus.”; stanza 2, line 4: too few syllables for the tune (38 syllables, 73 notes in all): “The Light of the world is Jesus.”; stanza 3, line 4: too few syllables for the tune (38 syllables, 73 notes in all): “The Light of the world is Jesus.”",
+   "Checked against the scanned page: this is the tune printed there.",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -8313,11 +8317,8 @@
   "url": "https://hymnshare.org/tune/585cN8WFZwIi/words-of-life",
   "key": "G major",
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
-  "confident": false,
-  "notes": [
-   "Unsure: a stanza has 54 syllables but the tune has 68 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (54 syllables, 68 notes in all): “Wonderful words of life.”"
-  ]
+  "confident": true,
+  "notes": []
  },
  "723|": {
   "file": "cceh-000687.abc",
@@ -8362,7 +8363,6 @@
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
   "confident": true,
   "notes": [
-   "The book's words did not fit the notes exactly: stanza 3, line 7: more syllables than notes (8 syllables, 7 notes): “Work while the night is darkening,”",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -8430,7 +8430,7 @@
   ]
  },
  "757|FIRST TUNE": {
-  "file": "cyberhymnal-nwc-lyngham.abc",
+  "file": "cyberhymnal-nwc-lyngham-757-first-tune.abc",
   "source": "cyberhymnal",
   "from": "nwc",
   "id": "nwc-lyngham",
@@ -8439,11 +8439,10 @@
   "url": "http://hymntime.com/tch/nwc/l/y/n/g/Lyngham.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
-  "confident": false,
+  "confident": true,
   "notes": [
-   "Unsure: matched by tune name only (the source gives no meter).",
-   "Unsure: a stanza has 28 syllables but the tune has 67 notes, so this may be a different tune of the same name.",
-   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (28 syllables, 67 notes in all): “That Thou art ever near.”; stanza 2, line 4: too few syllables for the tune (28 syllables, 67 notes in all): “Wilt fill the earth with fear.”; stanza 3, line 4: too few syllables for the tune (28 syllables, 67 notes in all): “To honor or bring low.”",
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs were added to the source as the page has them, so each syllable is under its note. Two bars of the last line keep to the top voice, as on the page.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -8533,7 +8532,6 @@
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": true,
   "notes": [
-   "The book's words did not fit the notes exactly: stanza 4, line 3: more syllables than notes (12 syllables, 8 notes): “Thy good grace partake; against him let his foe be”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  }

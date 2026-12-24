@@ -1,0 +1,15 @@
+X:1
+T:RUSSIAN HYMN
+%%metre 11.10.11.9
+M:4/4
+L:1/4
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A2 B B | A3/2 F/ D2 | d2 c B | A2 B2 | G2 A A | F2 F ^G | A2 ^G G | F4 | G2 F E | F2 F F | d3/2 c/ B ^A | B2 A2 | d2 c B | A2 A G | F2 E2 | D4 |]
+[V:A] D2 D D | D3/2 D/ D2 | D2 D D | D2 ^D2 | E2 E E | D2 D F | F2 ^E E | C4 | C2 C C | D2 D E | D G/- G/ F E | D2 C2 | D2 D D | (D C) B, E | D2 C2 | A,4 |]
+[V:T] F,2 G, G, | F,3/2 A,/ A,2 | B,2 A, G, | F,2 (F, B,) | B,2 A, A, | A,2 A, D | C2 C B, | A,4 | E,2 A, G, | F,2 A, ^A, | B,3/2 C/ D C | (B, E,) (F, G,) | F,2 F, G, | F,2 E, B, | A,2 (A, G,) | F,4 |]
+[V:B] D,2 G,, B,, | D,3/2 D,/ D,2 | G,,2 G,, B,, | D,2 B,,2 | (E, D,) C, C, | D,2 D, B,, | C,2 C, C, | F,4 | A,,2 A,, A,, | D,2 D, C, | B,, E,/- E,/ F, F,, | G,,2 A,,2 | B,,2 A,, G,, | (D, ^D,) E, G,, | A,,2 A,,2 | D,4 |]

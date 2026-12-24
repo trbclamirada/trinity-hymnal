@@ -1,6 +1,5 @@
 X:1
 T:HADDAM
-%%metre 6.6.6.8.8
 M:4/4
 L:1/4
 K:C
@@ -9,7 +8,7 @@ V:A clef=treble
 V:T clef=bass
 V:B clef=bass
 %%score (S A) (T B)
-[V:S] G2 | c G A B | c2 G2 | A G F E | D2 G2 | c G A B | c2 E2 | D G G ^F | G2 E3/2 F/ | G2 G3/2 A/ | G2 E3/2 F/ | G c B A | G2 E3/2 F/ | G e d c | B A G F | E2 D2 | C2 |]
+[V:S] G2 | c G A B | c2 G2 | A G F E | D2 G2 | c G A B | c2 E2 | D G G ^F | G2 (E3/2 F/) | G2 (G3/2 A/) | G2 (E3/2 F/) | (G c) (B A) | G2 (E3/2 F/) | (G e) (d c) | (B A) (G F) | E2 D2 | C2 |]
 [V:A] C2 | C E F D | E2 C2 | C C B, C | B,2 D2 | G E F F | E2 C2 | B, E E D | D2 C3/2 D/ | E2 E3/2 F/ | E2 C3/2 D/ | E A G F | E2 C3/2 D/ | E c B A | G F E D | C2 B,2 | C2 |]
 [V:T] E,2 | G, C C G, | G,2 G,2 | F, G, G, G, | G,2 B,2 | C C C G, | G,2 G,2 | G, B, C A, | B,2 G,2 | G,2 C2 | C2 G,2 | G,2 C2 | C2 C2 | C2 C2 | C2 A,2 | G,2 F,2 | E,2 |]
 [V:B] C,2 | E, C, F, G, | C,2 E,2 | F, E, D, C, | G,,2 G,2 | E, C, F, G, | C,2 C,2 | G, E, C, D, | G,,2 C,2 | C,2 C,2 | C,2 C,2 | C,2 C,2 | C,2 C,2 | C,2 C,2 | F,2 F,,2 | G,,2 G,,2 | C,2 |]

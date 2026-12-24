@@ -1,0 +1,14 @@
+X:1
+T:ALL THE WAY
+M:3/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B3/4 B/4 | B3/2 B/ A/ G/ | D G G/ B/ | A3/2 F/ G/ A/ | B2 B3/4 B/4 | c3/2 B/ A/ G/ | B A A/ A/ | A3/2 E/ F/ G/ | F2 E/ D/ | G3/2 A/ G/ E/ | D G G/ A/ | B3/2 G/ c/ B/ | A2 B/ c/ | d3/2 B/ A/ G/ | A G F/ E/ | D/ G/ B A | G2 |]
+[V:A] D3/4 D/4 | D3/2 D/ C/ B,/ | B, B, B,/ D/ | D3/2 D/ D/ D/ | D2 D3/4 D/4 | E3/2 D/ C/ B,/ | D D D/ D/ | ^C3/2 C/ C/ C/ | D2 C/ C/ | B,3/2 C/ B,/ C/ | B, B, D/ D/ | D3/2 B,/ E/ D/ | D2 D/ D/ | D3/2 D/ D/ D/ | E E D/ C/ | B,/ D/ G F | D2 |]
+[V:T] G,3/4 G,/4 | G,3/2 G,/ E,/ D,/ | G, D, D,/ G,/ | F,3/2 A,/ G,/ F,/ | G,2 G,3/4 G,/4 | G,3/2 G,/ F,/ G,/ | G, F, F,/ F,/ | E,3/2 G,/ A,/ B,/ | A,2 A,/ F,/ | G,3/2 G,/ G,/ G,/ | G, D, G,/ F,/ | G,3/2 G,/ G,/ G,/ | F,2 G,/ A,/ | B,3/2 G,/ F,/ G,/ | G, E, G,/ G,/ | G,/ B,/ D D | B,2 |]
+[V:B] G,,3/4 G,,/4 | G,,3/2 G,,/ G,,/ G,,/ | G,, G,, G,,/ G,,/ | D,3/2 C,/ B,,/ A,,/ | G,,2 G,3/4 G,/4 | G,3/2 G,/ D,/ E,/ | D, D, D,/ D,/ | A,,3/2 A,,/ A,,/ A,,/ | D,2 D,/ D,/ | G,,3/2 G,,/ G,,/ G,,/ | G,, G,, B,,/ D,/ | G,3/2 G,/ G,/ G,/ | D,2 G,/ G,/ | G,3/2 G,,/ A,,/ B,,/ | C, C, C,/ C,/ | D,/ D,/ D, D, | G,2 |]

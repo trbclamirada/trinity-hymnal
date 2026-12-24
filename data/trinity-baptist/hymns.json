@@ -241,8 +241,11 @@
   "mode": "major",
   "time_signature": "4/4",
   "stanza_count": 4,
-  "has_refrain": false,
-  "refrain": null,
+  "has_refrain": true,
+  "refrain": [
+   "Hallelujah! Hallelujah!",
+   "Hallelujah! Amen."
+  ],
   "amen": true,
   "author": "From PSALM 150; The Psalter, 1912",
   "composer": "Albert Lowe, 1868",
@@ -301,7 +304,7 @@
     "O come, my soul, bless thou the Lord thy Maker,",
     "And all within me bless his holy Name;",
     "Bless thou the Lord, forget not all his mercies,",
-    "His pardn'ing grace and saving love proclaim."
+    "His pard'ning grace and saving love proclaim."
    ],
    [
     "Good is the Lord and full of kind compassion,",
@@ -1534,24 +1537,28 @@
     "Now unto Jehovah, ye sons of the mighty,",
     "All glory and strength and dominion accord;",
     "Ascribe to him glory, and render him honor,",
+    "In beauty of holiness worship the Lord,",
     "In beauty of holiness worship the Lord."
    ],
    [
     "The voice of Jehovah comes down on the waters;",
     "In thunder the God of the glory draws nigh.",
     "Lo, over the waves of the wide-flowing waters",
+    "Jehovah as King is enthroned on high!",
     "Jehovah as King is enthroned on high!"
    ],
    [
     "The voice of Jehovah is mighty, is mighty;",
     "The voice of Jehovah in majesty speaks:",
     "The voice of Jehovah the cedars is breaking;",
+    "Jehovah the cedars of Lebanon breaks,",
     "Jehovah the cedars of Lebanon breaks."
    ],
    [
     "Each one, in his temple, his glory proclaimeth.",
     "He sat on the flood; he is King on his throne.",
     "Jehovah all strength to his people imparteth;",
+    "Jehovah with peace ever blesseth his own,",
     "Jehovah with peace ever blesseth his own."
    ]
   ],
@@ -1665,7 +1672,7 @@
    [
     "O God, most holy are thy ways,",
     "And who like thee deserves my praise?",
-    "Thou only do'st wondrous things,",
+    "Thou only doest wondrous things,",
     "The whole wide world thy glory sings;",
     "Thine outstretched arm thy people saved,",
     "Though sore distressed and long enslaved."
@@ -1989,7 +1996,7 @@
   "author": "Josiah Conder, 1789-1855",
   "composer": "Har. by Samuel S. Wesley, 1810-1876",
   "scripture_ref": "Psalm 113:1",
-  "scripture_text": "Praise ye the Lord. Praise, O ye servants of the Lord, praise the name of the Lord. Psalm 113:1",
+  "scripture_text": "Praise ye the Lord. Praise, O ye servants of the Lord, praise the name of the Lord.",
   "stanzas": [
    [
     "Hallelujah! Raise, O raise",
@@ -2054,7 +2061,7 @@
   "author": "Joachim Neander, 1680; Tr. by Catherine Winkworth, 1863",
   "composer": "Stralsund Gesangbuch, 1665; Arr. in Praxis Pietatis Melica, 1668",
   "scripture_ref": "Psalm 103:2",
-  "scripture_text": "Bless the Lord, O my soul, and forget not all his benefits. Psalm 103:2",
+  "scripture_text": "Bless the Lord, O my soul, and forget not all his benefits.",
   "stanzas": [
    [
     "Praise to the Lord, the Almighty, the King of creation!",
@@ -2145,7 +2152,7 @@
     "That tastes those gifts with joy."
    ],
    [
-    "Through every period of my life",
+    "Through ev'ry period of my life",
     "Thy goodness I'll pursue;",
     "And after death, in distant worlds,",
     "The glorious theme renew."
@@ -2300,7 +2307,7 @@
   "variant": null,
   "type": "hymn",
   "title": null,
-  "first_line": "For ever, O Lord, Thy Word is settled in heav'n",
+  "first_line": "For ever settled in the heav'ns",
   "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Truth",
   "section": "THE GLORY OF GOD",
   "subsection": null,
@@ -3121,7 +3128,7 @@
    ],
    [
     "Praise, my soul, the God that sought thee,",
-    "Wretched wan'drer far astray;",
+    "Wretched wand'rer far astray;",
     "Found thee lost, and kindly brought thee",
     "From the paths of death away:",
     "Praise, with love's devoutest feeling,",
@@ -4289,7 +4296,7 @@
    ],
    [
     "'Twas sov'reign mercy called me",
-    "And taught my o'pning mind;",
+    "And taught my op'ning mind;",
     "The world had else enthralled me,",
     "To heav'nly glories blind.",
     "My heart owns none before thee,",
@@ -4575,7 +4582,7 @@
     "He formed us by his word."
    ],
    [
-    "To-day attend his voice,",
+    "Today attend his voice,",
     "Nor dare provoke his rod;",
     "Come like the people of his choice,",
     "And own your gracious God."
@@ -5049,7 +5056,7 @@
    [
     "Flocks that whiten all the plain,",
     "Yellow sheaves of ripened grain,",
-    "Clouds that drop their fat'ning dews,",
+    "Clouds that drop their fatt'ning dews,",
     "Suns that temp'rate warmth diffuse;"
    ],
    [
@@ -5166,7 +5173,7 @@
   "stanzas": [
    [
     "Praise, Lord, for thee in Zion waits;",
-    "Prayer shall be siege thy temple gates:",
+    "Prayer shall besiege thy temple gates:",
     "All flesh shall to thy throne repair,",
     "And find, through Christ, salvation there."
    ],
@@ -5556,7 +5563,7 @@
   "variant": null,
   "type": "hymn",
   "title": null,
-  "first_line": "The people in darkness sat",
+  "first_line": "The people that in darkness sat",
   "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Deity",
   "section": "HIS DEITY",
   "subsection": "THE LORD JESUS CHRIST",
@@ -5778,7 +5785,7 @@
     "O royal bride, give heed,",
     "And to my words attend;",
     "For Christ, the King, forsake the world",
-    "And every former friend."
+    "And ev'ry former friend."
    ]
   ],
   "copyright": null,
@@ -6175,7 +6182,7 @@
     "His blood availed for me."
    ],
    [
-    "He speaks and, listening to his voice,",
+    "He speaks and, list'ning to his voice,",
     "New life the dead receive;",
     "The mournful, broken hearts rejoice;",
     "The humble poor believe."
@@ -6721,6 +6728,7 @@
   "stanza_count": 3,
   "has_refrain": true,
   "refrain": [
+   "Sweetest note in seraph song,",
    "Sweetest Name on mortal tongue,",
    "Sweetest carol ever sung,",
    "\"Jesus, blessed Jesus.\""
@@ -6747,7 +6755,7 @@
     "And when to that bright world above",
     "We rise to be with Jesus,",
     "We'll sing around the throne of love",
-    "His Name-the Name of Jesus."
+    "His Name—the Name of Jesus."
    ]
   ],
   "copyright": null,
@@ -6785,8 +6793,8 @@
     "Let us find our rest in thee.",
     "Israel's Strength and Consolation,",
     "Hope of all the earth thou art;",
-    "Dear Desire of every nation,",
-    "Joy of every longing heart."
+    "Dear Desire of ev'ry nation,",
+    "Joy of ev'ry longing heart."
    ],
    [
     "Born thy people to deliver,",
@@ -7178,7 +7186,7 @@
     "Yet in thy dark streets shineth",
     "The everlasting Light;",
     "The hopes and fears of all the years",
-    "Are met in thee to-night."
+    "Are met in thee tonight."
    ],
    [
     "For Christ is born of Mary;",
@@ -7811,7 +7819,7 @@
   "key": "Ab major",
   "key_signature": "4 flats",
   "mode": "major",
-  "time_signature": "3/2",
+  "time_signature": "2/2",
   "stanza_count": 5,
   "has_refrain": false,
   "refrain": null,
@@ -10048,7 +10056,7 @@
     "They suffer with their Lord below,",
     "They reign with him above;",
     "Their profit and their joy to know",
-    "The mys'try of his love."
+    "The myst'ry of his love."
    ],
    [
     "The cross he bore is life and health,",
@@ -10158,7 +10166,7 @@
     "Look, ye saints, the sight is glorious:",
     "See the Man of Sorrows now;",
     "From the fight returned victorious,",
-    "Every knee to him shall bow:",
+    "Ev'ry knee to him shall bow:",
     "Crown him! crown him!",
     "Crowns become the Victor's brow."
    ],
@@ -10543,7 +10551,7 @@
     "From hill to valley flow."
    ],
    [
-    "O'er every foe victorious,",
+    "O'er ev'ry foe victorious,",
     "He on his throne shall rest,",
     "From age to age more glorious,",
     "All-blessing and all-blessed;",
@@ -11905,7 +11913,7 @@
     "Our stubborn spirits bend,",
     "Our icy coldness end,",
     "Our devious steps attend,",
-    "While heavnward bound."
+    "While heav'nward bound."
    ],
    [
     "Come, all the faithful bless:",
@@ -12621,7 +12629,7 @@
   "stanzas": [
    [
     "The heavens declare thy glory, Lord;",
-    "In every star thy wisdom shines;",
+    "In ev'ry star thy wisdom shines;",
     "But when our eyes behold thy Word,",
     "We read thy Name in fairer lines."
    ],
@@ -12635,7 +12643,7 @@
     "Sun, moon, and stars convey thy praise",
     "Round the whole earth, and never stand;",
     "So when thy truth began its race,",
-    "It touched and glanced on every land."
+    "It touched and glanced on ev'ry land."
    ],
    [
     "Nor shall thy spreading gospel rest",
@@ -12880,7 +12888,7 @@
     "A lamp of purest gold,",
     "To bear before the nations",
     "Thy true light, as of old.",
-    "O teach thy wan'dring pilgrims",
+    "O teach thy wand'ring pilgrims",
     "By this their path to trace,",
     "Till, clouds and darkness ended,",
     "They see thee face to face."
@@ -13326,7 +13334,7 @@
    ],
    [
     "O pray we then for Salem's peace;",
-    "For they shall prosperous be,",
+    "For they shall prosp'rous be,",
     "Thou holy city of our God,",
     "Who bear true love to thee."
    ],
@@ -15038,7 +15046,7 @@
   "refrain": null,
   "amen": true,
   "author": "Author unknown, 1651; Tr. by Catherine Winkworth, 1863, alt.",
-  "composer": "Arr. by Johann Sebastian Bach, 1685-1750",
+  "composer": "Pensum Sacrum, 1648; Arr. by Johann Sebastian Bach, 1685-1750",
   "scripture_ref": "Psalm 95:2",
   "scripture_text": "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.",
   "stanzas": [
@@ -15689,6 +15697,7 @@
     "I hail thy kind return,",
     "Lord, make these moments blest;",
     "From the low train of mortal toys",
+    "I soar to reach immortal joys,",
     "I soar to reach immortal joys."
    ],
    [
@@ -15696,15 +15705,17 @@
     "And fill his throne of grace;",
     "Thy scepter, Lord, extend,",
     "While saints address thy face;",
-    "Let sinners feel thy quickening Word,",
+    "Let sinners feel thy quick'ning Word,",
+    "And learn to know and fear the Lord,",
     "And learn to know and fear the Lord."
    ],
    [
     "Descend, celestial Dove,",
-    "With all thy quickening pow'rs;",
+    "With all thy quick'ning pow'rs;",
     "Disclose a Savior's love,",
     "And bless these sacred hours;",
     "Then shall my soul new life obtain,",
+    "Nor Sabbaths e'er be spent in vain,",
     "Nor Sabbaths e'er be spent in vain."
    ]
   ],
@@ -16482,7 +16493,7 @@
   "variant": null,
   "type": "hymn",
   "title": null,
-  "first_line": "Savior, breathe an evening blessing",
+  "first_line": "Saviour, breathe an evening blessing",
   "topic": "THE CHURCH > The Lord's Day > Evening",
   "section": "EVENING",
   "subsection": null,
@@ -16569,7 +16580,7 @@
    [
     "O may my soul on thee repose,",
     "And with sweet sleep mine eyelids close;",
-    "Sleep that may me more vigrous make",
+    "Sleep that may me more vig'rous make",
     "To serve my God when I awake."
    ],
    [
@@ -17197,7 +17208,7 @@
     "And, after thanks and glory given",
     "To him that rules in earth and heav'n,",
     "That symbol of his flesh he broke,",
-    "And thus to all his fol'wers spoke:"
+    "And thus to all his foll'wers spoke:"
    ],
    [
     "\"My broken body thus I give",
@@ -17731,7 +17742,7 @@
     "Jesus saves! Jesus saves!",
     "Spread the tidings all around:",
     "Jesus saves! Jesus saves!",
-    "Bear the news to every land,",
+    "Bear the news to ev'ry land,",
     "Climb the steeps and cross the waves;",
     "Onward! 'tis our Lord's command;",
     "Jesus saves! Jesus saves!"
@@ -18198,7 +18209,7 @@
   "variant": null,
   "type": "hymn",
   "title": null,
-  "first_line": "Send thou, O Lord, to every place",
+  "first_line": "Send thou, O Lord, to ev'ry place",
   "topic": "THE CHURCH > Missions",
   "section": "MISSIONS",
   "subsection": null,
@@ -18218,7 +18229,7 @@
   "scripture_text": "How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace . . .",
   "stanzas": [
    [
-    "Send thou, O Lord, to every place",
+    "Send thou, O Lord, to ev'ry place",
     "Swift messengers before thy face,",
     "The heralds of thy wondrous grace,",
     "Where thou thyself wilt come."
@@ -18232,7 +18243,7 @@
    [
     "To bring good news to souls in sin;",
     "The bruis'd and broken hearts to win;",
-    "In every place to bring them in",
+    "In ev'ry place to bring them in",
     "Where thou thyself wilt come."
    ],
    [
@@ -18400,6 +18411,8 @@
     "They were bound, but thou hast freed them;",
     "Now they go to free the slaves:",
     "Be thou with them,",
+    "'Tis thine arm alone that saves.",
+    "Be thou with them,",
     "'Tis thine arm alone that saves."
    ],
    [
@@ -18407,6 +18420,8 @@
     "Lord, they go at thy command,",
     "As their stay thy promise taking,",
     "While they traverse sea and land:",
+    "O be with them;",
+    "Lead them safely by thy hand.",
     "O be with them;",
     "Lead them safely by thy hand."
    ],
@@ -18416,6 +18431,8 @@
     "Nothing seen but toils and dangers,",
     "Nothing felt but doubts and fears,",
     "Be thou with them,",
+    "Hear their sighs and count their tears.",
+    "Be thou with them,",
     "Hear their sighs and count their tears."
    ],
    [
@@ -18424,6 +18441,8 @@
     "Then in mercy, Lord, draw near them,",
     "Then their sinking hopes sustain:",
     "Thus supported,",
+    "Let their zeal revive again.",
+    "Thus supported,",
     "Let their zeal revive again."
    ],
    [
@@ -18431,6 +18450,8 @@
     "Let them trust, O Lord, in thee;",
     "When success attends their mission,",
     "Let thy servants humbler be:",
+    "Never leave them",
+    "Till thy face in heav'n they see.",
     "Never leave them",
     "Till thy face in heav'n they see."
    ]
@@ -18742,7 +18763,7 @@
   "stanzas": [
    [
     "Today the Saviour calls:",
-    "Ye wanderers, come;",
+    "Ye wand'rers, come;",
     "O ye benighted souls,",
     "Why longer roam?"
    ],
@@ -19350,7 +19371,7 @@
   "variant": null,
   "type": "hymn",
   "title": null,
-  "first_line": "Come, thou Fount of every blessing",
+  "first_line": "Come, thou Fount of ev'ry blessing",
   "topic": "THE CHRISTIAN LIFE > Salvation by Grace",
   "section": "THE CHRISTIAN LIFE",
   "subsection": "SALVATION BY GRACE",
@@ -19536,7 +19557,7 @@
   "refrain": null,
   "amen": true,
   "author": "Horatius Bonar, 1861; alt.",
-  "composer": "George William Martin, 1862",
+  "composer": "George William Martin, 1862; Har. by Sir Arthur S. Sullivan, 1874",
   "scripture_ref": "Titus 3:5",
   "scripture_text": "Not by works of righteousness which we have done, but according to his mercy he saved us . . .",
   "stanzas": [
@@ -19578,7 +19599,7 @@
     "His cross dispels each doubt;",
     "I bury in his tomb",
     "Each thought of unbelief and fear,",
-    "Each lin'g'ring shade of gloom."
+    "Each ling'ring shade of gloom."
    ],
    [
     "I praise the God of grace;",
@@ -20740,7 +20761,7 @@
   "refrain": null,
   "amen": true,
   "author": "Charles Wesley, 1740",
-  "composer": "Simeon B. Marsh, 1834",
+  "composer": "Simeon B. Marsh, 1834; Harmonized by Rhys Thomas, 1916",
   "scripture_ref": "Isa. 25:4",
   "scripture_text": "For thou hast been a strength... to the needy in his distress, a refuge from the storm, a shadow from the heat.",
   "stanzas": [
@@ -20891,7 +20912,7 @@
    [
     "Lord, I believe; but gloomy fears",
     "Sometimes bedim my sight;",
-    "I look to thee with prayrs and tears,",
+    "I look to thee with pray'rs and tears,",
     "And cry for strength and light."
    ],
    [
@@ -21089,7 +21110,7 @@
    ],
    [
     "Just as I am! thy love unknown",
-    "Has broken every barrier down;",
+    "Has broken ev'ry barrier down;",
     "Now, to be thine, yea, thine alone,",
     "O Lamb of God, I come, I come."
    ]
@@ -21912,7 +21933,7 @@
    ],
    [
     "The law is good; but since the fall",
-    "Its holy ness condemns us all;",
+    "Its holiness condemns us all;",
     "It dooms us for our sin to die",
     "And has no pow'r to justify."
    ],
@@ -22639,7 +22660,7 @@
   "key": "G major",
   "key_signature": "1 sharp",
   "mode": "major",
-  "time_signature": "3/2",
+  "time_signature": "2/2",
   "stanza_count": 3,
   "has_refrain": false,
   "refrain": null,
@@ -22966,7 +22987,7 @@
     "Against us shall prevail.",
     "A jest and byword are they grown;",
     "God is with us, we are his own;",
-    "Our victory cannot fail."
+    "Our vict'ry cannot fail."
    ],
    [
     "Amen, Lord Jesus, grant our pray'r;",
@@ -23065,7 +23086,7 @@
   "has_refrain": true,
   "refrain": [
    "By thy mercy,",
-   "O deliver us, good Lord. Amen."
+   "O deliver us, good Lord."
   ],
   "amen": true,
   "author": "James J. Cummins, 1839",
@@ -23140,7 +23161,7 @@
   "stanzas": [
    [
     "Lord of our life, and God of our salvation,",
-    "Star of our night, and hope of every nation,",
+    "Star of our night, and hope of ev'ry nation,",
     "Hear and receive thy church's supplication,",
     "Lord God Almighty."
    ],
@@ -23489,7 +23510,7 @@
     "Then let my soul march boldly on,",
     "Press forward to the heav'nly gate;",
     "There peace and joy eternal reign,",
-    "And glit'ring robes for conqu'rors wait."
+    "And glitt'ring robes for conqu'rors wait."
    ],
    [
     "There shall I wear a starry crown,",
@@ -23741,7 +23762,7 @@
    [
     "Leave no unguarded place,",
     "No weakness of the soul;",
-    "Take every virtue, every grace,",
+    "Take ev'ry virtue, ev'ry grace,",
     "And fortify the whole."
    ],
    [
@@ -24585,7 +24606,7 @@
    [
     "As a mother stills her child,",
     "Thou canst hush the ocean wild;",
-    "Bois't'rous waves obey thy will",
+    "Boist'rous waves obey thy will",
     "When thou sayest to them, \"Be still.\"",
     "Wondrous Sovereign of the sea,",
     "Jesus, Saviour, pilot me."
@@ -26590,7 +26611,7 @@
     "O Lord, with joy my heart expands",
     "Before the wonders of thy hands;",
     "Great works, Jehovah, thou hast wrought,",
-    "Exceeding deep thine every thought;",
+    "Exceeding deep thine ev'ry thought;",
     "A foolish man knows not their worth,",
     "Nor he whose mind is of the earth."
    ],
@@ -26675,7 +26696,7 @@
     "O let my life be given",
     "My years for thee be spent;",
     "World-fetters all be riven",
-    "And joy with suffring blent:",
+    "And joy with suff'ring blent:",
     "Thou gav'st thyself for me,",
     "I give myself to thee."
    ]
@@ -26953,7 +26974,7 @@
     "O Saviour of mankind."
    ],
    [
-    "O Hope of every contrite heart,",
+    "O Hope of ev'ry contrite heart,",
     "O Joy of all the meek,",
     "To those who fall, how kind thou art!",
     "How good to those who seek!"
@@ -27002,7 +27023,7 @@
    [
     "O Lord, I would delight in thee,",
     "And on thy care depend;",
-    "To thee in every trouble flee,",
+    "To thee in ev'ry trouble flee,",
     "My best, my only Friend."
    ],
    [
@@ -27682,8 +27703,8 @@
     "When mortal strength is vain,",
     "A heart with grief and anguish torn,",
     "A body racked with pain,",
-    "Ah! what could give the sufferer rest,",
-    "Bid every murmur flee,",
+    "Ah! what could give the suff'rer rest,",
+    "Bid ev'ry murmur flee,",
     "But this, the witness in my breast",
     "That Jesus died for me?"
    ],
@@ -29121,7 +29142,7 @@
    [
     "When darkness veils his lovely face,",
     "I rest upon unchanging grace;",
-    "In every rough and stormy gale",
+    "In ev'ry rough and stormy gale",
     "My anchor holds within the veil."
    ],
    [
@@ -29564,8 +29585,8 @@
    "Christ shall my song employ."
   ],
   "amen": true,
-  "author": "Charles H. Purday, 1799-1885",
-  "composer": "John Mason, 1683; alt.",
+  "author": "John Mason, 1683; alt.",
+  "composer": "Charles H. Purday, 1799-1885",
   "scripture_ref": "Matt. 13:46",
   "scripture_text": "When he had found one pearl of great price, (he) went and sold all that he had, and bought it.",
   "stanzas": [
@@ -29633,7 +29654,7 @@
     "All to leave, and follow thee;",
     "Destitute, despised, forsaken,",
     "Thou from hence my all shalt be:",
-    "Perish every fond ambition,",
+    "Perish ev'ry fond ambition,",
     "All I've sought, or hoped, or known;",
     "Yet how rich is my condition,",
     "God and heav'n are still my own."
@@ -30153,7 +30174,7 @@
     "Each a golden crown is wearing;",
     "Who are all this glorious band?",
     "Alleluia! hark, they sing,",
-    "Praising loud their heavn'ly King."
+    "Praising loud their heav'nly King."
    ],
    [
     "Who are these of dazzling brightness,",
@@ -30935,6 +30956,8 @@
   "stanza_count": 3,
   "has_refrain": true,
   "refrain": [
+   "All good gifts around us",
+   "Are sent from heav'n above;",
    "Then thank the Lord, O thank the Lord",
    "For all his love."
   ],
@@ -31095,6 +31118,65 @@
     "Lead us from night to never-ending day;",
     "Fill all our lives with love and grace divine,",
     "And glory, laud, and praise be ever thine."
+   ]
+  ],
+  "copyright": null,
+  "pages": [],
+  "notes": null
+ },
+ {
+  "number": 617,
+  "variant": null,
+  "type": "hymn",
+  "title": null,
+  "first_line": "God the All-terrible! King, who ordainest",
+  "topic": "OCCASIONAL HYMNS > National",
+  "section": "NATIONAL",
+  "subsection": "NATIONAL",
+  "tune": "RUSSIAN HYMN",
+  "meter": "11. 10. 11. 9.",
+  "key": "Eb major",
+  "key_signature": "3 flats",
+  "mode": "major",
+  "time_signature": "4/4",
+  "stanza_count": 5,
+  "has_refrain": false,
+  "refrain": null,
+  "amen": true,
+  "author": "Arr. from Henry F. Chorley, 1842 and John Ellerton, 1870",
+  "composer": "Alexis Lwoff, 1833",
+  "scripture_ref": "Psalm 46:8-9",
+  "scripture_text": "Come, behold the works of the Lord . . . He maketh wars to cease unto the end of the earth.",
+  "stanzas": [
+   [
+    "God the All-terrible! King, who ordainest",
+    "Great winds thy clarions, lightnings thy sword,",
+    "Show forth thy pity on high where thou reignest;",
+    "Give to us peace in our time, O Lord."
+   ],
+   [
+    "God the Omnipotent! Mighty Avenger,",
+    "Watching invisible, judging unheard,",
+    "Save us in mercy, O save us from danger;",
+    "Give to us peace in our time, O Lord."
+   ],
+   [
+    "God the All-merciful! earth hath forsaken",
+    "Thy ways of blessedness, slighted thy Word;",
+    "Bid not thy wrath in its terrors awaken;",
+    "Give to us peace in our time, O Lord."
+   ],
+   [
+    "God the All-righteous One! man hath defied thee;",
+    "Yet to eternity standeth thy Word;",
+    "Falsehood and wrong shall not tarry beside thee;",
+    "Give to us peace in our time, O Lord."
+   ],
+   [
+    "God the All-wise! by the fire of thy chast'ning,",
+    "Earth shall to freedom and truth be restored;",
+    "Through the thick darkness thy kingdom is hast'ning;",
+    "Thou wilt give peace in thy time, O Lord."
    ]
   ],
   "copyright": null,
@@ -31445,13 +31527,13 @@
    [
     "O happy home, where each one serves thee, lowly,",
     "Whatever his appointed work may be,",
-    "Till every common task seems great and holy,",
+    "Till ev'ry common task seems great and holy,",
     "When it is done, O Lord, as unto thee!"
    ],
    [
     "O happy home, where thou art not forgotten",
     "When joy is overflowing, full and free,",
-    "O happy home, where every wounded spirit",
+    "O happy home, where ev'ry wounded spirit",
     "Is brought, Physician, Comforter, to thee,—"
    ],
    [
@@ -31603,13 +31685,13 @@
   "stanzas": [
    [
     "Happy the home when God is there,",
-    "And love fills every breast;",
+    "And love fills ev'ry breast;",
     "When one their wish, and one their prayer,",
     "And one their heav'nly rest."
    ],
    [
     "Happy the home where Jesus' Name",
-    "Is sweet to every ear;",
+    "Is sweet to ev'ry ear;",
     "Where children early lisp his fame,",
     "And parents hold him dear."
    ],
@@ -32196,7 +32278,7 @@
     "And since the Lord retaineth",
     "His love for children still,",
     "Though now as King he reigneth",
-    "On Zion's heavn'ly hill,",
+    "On Zion's heav'nly hill,",
     "We'll flock around his banner",
     "Who sits upon his throne,",
     "And cry aloud, \"Hosanna",
@@ -32215,7 +32297,7 @@
   ],
   "copyright": null,
   "pages": [],
-  "notes": null
+  "notes": "St. 2, line 4: the page prints \"heavnly\", without the apostrophe."
  },
  {
   "number": 647,
@@ -32483,8 +32565,8 @@
     "The Prince and Saviour Jesus."
    ],
    [
-    "To Jesus every knee shall bow,",
-    "And every tongue confess him,",
+    "To Jesus ev'ry knee shall bow,",
+    "And ev'ry tongue confess him,",
     "And we unite with saints in light,",
     "Our only Lord to bless him."
    ],
@@ -32513,7 +32595,7 @@
   "key": "G major",
   "key_signature": "1 sharp",
   "mode": "major",
-  "time_signature": "6/4",
+  "time_signature": "8/4",
   "stanza_count": 3,
   "has_refrain": false,
   "refrain": null,
@@ -32563,7 +32645,7 @@
   "variant": null,
   "type": "hymn",
   "title": null,
-  "first_line": "Savior, teach me, day by day",
+  "first_line": "Saviour, teach me, day by day",
   "topic": "OCCASIONAL HYMNS > Children's Hymns",
   "section": "CHILDREN'S HYMNS",
   "subsection": "CHILDREN'S HYMNS",
@@ -33029,7 +33111,7 @@
   ],
   "amen": true,
   "author": "Fanny J. Crosby, 1820-1915",
-  "composer": "John R. Sweeney, 1837-1899",
+  "composer": "John R. Sweney, 1837-1899",
   "scripture_ref": "Rev. 6:2",
   "scripture_text": "And he went forth conquering, and to conquer.",
   "stanzas": [
@@ -33111,7 +33193,7 @@
     "On the deep blue sea."
    ],
    [
-    "Comfort every sufferer",
+    "Comfort ev'ry suff'rer",
     "Watching late in pain;",
     "Those who plan some evil",
     "From their sin restrain."
@@ -33511,7 +33593,6 @@
   "stanza_count": 4,
   "has_refrain": true,
   "refrain": [
-   "The Light of the world is Jesus.",
    "Come to the Light, 'tis shining for thee;",
    "Sweetly the Light has dawned upon me;",
    "Once I was blind, but now I can see;",
@@ -33615,7 +33696,7 @@
   "variant": null,
   "type": "hymn",
   "title": "Tell Me the Story of Jesus",
-  "first_line": "Tell me the story most precious",
+  "first_line": "Tell me the story of Jesus",
   "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
   "section": "HYMNS FOR INFORMAL OCCASIONS",
   "subsection": "HYMNS FOR INFORMAL OCCASIONS",
@@ -33635,7 +33716,7 @@
   ],
   "amen": true,
   "author": "Fanny J. Crosby, 1820-1915",
-  "composer": "John R. Sweeney, 1837-1899",
+  "composer": "John R. Sweney, 1837-1899",
   "scripture_ref": "Luke 24:27",
   "scripture_text": "He expounded unto them in all the scriptures the things concerning himself.",
   "stanzas": [
@@ -34524,6 +34605,8 @@
   "has_refrain": true,
   "refrain": [
    "Beautiful words, wonderful words,",
+   "Wonderful words of life.",
+   "Beautiful words, wonderful words,",
    "Wonderful words of life."
   ],
   "amen": true,
@@ -34710,7 +34793,7 @@
     "Work through the sunny noon;",
     "Fill brightest hours with labor,",
     "Rest comes sure and soon;",
-    "Give every flying minute",
+    "Give ev'ry flying minute",
     "Something to keep in store;",
     "Work, for the night is coming,",
     "When man works no more."
@@ -34722,7 +34805,7 @@
     "Work, for daylight flies;",
     "Work till the last beam fadeth,",
     "Fadeth to shine no more;",
-    "Work while the night is darkening,",
+    "Work while the night is dark'ning,",
     "When man's work is o'er."
    ]
   ],
@@ -35025,31 +35108,46 @@
    [
     "To Thee, O God, we render thanks,",
     "To Thee give thanks sincere,",
+    "To Thee give thanks sincere,",
     "Because Thy wondrous works declare",
+    "That Thou art ever near,",
+    "That Thou art ever near,",
     "That Thou art ever near."
    ],
    [
     "Thy righteous judgment, Thou hast said,",
     "Shall in due time appear,",
+    "Shall in due time appear,",
     "And Thou who didst establish it",
+    "Wilt fill the earth with fear,",
+    "Wilt fill the earth with fear,",
     "Wilt fill the earth with fear."
    ],
    [
     "Thou teachest meekness to the proud,",
+    "And makest sinners know,",
     "And makest sinners know",
     "That none is Judge but God alone,",
+    "To honor or bring low,",
+    "To honor or bring low,",
     "To honor or bring low."
    ],
    [
     "Jehovah holds a cup of wrath,",
     "And holds it not in vain,",
+    "And holds it not in vain,",
     "For all the wicked of the earth",
+    "Its bitter dregs shall drain,",
+    "Its bitter dregs shall drain,",
     "Its bitter dregs shall drain."
    ],
    [
     "The God of Israel I will praise",
+    "And all His glory show,",
     "And all His glory show;",
     "The righteous He will high exalt",
+    "And bring the wicked low,",
+    "And bring the wicked low,",
     "And bring the wicked low."
    ]
   ],
@@ -35143,7 +35241,7 @@
    [
     "Lord, Thou hast greatly blessed our land,",
     "Thou hast brought back our captive band,",
-    "Thy pardoning grace has made us free",
+    "Thy pard'ning grace has made us free",
     "And covered our iniquity."
    ],
    [
@@ -35336,7 +35434,7 @@
     "When foes assail with bitter hate."
    ],
    [
-    "Against me slan'drous words are flung",
+    "Against me sland'rous words are flung",
     "From many a false and lying tongue;",
     "Without a cause men hurl at me",
     "The shafts of deadly enmity."
@@ -35427,8 +35525,8 @@
    [
     "Since love appeals to him in vain,",
     "The sinner's slave let him remain;",
-    "Thy good grace partake; against him let his foe be",
-    "turned, His sin be judged, his prayer be spurned."
+    "Against him let his foe be turned,",
+    "His sin be judged, his prayer be spurned."
    ],
    [
     "O God, the Lord, for Thy Name's sake",

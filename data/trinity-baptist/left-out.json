@@ -2325,25 +2325,6 @@
   ]
  },
  {
-  "number": 617,
-  "name": "God the All-terrible! King, who ordainest",
-  "why": "May be under copyright",
-  "type": "hymn",
-  "topic": "OCCASIONAL HYMNS > National",
-  "section": "NATIONAL",
-  "subsection": "NATIONAL",
-  "scripture_ref": "Psalm 46:8-9",
-  "settings": [
-   {
-    "tune": "RUSSIAN HYMN",
-    "meter": "11. 10. 11. 9.",
-    "key": "Eb major",
-    "author": "Alexis Lwoff, 1833",
-    "composer": "Arr. from Henry F. Chorley, 1842 and John Ellerton, 1870"
-   }
-  ]
- },
- {
   "number": 620,
   "name": "Judge Eternal, throned in splendor",
   "why": "May be under copyright",
@@ -3530,7 +3511,7 @@
  },
  {
   "number": 745,
-  "name": "The fool hath said in his heart",
+  "name": "The foolish in their hearts exclaim",
   "why": "Under copyright",
   "type": "hymn",
   "topic": "PSALTER SUPPLEMENT",
@@ -3579,7 +3560,7 @@
    {
     "tune": "RELEASE",
     "meter": "C.M.D.",
-    "key": "C minor",
+    "key": "Eb major",
     "author": "From PSALM 55; Helen Otte, 1984",
     "composer": "Danish melody"
    }
