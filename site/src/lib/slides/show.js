@@ -55,6 +55,7 @@ export function show(first, start, how, done, apart) {
     if (cur.slides?.[i]) { turn++; at = i; note = ''; black = false; return paint() }
     const x = beside(d); if (x) { black = false; return open(x, d < 0 ? -1 : 0) }
   }
+  const first$ = () => { black = false; open(cur, 0) }, last$ = () => { black = false; open(cur, -1) }
   function verse(n) { const i = cur.slides?.findIndex((s) => s.v === n - 1) ?? -1; if (i >= 0) { at = i; black = false; paint() } }
   // The slides `d` places on from the one showing, through the queue, as far as they are made
   function near(d) {
@@ -128,7 +129,7 @@ export function show(first, start, how, done, apart) {
       el('section', { className: 'right' }, el('h2', { textContent: 'Next' }), ui.next, ui.grid),
     )
   } else {
-    ui.bar = el('div', { className: 'bar' }, button('←', () => step(-1), { title: 'Back (H or ←)', className: 'turns' }), button('→', () => step(1), { title: 'Next (L or →)', className: 'turns' }), bar, el('div', { className: 'finds' }, ...finders(), button('Full screen', () => fullscreen(true), { title: 'Full screen (F)', hidden: !document.fullscreenEnabled && !barred })), button('Close', end, { className: 'end' }))
+    ui.bar = el('div', { className: 'bar' }, button('←', () => step(-1), { title: 'Back (H or ←)', className: 'turns' }), button('→', () => step(1), { title: 'Next (L or →)', className: 'turns' }), bar, el('div', { className: 'finds' }, ...finders(), button('Full screen', () => fullscreen(true), { title: 'Full screen (F)', hidden: !document.fullscreenEnabled && !barred })), button('Exit', end, { title: 'Exit (Esc)', className: 'end' }))
     root.append(stage, ui.bar, say)
   }
 
@@ -181,10 +182,10 @@ export function show(first, start, how, done, apart) {
   let picks = [], sel = 0, kind = 'hymns'
   const commands = () => [
     ['Find a hymn…', () => ask('hymns'), 'O'], ['Jump to a hymn from this session…', () => ask('jump'), 'J'],
-    ['Next slide', () => step(1), 'L'], ['Previous slide', () => step(-1), 'H'], [modeOf(cur) === 'music' ? 'Hide the music for this hymn' : 'Show the music for this hymn', flipMusic, 'M'],
+    ['Next slide', () => step(1), 'L'], ['Previous slide', () => step(-1), 'H'], ['First slide', first$, 'gg'], ['Last slide', last$, 'G'], [modeOf(cur) === 'music' ? 'Hide the music for this hymn' : 'Show the music for this hymn', flipMusic, 'M'],
     [look.name ? 'Hide the hymn name' : 'Show the hymn name', () => flip('name'), 'N'], [look.verse ? 'Hide the verse' : 'Show the verse', () => flip('verse'), 'V'], [look.count ? 'Hide the slide number' : 'Show the slide number', () => flip('count'), 'C'],
     [look.bg === 'dark' ? 'Light background' : 'Dark background', flipBg, 'D'], [black ? 'Show the slide again' : 'Blank the screen', () => { black = !black; paint() }, 'B'],
-    ...(inWindow ? [[win ? 'Bring the slide window forward' : 'Open the slide window', () => popup()]] : []), ['Full screen', () => fullscreen(true), 'F'], ['End the presentation', end],
+    ...(inWindow ? [[win ? 'Bring the slide window forward' : 'Open the slide window', () => popup()]] : []), ['Full screen', () => fullscreen(true), 'F'], ['Exit the presentation', end],
   ]
   function sessionHymns() { // the queue in its order, then the others, the last shown first
     const seen = new Map(session().map((x) => [x.id, x])), queued = new Set(list.map((x) => x.id))
@@ -217,8 +218,10 @@ export function show(first, start, how, done, apart) {
   ask$.addEventListener('click', (e) => { if (e.target === ask$) shut() })
 
   // --- Keys, the same in both windows; a clicker sends the page or arrow keys
+  let g = -1e4 // when a first g was pressed
   function keys(e) {
     if (over) return
+    if (e.key !== 'Escape') back()
     const stop = () => { e.preventDefault(); e.stopImmediatePropagation() }
     if (e.target.closest?.('.drop')?.querySelector('[aria-expanded=true]')) return // an open list takes its own keys
     const move = vimMove(e); if (move && !ask$.hidden) { stop(); return pickBy(move) }
@@ -232,24 +235,29 @@ export function show(first, start, how, done, apart) {
     }
     const on = e.target.closest?.('button')
     if (on && (e.key === 'Enter' || e.key === ' ')) { if (!on.matches('.dropbtn')) e.stopImmediatePropagation(); return }
+    if (e.key === 'g') { stop(); if (e.timeStamp - g < 1000) { g = -1e4; first$() } else g = e.timeStamp; return } // gg, as in vim
+    g = -1e4; if (e.key === 'G') { stop(); return last$() }
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key
     const act = {
       ArrowRight: () => step(1), ArrowDown: () => step(1), PageDown: () => step(1), ' ': () => step(1), Enter: () => step(1), ArrowLeft: () => step(-1), ArrowUp: () => step(-1), PageUp: () => step(-1), Backspace: () => step(-1),
-      Home: () => open(cur, 0), End: () => open(cur, -1), l: () => step(1), h: () => step(-1), o: () => { window.focus(); ask('hymns') }, '/': () => { window.focus(); ask('hymns') }, j: () => { window.focus(); ask('jump') }, ':': () => { window.focus(); ask('commands') }, m: flipMusic, n: () => flip('name'), v: () => flip('verse'), c: () => flip('count'), d: flipBg, b: () => { black = !black; paint() }, '.': () => { black = !black; paint() },
+      Home: first$, End: last$, l: () => step(1), h: () => step(-1), o: () => { window.focus(); ask('hymns') }, '/': () => { window.focus(); ask('hymns') }, j: () => { window.focus(); ask('jump') }, ':': () => { window.focus(); ask('commands') }, m: flipMusic, n: () => flip('name'), v: () => flip('verse'), c: () => flip('count'), d: flipBg, b: () => { black = !black; paint() }, '.': () => { black = !black; paint() },
       f: () => fullscreen(true), Escape: () => { if (!inWindow) end() },
     }[k] || (/^[1-9]$/.test(k) && (() => verse(+k)))
     if (act) { stop(); act() }
   }
 
   // --- The screens
-  let win = null, lock, idle, was = false, tried = false // tried: a swipe up has been left to the browser
+  let win = null, lock, idle, was = false, dropped = false, tried = false // dropped: Esc closed a list, and the browser's full screen with it; tried: a swipe up has been left to the browser
   function fullscreen(asked) {
     if (barred) { if (asked) { tried = false; note = 'Swipe up on the slide to shrink the browser’s bars. To be rid of them, use Share, then Add to Home Screen, and open the hymnal from there.'; paint() } return }
     const e = inWindow ? win?.stage : root, d = e?.ownerDocument; if (!e) return
     if (d.fullscreenElement) return d.exitFullscreen()
-    e.requestFullscreen?.().then(() => { was = true; d.defaultView.navigator.keyboard?.lock?.(['Escape']).catch(() => {}) }).catch(() => {}) // without it (iPhone), the show still fills the window
+    e.requestFullscreen?.().then(() => { was = true; dropped = false; d.defaultView.navigator.keyboard?.lock?.(['Escape']).catch(() => {}) }).catch(() => {}) // without it (iPhone), the show still fills the window
   }
-  const left = () => { if (!document.fullscreenElement && was && !inWindow) { was = false; if (ask$.hidden) end(); else shut() } }
+  // Where the browser lets a page have Esc (keyboard.lock: Chrome, Edge), Esc in a list only closes the list. Elsewhere (Brave, Firefox, Safari)
+  // it also leaves full screen, which a page can't stop, and can undo only at a key or click: so the next one does.
+  const left = () => { calm(); if (!document.fullscreenElement && was && !inWindow) { was = false; if (ask$.hidden) end(); else { dropped = true; shut() } } }
+  const back = () => { if (dropped && !over && !document.fullscreenElement) fullscreen() }
   async function popup() {
     if (win) return win.w.focus()
     let place = 'popup,width=1280,height=720'
@@ -271,6 +279,15 @@ export function show(first, start, how, done, apart) {
   }
   // Under a finger the bar stays away until a swipe up, then long enough to reach for it
   const wake = () => { root.classList.remove('idle'); clearTimeout(idle); idle = setTimeout(() => root.classList.add('idle'), touch ? 4000 : 2500) }
+  // Only a mouse that really moves wakes the bar: browsers also send pointermove when the page changes under a still one, or when a touchpad is brushed
+  let spot = null, far = 0, seen = 0
+  const calm = () => { spot = null }
+  function mouse(e) {
+    if (e.pointerType === 'touch') return
+    const d = spot ? Math.hypot(e.screenX - spot[0], e.screenY - spot[1]) : 0
+    far = e.timeStamp - seen > 300 ? d : far + d; seen = e.timeStamp; spot = [e.screenX, e.screenY]
+    if (d && (far > 12 || !root.classList.contains('idle'))) wake()
+  }
   const awake = async () => { try { if (document.visibilityState === 'visible') lock = await navigator.wakeLock?.request('screen') } catch {} }
   const bye = () => win?.w.close()
   const tick = setInterval(() => { if (ui.clock) ui.clock.textContent = `${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}  ·  ${time(Date.now() - began)}` }, 500)
@@ -278,7 +295,7 @@ export function show(first, start, how, done, apart) {
     if (over) return; over = true
     removeEventListener('keydown', keys, true); removeEventListener('pagehide', bye); document.removeEventListener('fullscreenchange', left); document.removeEventListener('visibilitychange', awake)
     clearTimeout(idle); clearInterval(tick); lock?.release().catch(() => {}); bye(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {})
-    removeEventListener('resize', paint); dlg.close(); dlg.remove(); if (!inWindow) { delete html.dataset.show; delete html.dataset.barred }
+    removeEventListener('resize', paint); removeEventListener('resize', calm); dlg.close(); dlg.remove(); if (!inWindow) { delete html.dataset.show; delete html.dataset.barred }
     done(); if (barred) scrollTo(0, top)
   }
   stage.addEventListener('click', (e) => step(e.clientX < innerWidth / 3 ? -1 : 1))
@@ -311,10 +328,12 @@ export function show(first, start, how, done, apart) {
     x.addEventListener('touchstart', touchDown, { passive: true }); x.addEventListener('touchmove', touchMove, { passive: false })
     x.addEventListener('touchend', touchUp); x.addEventListener('touchcancel', touchUp)
   }
-  root.addEventListener('pointermove', (e) => { if (e.pointerType !== 'touch') wake() }); ui.bar?.addEventListener('pointerdown', wake); dlg.addEventListener('cancel', (e) => { e.preventDefault(); if (!ask$.hidden) shut(); else if (!inWindow) end() })
+  root.addEventListener('pointermove', mouse); addEventListener('resize', calm); root.addEventListener('click', back); ui.bar?.addEventListener('pointerdown', wake)
+  ui.bar?.addEventListener('click', (e) => { if (e.detail && !over && ask$.hidden) dlg.focus() }) // a button clicked doesn't keep the focus, which would keep the bar up
+  dlg.addEventListener('cancel', (e) => { e.preventDefault(); if (!ask$.hidden) shut(); else if (!inWindow) end() })
   addEventListener('keydown', keys, true); addEventListener('pagehide', bye); document.addEventListener('fullscreenchange', left); document.addEventListener('visibilitychange', awake)
   if (touch && !inWindow) addEventListener('resize', paint); if (barred) html.dataset.barred = ''
-  document.body.append(dlg); dlg.showModal(); dlg.focus(); if (touch) root.classList.add('idle'); else wake(); awake(); paint()
+  document.body.append(dlg); dlg.showModal(); dlg.focus(); if (touch || apart) root.classList.add('idle'); else wake(); awake(); paint()
   if (inWindow) popup(); else fullscreen()
   open(cur, start).then(makeAll)
 }
