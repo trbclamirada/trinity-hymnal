@@ -3,10 +3,11 @@
 // this book's words fitted under the melody and moved to this book's key. The page plays them with
 // pulpweaver4-music-player. SCORES=none (or a comma list like trinity-baptist/3) in the environment limits which.
 import fs from 'node:fs'
-import { readMusicXml, tuneToAbc, engraveAbc } from 'pulpweaver4-music'
+import { createHash } from 'node:crypto'
+import * as engraver from 'pulpweaver4-music'
 import { toHtml } from 'hast-util-to-html'
 import { moved } from 'pulpweaver4-music-player'
-import { pageOptions } from './engraving.js'
+import { lineBreaks, pageOptions } from './engraving.js'
 import { ROOT } from './root.js'
 
 const ONLY = process.env.SCORES ? new Set(process.env.SCORES.split(',')) : null
@@ -51,6 +52,21 @@ function keyAfter(abc, t, bookKey) {
   return { fifths, mode: minor(parseKey(bookKey)?.fifths === fifths ? bookKey : /^K:\s*(\S*)/m.exec(abc)?.[1]) ? 'minor' : 'major' }
 }
 
+// Finding the breaks takes longer than the engraving, so they are kept from one build to the next, by all that they depend on
+const KEPT = 'node_modules/.cache/line-breaks', HOW = fs.readFileSync('src/lib/engraving.js', 'utf8') + (await engraver.engraverVersion())
+/** Where the systems end: with the lines of the words, or left to the engraver when that fails. */
+async function breaksFor(abc, s, t) {
+  if (!s.stanzas?.length) return []
+  const { stanzas, refrain, ...rest } = pageOptions(s, t), file = `${KEPT}/${createHash('sha1').update(JSON.stringify([HOW, abc, stanzas, refrain, rest])).digest('hex')}.json`
+  if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'))
+  try {
+    const fit = engraver.underlayAbc(abc, { stanzas, refrain })
+    const breaks = await lineBreaks(engraver, fit.abc, s.stanzas.map((x, i) => (i ? x : [...x, ...(s.refrain || [])])), rest)
+    fs.mkdirSync(KEPT, { recursive: true }); fs.writeFileSync(`${file}.${process.pid}`, JSON.stringify(breaks)); fs.renameSync(`${file}.${process.pid}`, file) // whole at once, for a build beside this one
+    return breaks
+  } catch (err) { console.warn(`line breaks, ${s.number} ${s.variant || ''}: ${err.message}`); return [] }
+}
+
 const made = new Map()
 /** The score for one setting of a hymn, or null: { systems: [svg html], timing, verses, ... }. */
 export async function score(book, slug, s) {
@@ -61,10 +77,11 @@ export async function score(book, slug, s) {
   let out = null
   try {
     const src = fs.readFileSync(`${ROOT}/data/${book}/notation/${n.file}`, 'utf8')
-    const abc = n.file.endsWith('.musicxml') ? tuneToAbc(readMusicXml(src)) : src
+    const abc = n.file.endsWith('.musicxml') ? engraver.tuneToAbc(engraver.readMusicXml(src)) : src
     const t = shift(abc, s.key)
-    const e = await engraveAbc(abc, pageOptions(s, t))
-    out = { ...n, abc, transpose: t, systems: e.systems.map((y) => toHtml(y.svg)), timing: e.timing, key: keyAfter(abc, t, s.key), verses: s.stanzas?.length || 1, warnings: e.warnings, moved: t ? `${t > 0 ? 'up' : 'down'} ${Math.abs(t)} semitone${Math.abs(t) > 1 ? 's' : ''}` : '' }
+    const breaks = await breaksFor(abc, s, t)
+    const e = await engraver.engraveAbc(abc, pageOptions({ ...s, breaks }, t))
+    out = { ...n, abc, breaks, transpose: t, systems: e.systems.map((y) => toHtml(y.svg)), timing: e.timing, key: keyAfter(abc, t, s.key), verses: s.stanzas?.length || 1, warnings: e.warnings, moved: t ? `${t > 0 ? 'up' : 'down'} ${Math.abs(t)} semitone${Math.abs(t) > 1 ? 's' : ''}` : '' }
   } catch (err) {
     console.warn(`score ${key}: ${err.message}`)
   }

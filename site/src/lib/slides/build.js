@@ -2,6 +2,7 @@
 // 1280 x 720 px, draws the thumbnails, the show, the presenter's previews and the PowerPoint.
 // A deck is what src/lib/deck.js gives for a hymn; a look is { font, bg, name, verse, count }.
 import { toHtml } from 'hast-util-to-html'
+import { lineBreaks } from '../engraving.js'
 export const W = 1280, H = 720, WIDE = 1120
 const BODY = 600, LEAD = 1.35, MAX = 60, WHOLE = 44, MIN = 34
 export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '000000', ink: 'F2F3F6' } }
@@ -60,20 +61,22 @@ async function engrave(set, verse, amen, font) {
   const k = JSON.stringify([set.abc, set.transpose, set.stanzas[verse], verse, amen, font])
   if (!engraved.has(k)) {
     engraver ??= import('pulpweaver4-music')
-    const { engraveAbc, underlayAbc } = await engraver
+    const M = await engraver, { engraveAbc, underlayAbc } = M
     // Fitted alone a verse usually sits better, but some fit only by the phrases all the verses share (pulpweaver4-music#85)
     const refrain = set.refrain?.length ? set.refrain.join('\n') : undefined
     let fit = underlayAbc(set.abc, { stanzas: [set.stanzas[verse].join('\n')], refrain }), missed = fit.warnings.map((w) => w.replace('stanza 1', `verse ${verse + 1}`))
+    const lines = [...set.stanzas[verse], ...(set.refrain || [])]
     if (missed.length && set.stanzas.length > 1 && !(refrain && verse)) {
       const all = underlayAbc(set.abc, { stanzas: set.stanzas.map((x) => x.join('\n')), refrain })
       const line = all.underlay?.split('\n').filter((x) => x.startsWith('w:'))[verse]
       if (line && !all.warnings.some((w) => w.startsWith(`stanza ${verse + 1},`))) { fit = underlayAbc(set.abc, { underlay: line }); missed = [] }
     }
     // With the words set, the headers go: they would print as a credit under every verse (pulpweaver4-music#86)
-    const e = await engraveAbc(fit.abc.replace(HEAD, ''), {
+    const abc = fit.abc.replace(HEAD, ''), o = {
       staffWidth: 860, transpose: set.transpose, amen: amen ? 'add' : 'none', omitStanzaNumbers: true, showChords: false, lyricSize: 2.6, systemPadding: 0.4,
       ...(font && { fontFamily: fontOf(font).css.replaceAll('"', "'") }),
-    })
+    }
+    const e = await engraveAbc(abc, { ...o, forcedBreaks: await lineBreaks(M, abc, [lines], o) })
     const like = font ? wordsLike(font) : 1
     const sized = (svg) => (like === 1 ? svg : svg.replace(/<text\b[^>]*\bclass="[^"]*\blyric\b[^>]*>/g, (t) => t.replace(/font-size="([\d.]+)"/, (_, n) => `font-size="${(n * like).toFixed(2)}"`)))
     engraved.set(k, { systems: e.systems.map((s) => ({ width: s.width, height: s.height, svg: sized(toHtml(s.svg)) })), warnings: missed })

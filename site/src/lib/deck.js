@@ -11,7 +11,7 @@ export async function deckFor(book, h) {
     settings: h.settings.map((s, i) => { const w = s.stanzas?.length ? s : s0; return { // a setting without its own words uses the first one's
       tune: s.tune || s.variant || `Setting ${i + 1}`, meter: s.meter, key: [pretty(s.key), s.time_signature].filter(Boolean).join(', '), credits: credits(s).map(([k, v]) => `${k}: ${v}`),
       stanzas: w.stanzas, refrain: w.refrain, amen: !!s.amen,
-      ...(scores[i] && { abc: scores[i].abc, transpose: scores[i].transpose, unsure: !scores[i].confident, source: `Music from ${SOURCE_NAMES[scores[i].source]}. ${scores[i].license}` }),
+      ...(scores[i] && { abc: scores[i].abc, breaks: scores[i].breaks, transpose: scores[i].transpose, unsure: !scores[i].confident, source: `Music from ${SOURCE_NAMES[scores[i].source]}. ${scores[i].license}` }),
     } }),
   }
 }
