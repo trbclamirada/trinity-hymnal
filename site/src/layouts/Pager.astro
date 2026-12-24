@@ -6,14 +6,14 @@ const { groups, short } = Astro.props
 ---
 <div class="split">
   <nav class:list={['jump', { short }]} aria-label="Sections">
-    <button type="button" class="all" hidden>Show one</button>
+    <button type="button" class="all" hidden>One at a time</button>
     {groups.map((g, i) => <>{g.under && g.under !== groups[i - 1]?.under && <b>{g.under}</b>}<a href={`#${g.id}`} data-under={g.under || undefined}>{g.head}</a></>)}
   </nav>
   <div class="pages">
     <div class="turn" hidden>
       <a rel="prev"><span aria-hidden="true">←</span> <span class="word">Previous</span></a>
       <input type="text" aria-label="Section" placeholder="All sections" autocomplete="off" spellcheck="false" inputmode={short ? 'none' : undefined} />
-      <button type="button" class="every" aria-label="Show one section">One</button>
+      <button type="button" class="every" aria-label="One section at a time">One</button>
       <a rel="next"><span class="word">Next</span> <span aria-hidden="true">→</span></a>
     </div>
     <slot />
@@ -38,7 +38,7 @@ const { groups, short } = Astro.props
       for (const s of secs) s.hidden = !every && s !== sec
       for (const a of links) if (!every && a.hash === '#' + sec.id) { a.setAttribute('aria-current', 'true'); const n = nav.getBoundingClientRect(), r = a.getBoundingClientRect(); if (r.top < n.top || r.bottom > n.bottom) nav.scrollTop += r.top - n.top - n.height / 3; if (r.left < n.left || r.right > n.right) nav.scrollLeft += r.left - n.left - 16 } else a.removeAttribute('aria-current')
       split.dataset.every = every
-      all.textContent = every ? 'Show one' : 'Show all'; back.textContent = every ? 'One' : 'All'; back.setAttribute('aria-label', every ? 'Show one section' : 'Show all sections')
+      all.textContent = every ? 'One at a time' : 'All sections'; back.textContent = every ? 'One' : 'All'; back.setAttribute('aria-label', every ? 'One section at a time' : 'All sections')
       try { sessionStorage[key] = every ? '' : sec.id } catch {}
     }
     const target = () => document.getElementById(decodeURIComponent(location.hash.slice(1)))
