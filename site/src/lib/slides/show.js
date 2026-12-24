@@ -2,17 +2,19 @@
 // becomes the controller: the slide showing, the next one, a grid around it, the queue and the switches.
 // Either way hymns can be found, shown and queued without leaving.
 import { build, draw, fill, el } from './build.js'
-import { settings, setting as save, queue, setQueue, session, remember } from './store.js'
+import { settings, setting as save, queue, setQueue, session, remember, usedMusic } from './store.js'
 import { dropdown, vimMove } from '../dropdown.js'
 import { loadRows, find, item as match } from '../search.js'
 
 const decks = new Map()
 const deckOf = (id) => { if (!decks.has(id)) decks.set(id, fetch(`/deck/${id}.json`).then((r) => { if (!r.ok) throw new Error(`no slides (${r.status})`); return r.json() }).then((d) => { if (!d) throw new Error('its words are only on the page image'); return d }).catch((e) => { decks.delete(id); throw e })); return decks.get(id) }
+/** The hymn's page has its deck already: no need to fetch it. */
+export const known = (deck) => decks.set(deck.id, Promise.resolve(deck))
 const button = (text, onclick, props = {}) => el('button', { type: 'button', textContent: text, onclick, ...props })
 const time = (ms) => { const s = Math.max(0, Math.floor(ms / 1000)), p = (n) => String(n).padStart(2, '0'); return `${s >= 3600 ? `${Math.floor(s / 3600)}:` : ''}${p(Math.floor(s / 60) % 60)}:${p(s % 60)}` }
 
 /** Presents `first` ({ id, title, tune, verses, mode }) from slide `start`, then what is queued. `done` runs when it ends.
- *  With `apart`, a look laid over the settings, it is only this hymn, and nothing is saved: not the switches, the queue or the session. */
+ *  With `apart`, a look laid over the settings, it is only this hymn, and nothing is saved (not the switches, the queue or the session) but that music was shown. */
 export function show(first, start, how, done, apart) {
   const setting = apart ? () => {} : save, saved = apart ? [] : queue(), known = saved.findIndex((x) => x.id === first.id)
   let list = known < 0 ? [first, ...saved] : saved.map((x, i) => (i === known ? first : x))
@@ -47,6 +49,7 @@ export function show(first, start, how, done, apart) {
     if (me !== turn || over) return
     if (x.error) { note = `${x.title}: ${x.error}.`; return paint() }
     if (cur !== x || !x.shown) { x.shown = true; if (!apart) remember([x], Date.now()) }
+    if (modeOf(x) === 'music') usedMusic()
     cur = x; at = Math.max(0, Math.min(x.slides.length - 1, i < 0 ? x.slides.length + i : i)); note = ''; paint()
   }
   function step(d) {
@@ -78,6 +81,7 @@ export function show(first, start, how, done, apart) {
     if (over || rev !== x.rev || !list.includes(x)) return // changed again meanwhile
     const now = x === cur && s && !next.error ? same(next) : []
     Object.assign(x, next); if (x === cur) at = now.length ? now[Math.floor(part * now.length)][1] : Math.max(0, Math.min(at, x.slides.length - 1))
+    if (x === cur && !x.error && modeOf(x) === 'music') usedMusic()
     paint()
   }
   function flip(k) { look = { ...look, [k]: !look[k] }; setting({ [k]: look[k] }); redraw() }

@@ -16,3 +16,7 @@ export function remember(hymns, shown = 0) {
   for (const x of hymns) all.set(x.id, { ...slim(x), shown: shown || all.get(x.id)?.shown || 0 })
   try { sessionStorage['slides.session'] = JSON.stringify([...all.values()]) } catch {}
 }
+/** Whether slides with music were shown or saved on this device lately. Two weeks: they are used on Sundays, and one may be missed. */
+const LATELY = 14 * 864e5
+export const usedMusic = () => write('slides.music', Date.now())
+export const usesMusic = () => { const ago = Date.now() - read('slides.music', 0); return ago >= 0 && ago < LATELY }

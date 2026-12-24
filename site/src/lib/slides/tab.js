@@ -1,7 +1,7 @@
 // A hymn's Slides tab: the choices, the previews, the queue, and the ways to use them
-import { build, draw, el, installed } from './build.js'
-import { settings, setting, queue, setQueue } from './store.js'
-import { show } from './show.js'
+import { build, draw, el, installed, warm } from './build.js'
+import { settings, setting, queue, setQueue, usedMusic, usesMusic } from './store.js'
+import { show, known } from './show.js'
 import { combobox } from '../dropdown.js'
 
 const COMMON = ['Georgia', 'Times New Roman', 'Garamond', 'Palatino Linotype', 'Book Antiqua', 'Cambria', 'Arial', 'Calibri', 'Helvetica', 'Tahoma', 'Trebuchet MS', 'Verdana']
@@ -11,6 +11,7 @@ export function setupSlides() {
   const deck = JSON.parse(data.textContent), panel = document.querySelector('#p-slides'), form = panel.querySelector('form'), f = form.elements
   const $ = (q) => panel.querySelector(q), thumbs = $('.thumbs'), msg = $('#deckmsg'), note = $('#decknote'), verses = $('#verses'), uses = ['#present', '#window', '#enqueue', '#pptx'].map($), save = $('#pptx')
   let run = 0, slides = null, ready = false
+  known(deck)
   const tune = () => +(f.tune?.value ?? 0), set = () => deck.settings[tune()]
   const chosen = () => [...verses.querySelectorAll('input:checked')].map((x) => +x.value)
   const entry = () => ({ id: deck.id, title: [deck.number, deck.name].filter(Boolean).join('  '), tune: tune(), verses: chosen().length === set().stanzas.length ? null : chosen(), mode: set().abc ? f.mode.value : null })
@@ -79,10 +80,24 @@ export function setupSlides() {
     const { mode, tune } = b.dataset
     b.addEventListener('click', () => show({ ...entry(), tune: +tune, verses: null, mode }, 1, 'here', () => b.focus(), { mode, font: '', bg: document.documentElement.dataset.theme || 'light' }))
   }
+  // For a reader who has lately used slides with music, the ones of the tune on the Music tab are engraved before they are asked for, so that
+  // they open at once. Not until the tab has been open a moment, so that nothing is done for hymns only passed by, nor where data is to be saved
+  let soon
+  const ahead = () => {
+    clearTimeout(soon)
+    if (!usesMusic() || navigator.connection?.saveData) return
+    soon = setTimeout(async () => {
+      const b = [...document.querySelectorAll('.asslides[data-mode=music]')].find((x) => x.offsetParent), s = b && deck.settings[+b.dataset.tune]
+      if (!s?.abc || document.hidden) return
+      const go = () => !!b.offsetParent && !document.hidden // left for another tab, it stops, and goes on when back
+      try { for (const font of new Set(['', settings().mode === 'music' ? settings().font : ''])) await warm(s, font, go) } catch (e) { console.warn('slides ahead of time:', e) } // '' is Quick Slides'
+    }, 800)
+  }
+  addEventListener('view', ahead); document.addEventListener('visibilitychange', ahead); ahead()
   $('#enqueue').addEventListener('click', () => { const q = queue(), x = entry(), i = q.findIndex((y) => y.id === x.id); setQueue(i < 0 ? [...q, x] : q.map((y, j) => (j === i ? x : y))); msg.textContent = i < 0 ? 'Added to the queue.' : 'Updated in the queue.' })
   save.addEventListener('click', async () => {
     save.disabled = true; msg.textContent = 'Making the PowerPoint…'
-    try { const { powerpoint } = await import('./pptx.js'); await powerpoint(deck, slides, settings(), f.mode.value); msg.textContent = 'PowerPoint downloaded.' } catch (e) { console.error(e); msg.textContent = `Could not make the PowerPoint: ${e.message}` }
+    try { const { powerpoint } = await import('./pptx.js'); await powerpoint(deck, slides, settings(), f.mode.value); if (f.mode.value === 'music') usedMusic(); msg.textContent = 'PowerPoint downloaded.' } catch (e) { console.error(e); msg.textContent = `Could not make the PowerPoint: ${e.message}` }
     save.disabled = false
   })
   addEventListener('themechange', () => { fill(); paint() }); addEventListener('queuechange', queued); addEventListener('storage', (e) => { if (e.key === 'slides.queue') queued() })

@@ -1,8 +1,6 @@
 // A hymn as slides: a title, then each verse as words or as engraved music. Runs in the browser. One design,
 // 1280 x 720 px, draws the thumbnails, the show, the presenter's previews and the PowerPoint.
 // A deck is what src/lib/deck.js gives for a hymn; a look is { font, bg, name, verse, count }.
-import { toHtml } from 'hast-util-to-html'
-import { lineBreaks } from '../engraving.js'
 export const W = 1280, H = 720, WIDE = 1120
 const BODY = 600, LEAD = 1.35, MAX = 60, WHOLE = 44, MIN = 34
 export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '000000', ink: 'F2F3F6' } }
@@ -48,50 +46,61 @@ function shrink(lines, font) {
 }
 
 // --- Music: one verse at a time, two systems a slide, with bigger words than on the page
-let engraver
 const engraved = new Map()
-const HEAD = /^(?:[TCSZO]:|%%(?:metre|composer|harmonizer|words|source|translator|tune)\b).*\n/gm
 // The engraver measures words in Liberation Serif whatever font it draws (pulpweaver4-music#87), so another font's words are drawn at the size that takes the same width
 const SAMPLE = 'The Lord my God shall reign for evermore, and all his works shall praise his name'
 function wordsLike(name) {
   const w = (f) => { pen.font = `40px ${f}`; return pen.measureText(SAMPLE).width }
   return Math.min(1.1, (0.95 * w('"Liberation Serif"')) / w(fontOf(name).css)) // a little less, since single words vary
 }
-async function engrave(set, verse, amen, font) {
+// The engraving is done in a worker, so that the page stays smooth; in the page itself where the worker can't start
+let worker, jobs = new Map(), last = 0
+const here = async (job) => (await import('./engrave.js')).engraveVerse(job)
+function inWorker(job) {
+  if (worker === undefined) {
+    try {
+      worker = new Worker(new URL('./engrave-worker.js', import.meta.url), { type: 'module' })
+      worker.onmessage = ({ data: { id, out, error } }) => { const j = jobs.get(id); jobs.delete(id); if (error === undefined) j?.done(out); else j?.fail(new Error(error)) }
+      worker.onerror = (e) => { console.warn('engraving in the page, not a worker:', e.message); worker.terminate(); worker = null; const left = [...jobs.values()]; jobs.clear(); for (const j of left) here(j.job).then(j.done, j.fail) }
+    } catch { worker = null }
+  }
+  if (!worker) return here(job)
+  return new Promise((done, fail) => { jobs.set(++last, { job, done, fail }); worker.postMessage({ id: last, job }) })
+}
+/** A verse engraved, once: what is asked for while it is under way waits for the same one. */
+function engrave(set, verse, amen, font) {
   const k = JSON.stringify([set.abc, set.transpose, set.stanzas[verse], verse, amen, font])
   if (!engraved.has(k)) {
-    engraver ??= import('pulpweaver4-music')
-    const M = await engraver, { engraveAbc, underlayAbc } = M
-    // Fitted alone a verse usually sits better, but some fit only by the phrases all the verses share (pulpweaver4-music#85)
-    const refrain = set.refrain?.length ? set.refrain.join('\n') : undefined
-    let fit = underlayAbc(set.abc, { stanzas: [set.stanzas[verse].join('\n')], refrain }), missed = fit.warnings.map((w) => w.replace('stanza 1', `verse ${verse + 1}`))
-    const lines = [...set.stanzas[verse], ...(set.refrain || [])]
-    if (missed.length && set.stanzas.length > 1 && !(refrain && verse)) {
-      const all = underlayAbc(set.abc, { stanzas: set.stanzas.map((x) => x.join('\n')), refrain })
-      const line = all.underlay?.split('\n').filter((x) => x.startsWith('w:'))[verse]
-      if (line && !all.warnings.some((w) => w.startsWith(`stanza ${verse + 1},`))) { fit = underlayAbc(set.abc, { underlay: line }); missed = [] }
-    }
-    // With the words set, the headers go: they would print as a credit under every verse (pulpweaver4-music#86)
-    const abc = fit.abc.replace(HEAD, ''), o = {
-      staffWidth: 860, transpose: set.transpose, amen: amen ? 'add' : 'none', omitStanzaNumbers: true, showChords: false, lyricSize: 2.6, systemPadding: 0.4,
-      ...(font && { fontFamily: fontOf(font).css.replaceAll('"', "'") }),
-    }
-    const e = await engraveAbc(abc, { ...o, forcedBreaks: await lineBreaks(M, abc, [lines], o) })
-    const like = font ? wordsLike(font) : 1
-    const sized = (svg) => (like === 1 ? svg : svg.replace(/<text\b[^>]*\bclass="[^"]*\blyric\b[^>]*>/g, (t) => t.replace(/font-size="([\d.]+)"/, (_, n) => `font-size="${(n * like).toFixed(2)}"`)))
-    engraved.set(k, { systems: e.systems.map((s) => ({ width: s.width, height: s.height, svg: sized(toHtml(s.svg)) })), warnings: missed })
+    const { abc, transpose, stanzas, refrain } = set
+    const making = inWorker({ set: { abc, transpose, stanzas, refrain }, verse, amen, fontFamily: font ? fontOf(font).css.replaceAll('"', "'") : undefined }).then((e) => {
+      const like = font ? wordsLike(font) : 1
+      const sized = (svg) => (like === 1 ? svg : svg.replace(/<text\b[^>]*\bclass="[^"]*\blyric\b[^>]*>/g, (t) => t.replace(/font-size="([\d.]+)"/, (_, n) => `font-size="${(n * like).toFixed(2)}"`)))
+      return { ...e, systems: e.systems.map((s) => ({ ...s, svg: sized(s.svg) })) }
+    })
+    making.catch(() => engraved.delete(k)) // the next to ask tries again
+    engraved.set(k, making)
   }
   return engraved.get(k)
 }
+/** Engraves a tune's verses before they are asked for, as `build` will want them. One at a time, so that anything the reader asks for waits for one verse at most. Stops when `go()` is false. */
+export async function warm(set, font, go) {
+  const n = set.stanzas.length
+  for (let v = 0; v < n; v++) { while (asked && go()) await new Promise((r) => setTimeout(r, 200)); if (!go()) return; await engrave(set, v, !!set.amen && v === n - 1, font) }
+}
+let asked = 0 // builds with music under way
 
 /** `o` is { mode: 'words' | 'music', tune, verses, font }. A slide has `v`, the verse it belongs to. */
 export async function build(deck, o) {
+  if (o.mode !== 'music') return make(deck, o)
+  asked++; try { return await make(deck, o) } finally { asked-- }
+}
+async function make(deck, o) {
   const set = deck.settings[o.tune], slides = [], warnings = new Set()
   const last = o.verses.at(-1), label = (v) => (set.stanzas.length > 1 ? `Verse ${v + 1}` : '')
   slides.push({ kind: 'title', credits: [set.tune, ...set.credits, ...deck.copyright, ...(o.mode === 'music' ? [set.source] : [])].filter(Boolean) })
   for (const v of o.verses) {
     if (o.mode === 'music') {
-      const { systems, warnings: w } = await engrave(set, v, set.amen && v === last, o.font)
+      const { systems, warnings: w } = await engrave(set, v, !!set.amen && v === last, o.font)
       w.forEach((x) => warnings.add(x))
       const alt = [...set.stanzas[v], ...(set.refrain || [])].join(' / ')
       for (let i = 0; i < systems.length; i += 2) slides.push({ kind: 'music', v, systems: systems.slice(i, i + 2), label: label(v), alt })
