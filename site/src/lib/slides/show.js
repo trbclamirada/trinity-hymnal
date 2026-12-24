@@ -242,9 +242,9 @@ export function show(first, start, how, done, apart) {
   }
 
   // --- The screens
-  let win = null, lock, idle, was = false
+  let win = null, lock, idle, was = false, tried = false // tried: a swipe up has been left to the browser
   function fullscreen(asked) {
-    if (barred) { if (asked) { note = 'Swipe up on the slide to shrink the browser’s bars. To be rid of them, use Share, then Add to Home Screen, and open the hymnal from there.'; paint() } return }
+    if (barred) { if (asked) { tried = false; note = 'Swipe up on the slide to shrink the browser’s bars. To be rid of them, use Share, then Add to Home Screen, and open the hymnal from there.'; paint() } return }
     const e = inWindow ? win?.stage : root, d = e?.ownerDocument; if (!e) return
     if (d.fullscreenElement) return d.exitFullscreen()
     e.requestFullscreen?.().then(() => { was = true; d.defaultView.navigator.keyboard?.lock?.(['Escape']).catch(() => {}) }).catch(() => {}) // without it (iPhone), the show still fills the window
@@ -269,7 +269,7 @@ export function show(first, start, how, done, apart) {
     w.addEventListener('pagehide', () => { if (win === mine) { win = null; if (!over) { lost = 'The slide window was closed.'; paint() } } })
     lost = ''; paint(); setTimeout(() => { if (d.fullscreenElement || (w.innerHeight >= w.screen.height)) tip.hidden = true }, 800)
   }
-  // Under a finger the bar stays away until a swipe, then long enough to reach for it
+  // Under a finger the bar stays away until a swipe up, then long enough to reach for it
   const wake = () => { root.classList.remove('idle'); clearTimeout(idle); idle = setTimeout(() => root.classList.add('idle'), touch ? 4000 : 2500) }
   const awake = async () => { try { if (document.visibilityState === 'visible') lock = await navigator.wakeLock?.request('screen') } catch {} }
   const bye = () => win?.w.close()
@@ -281,11 +281,36 @@ export function show(first, start, how, done, apart) {
     removeEventListener('resize', paint); dlg.close(); dlg.remove(); if (!inWindow) { delete html.dataset.show; delete html.dataset.barred }
     done(); if (barred) scrollTo(0, top)
   }
-  let x0 = null, y0 = null // where one finger came down
   stage.addEventListener('click', (e) => step(e.clientX < innerWidth / 3 ? -1 : 1))
-  stage.addEventListener('touchstart', (e) => { [x0, y0] = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : [null, null] }, { passive: true })
-  stage.addEventListener('touchmove', (e) => { if (x0 === null) return; const dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0; if (e.cancelable && !(barred && Math.abs(dy) > Math.abs(dx))) e.preventDefault(); if (Math.hypot(dx, dy) > 15) wake() }, { passive: false }) // or the browser takes a tap soon after for the end of a scroll
-  stage.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(e.changedTouches[0].clientY - y0)) { e.preventDefault(); step(dx < 0 ? 1 : -1) } })
+  // One finger: sideways turns the slide, up shows the bar, down hides it. But while an iPhone's browser shows its bars, a swipe
+  // up is the browser's, to shrink them, and the bar stays away then and for two seconds after. If they didn't shrink, the next is the bar's.
+  const hide = () => { clearTimeout(idle); root.classList.add('idle'); if (ui.bar.contains(document.activeElement)) dlg.focus() }
+  const short = el('div', { className: 'short' }); if (barred) root.append(short) // as tall as the page is while the browser's bars show
+  const large = () => root.clientHeight > short.offsetHeight + 20
+  let from = null, theirs = false, quiet = 0
+  const moved = (t) => [t.clientX - from.x, t.clientY - from.y]
+  function touchDown(e) {
+    from = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null
+    theirs = barred && e.currentTarget === stage && !large()
+  }
+  function touchMove(e) {
+    if (!from) return
+    const [dx, dy] = moved(e.touches[0]), upright = Math.abs(dy) > Math.abs(dx), up = upright && dy < 0
+    if (e.cancelable && !(theirs && up)) e.preventDefault() // or the browser scrolls, and takes a tap soon after for the end of that
+    if (!upright || Math.abs(dy) < 25) return
+    if (!up || (theirs && !tried)) hide(); else if (Date.now() > quiet) wake()
+  }
+  function touchUp(e) {
+    if (!from) return
+    const [dx, dy] = moved(e.changedTouches[0]), gone = e.type === 'touchcancel' // the browser took the swipe over
+    if (theirs && !tried && (gone || (dy < -40 && -dy > Math.abs(dx)))) { tried = true; quiet = Date.now() + 2000 }
+    else if (!gone && e.currentTarget === stage && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) { e.preventDefault(); step(dx < 0 ? 1 : -1) }
+    from = null
+  }
+  if (!inWindow) for (const x of [stage, ui.bar]) {
+    x.addEventListener('touchstart', touchDown, { passive: true }); x.addEventListener('touchmove', touchMove, { passive: false })
+    x.addEventListener('touchend', touchUp); x.addEventListener('touchcancel', touchUp)
+  }
   root.addEventListener('pointermove', (e) => { if (e.pointerType !== 'touch') wake() }); ui.bar?.addEventListener('pointerdown', wake); dlg.addEventListener('cancel', (e) => { e.preventDefault(); if (!ask$.hidden) shut(); else if (!inWindow) end() })
   addEventListener('keydown', keys, true); addEventListener('pagehide', bye); document.addEventListener('fullscreenchange', left); document.addEventListener('visibilitychange', awake)
   if (touch && !inWindow) addEventListener('resize', paint); if (barred) html.dataset.barred = ''
