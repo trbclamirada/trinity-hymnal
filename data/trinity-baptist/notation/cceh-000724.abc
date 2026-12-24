@@ -1,0 +1,15 @@
+X:1
+T:JEWELS
+%%metre 8.6.8.5+7.7.7.5
+M:3/4
+L:1/4
+K:E
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E/ F/ | G G G/ A/ | B B c | G G F | E E E/ F/ | G G G/ A/ | B B c | G G F | E2 e/ d/ | c c e | B B (c3/4 B/4) | E E F | G B e/ d/ | c c e | B B c | B E F | E2 |]
+[V:A] E/ E/ | E E E/ E/ | E E E | E E D | E E E/ E/ | E E E/ E/ | E E E | E E D | E2 E/ E/ | E E A | G G E | E E D | E E E/ E/ | E E A | G G E | E E D | B,2 |]
+[V:T] G,/ A,/ | B, B, B,/ A,/ | G, G, A, | (E,/ G,/) B, A, | G, G, G,/ A,/ | B, B, B,/ A,/ | G, G, A, | (E,/ G,/) B, A, | G,2 G,/ G,/ | A, A, C | E E, G, | G, G, B, | B, G, G,/ G,/ | A, A, C | E E, A, | G, G, A, | G,2 |]
+[V:B] E,/ E,/ | E, E, E,/ E,/ | E, E, A,, | B,, B,, B,, | E, E, E,/ E,/ | E, E, E,/ E,/ | E, E, A,, | B,, B,, B,, | E,2 E,/ E,/ | A, A, A, | E, E, E, | C, C, B,, | E, E, E,/ E,/ | A, A, A, | E, E, A,, | B,, B,, B,, | E,2 |]

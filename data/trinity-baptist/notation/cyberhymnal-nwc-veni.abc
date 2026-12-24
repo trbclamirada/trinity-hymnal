@@ -1,0 +1,16 @@
+X:1
+T:VENI
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B | B A c A | F3 D | G A B d | A3 B | B A c A | F D G A | B d B (A | G3) |]
+[V:A] D | E E E E | D3 D | D D D D | D3 D | E E E E | D D D F | G D D3/2 C/ | B,3 |]
+[V:T] G, | G, A, A, A, | A,3 F, | G, F, G, G, | F,3 G, | G, A, A, A, | A, F, G, C | B, G, G, F, | G,3 |]
+[V:B] G, | C, C, A,, C, | D,3 C, | B,, D, G, B,, | D,3 G, | C, C, A,, C, | D, C, B,, A,, | G,, B,, D, D, | G,,3 |]

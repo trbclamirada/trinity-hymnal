@@ -1,0 +1,16 @@
+X:1
+T:I LOVE TO TELL THE STORY
+%%metre 7. 6. 7. 6. D. with refrain
+M:4/4
+L:1/4
+Q:1/4=110
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | A3/2 E/ E A | (c3/2 B/) A A | A3/2 F/ (B/ A/) F | E3 E | B3/2 =A/ B c | B A2 (A/ c/) | e3/2 c/ (c/ B/) A | B3 B | B3/2 c/ d d | d c2 c | c3/2 B/ A (B/ A/) | G3 G | F3/2 G/ A F | F E2 A | B3/2 A/ c3/2 B/ | A3 E | E3/2 G/ B3/2 c/ | B A2 A | A3/2 d/ d d | d c2 c | e3/2 c/ (c/ B/) A | B A2 F | E A B3/2 A/ | A3 |]
+[V:A] C | C3/2 C/ C C | (E3/2 D/) C E | F3/2 D/ (F/ A/) D | C3 E | G3/2 ^F/ G G | E E2 E | A3/2 E/ E E | G3 E | E3/2 E/ E E | E E2 E | A3/2 G/ F (G/ F/) | =E3 E | F3/2 E/ F D | D C2 E | G3/2 A/ A3/2 E/ | E3 C | E3/2 E/ E3/2 E/ | E E2 E | F3/2 F/ F E | E E2 E | A3/2 E/ (E/ D/) (C/ E/) | F F2 D | C E G3/2 E/ | E3 |]
+[V:T] A, | E,3/2 A,/ A, A, | A,2 A, A, | A,3/2 A,/ A, A, | A,3 A, | D3/2 C/ D E | D C2 C | C3/2 E/ (E/ D/) C | E3 G, | G,3/2 A,/ B, B, | B, A,2 A, | A,3/2 B,/ C C | C3 B, | A,3/2 A,/ A, A, | A, A,2 C | D3/2 C/ E3/2 D/ | C3 A, | G,3/2 B,/ D3/2 E/ | D C2 A, | A,3/2 A,/ A, A, | A, A,2 A, | C3/2 A,/ (A,/ G,/) A, | D D2 A, | A, C D3/2 C/ | C3 |]
+[V:B] A,, | A,,3/2 A,,/ A,, (C,/ E,/) | A,2 A,, C, | D,3/2 D,/ D, D, | A,,3 (A,,/ C,/) | E,3/2 E,/ E, E, | A,, A,,2 A, | A,3/2 A,/ A, A, | E,3 E, | E,3/2 E,/ E, E, | A, A,2 A, | F,3/2 F,/ F, F, | C,3 C, | D,3/2 D,/ D, D, | A,, A,,2 A,, | E,3/2 E,/ E,3/2 E,/ | A,,3 A,, | E,3/2 E,/ E,3/2 E,/ | A,, A,,2 C, | D,3/2 D,/ D, D, | A,, A,,2 A, | A,3/2 A,,/ (A,,/ B,,/) C, | D, D,2 D, | E, E, E,3/2 A,,/ | A,,3 |]

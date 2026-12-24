@@ -1,0 +1,16 @@
+X:1
+T:AUS MEINES HERZENS GRUNDE
+%%metre 7. 6. 7. 6. 6. 7. 7. 6.
+M:6/8
+L:1/4
+Q:1/4=105
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F/ | F c/ A F/ | (E F/) G A/ | c A/ (G/ F/) G/ | F3/2- F F/ | F c/ A F/ | (E F/) G A/ | c A/ G G/ | F3/2- F A/ | A c/ c A/ | G3/2- G F/ | A G/ c G/ | A3/2 F A/ | c B/ A F/ | (E F/) G A/ | c A/ G/ F/ G/ | F3/2- F |]
+[V:A] C/ | C C/ C =B,/ | (C A,/) C C/ | C F/ (E/ D/) E/ | C3/2- C C/ | C C/ C =B,/ | (C A,/) C C/ | C F/ F E/ | C3/2- C F/ | F G/ F F/ | E3/2- E C/ | F E/ F E/ | F3/2 C F/ | E D/ C =B,/ | (C A,/) C C/ | C F/ E/ D/ E/ | C3/2- C |]
+[V:T] A,/ | A, G,/ F, F,/ | (G, F,/) E, F,/ | G, C/ C B,/ | A,3/2- A, A,/ | A, G,/ F, F,/ | (G, F,/) E, F,/ | G, C/ D (C/4 B,/4) | A,3/2- A, C/ | C C/ A, C/ | C3/2- C A,/ | C C/ C C/ | C3/2 A, F,/ | G, G,/ F, F,/ | (G, F,/) E, F,/ | G, C/ C B,/ | A,3/2- A, |]
+[V:B] F,/ | F, E,/ F, D,/ | (C, D,/) C, F,/ | E, F,/ C, C,/ | F,,3/2- F,, F,/ | F, E,/ F, D,/ | (C, D,/) C, F,/ | E, F,/ B,, C,/ | F,,3/2- F,, F,/ | F, E,/ F, F,,/ | C,3/2- C, F,/ | F, C,/ A,, C,/ | F,,3/2 F, D,/ | C, G,,/ A,, D,/ | (C, D,/) C, F,/ | E, F,/ C, C,/ | F,,3/2- F,, |]

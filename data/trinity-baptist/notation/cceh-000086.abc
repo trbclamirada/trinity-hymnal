@@ -1,0 +1,15 @@
+X:1
+T:CAROL
+%%metre 8.6.8.6
+M:6/8
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F/ | d c/ (c/ B/) G/ | F G/ F F/ | (G/ A/) B/ (B/ c/) d/ | c3/2- c d/ | d A/ (c/ B/) G/ | F G/ F F/ | G G/ (A/ G/) F/ | B3/2- B d/ | d D/ (D/ =E/) ^F/ | G A/ B d/ | (c/ B/) A/ (G/ A/) G/ | F3/2- F F/ | d A/ (c/ B/) G/ | F G/ F F/ | G G/ (A/ G/) F/ | B3/2- B |]
+[V:A] D/ | D D/ E E/ | D E/ D D/ | E E/ =E E/ | F3/2- F D/ | D D/ E E/ | D E/ D F/ | E E/ E E/ | D3/2- D D/ | D D/ D D/ | D D/ D D/ | F F/ =E E/ | F3/2- F E/ | D D/ E E/ | D E/ D F/ | E E/ E E/ | D3/2- D |]
+[V:T] F,/ | F, ^F, z/ A,/ | B, F,/ F, B,/ | B, B,/ B, B,/ | A,3/2- A, F,/ | F, ^F,/ G, A,/ | B, F,/ F, B,/ | B, C/ (C/ B,/) A,/ | B,3/2- B, D,/ | D, ^F,/ (F,/ G,/) A,/ | G, ^F,/ G, G,/ | (A,/ D/) C/ (B,/ C/) B,/ | A,3/2- A, A,/ | F, F,/ G, A,/ | B, F,/ F, B,/ | B, C/ (C/ B,/) A,/ | F,3/2- F, |]
+[V:B] B,,/ | B,, B,,/ B,, B,,/ | B,, A,,/ B,, B,,/ | (E,/ F,/) G,/ G, C,/ | F,3/2- F, B,,/ | B,, B,,/ B,, B,,/ | B,, A,,/ B,, D,/ | E, C,/ F, F,/ | B,,3/2- B,, D,/ | D, D,/ D, C,/ | B,, D,/ G, B,,/ | C, C,/ C, C,/ | F,3/2- F, F,/ | B,, B,,/ B,, B,,/ | B,, A,,/ B,, D,/ | E, C,/ F, F,/ | B,,3/2- B,, |]

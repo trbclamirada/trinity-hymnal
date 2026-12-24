@@ -1,0 +1,16 @@
+X:1
+T:CROSS OF JESUS
+%%metre 8.7.8.7
+M:4/4
+L:1/4
+Q:1/4=105
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A F C C | C F F E | F A (D/ E/) F | B A (A G) | F B B A | G d d c | c B (A/ G/) F | F E F2 |]
+[V:A] C A, B, B, | A, (A,/ =B,/) C C | C A, (D/ E/) (C/ D/) | E F (F E) | (F/ E/) D C (F/ _E/) | D (D/ E/) F _E | D (E/ D/) ^C (A,/ =B,/) | C (C/ B,/) A,2 |]
+[V:T] F, F, G, G, | F, (F,/ G,/) A, G, | F, F, (F,/ G,/) A, | B, C C2 | A, (B,/ A,/) G, A, | B, F, A, F, | F, (G,/ F,/) E, (F,/ G,/) | A, G, F,2 |]
+[V:B] F,, F, F, E, | F, D, C, (C,/ B,,/) | A,, F,, B,, A,, | G,, F,, C,2 | D, (G,/ F,/) E, F, | B,, B,, A,, A,, | B,, G,, A,, D, | C, C, F,,2 |]

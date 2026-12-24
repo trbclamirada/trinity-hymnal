@@ -1,0 +1,16 @@
+X:1
+T:LOVE DIVINE (LEJEUNE)
+%%metre 8.7.8.7 D
+M:4/4
+L:1/4
+Q:1/4=115
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F G A A | B A A G | G A c B | G A F2 | F G A A | B A A G | G A c =B | A =B c2 | c c d d | e d d c | c d B A | B c A2 | F G A A | B A A G | G A c B | G A F2 |]
+[V:A] F F F F | F F F E | E _E D D | E E F2 | F F F F | F F F E | E _E =E F | F F E2 | F F F F | E E F F | A A G G | G E F2 | F F F _E | D ^F =F F | E _E D D | E E F2 |]
+[V:T] A, B, C C | D C C C | B, A, A, B, | B, C A,2 | A, B, C C | D C C C | C C C D | C D C2 | C C B, B, | B, B, A, C | _E D D D | C C C2 | A, B, C C | B, C =B, B, | B, A, A, B, | B, C A,2 |]
+[V:B] F, F, F, F, | F, F, C, C, | C, F, ^F, G, | C, C, F,2 | F, F, F, F, | F, F, C, C, | C, ^F, G, G, | G,, G,, C,2 | A, A, B, B, | G, G, A, A, | ^F, F, G, =F, | E, C, F,2 | F, F, F, ^F, | G, D, G,, G,, | C, F, ^F, G, | C, C, F,2 |]

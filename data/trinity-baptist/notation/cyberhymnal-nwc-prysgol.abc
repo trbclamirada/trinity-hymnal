@@ -1,0 +1,16 @@
+X:1
+T:PRYSGOL
+%%metre 7.6.7.6 D
+M:4/2
+L:1/4
+Q:1/4=170
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F2 | A3 A (A G) (A B) | c4 A2 c3/2 B/ | A2 (B3/2 A/) G2 (A3/2 G/) | F6 F2 | A3 A (A G) (A B) | c4 A2 G2 | A2 c2 c2 =B2 | c6 A2 | c3 c c2 A2 | d4 c2 A2 | A2 d2 d2 ^c2 | d6 c2 | A3 (A A) (G A) B | c4 A2 (c3/2 B/) | A2 (B3/2 A/) G2 (A3/2 G/) | F6 |]
+[V:A] C2 | F3 F (F G) (F- F) | F4 F2 G2 | F2 F2 F2 E2 | F6 C2 | F3 F (F G) (F E) | F4 F2 E2 | F2 E2 F2 F2 | E6 F2 | G3 E F2 F2 | F4 F2 (A G) | (F G) (A G) F2 E2 | F6 G2 | F3 (F F) (G F) E | F4 F2 G2 | F2 F2 F2 E2 | C6 |]
+[V:T] A,2 | C3 C C2 C2 | C4 C2 C2 | C2 D2 B,2 (C3/2 B,/) | A,6 A,2 | C3 C C2 C2 | C4 C2 C2 | C2 C2 D2 D2 | C6 C2 | C3 G, A,2 C2 | B,4 C2 (C ^C) | (D A,) (A, B,) A,2 A,2 | A,6 C2 | C3 C C2 C2 | C4 C2 C2 | C2 D2 B,2 (C3/2 B,/) | A,6 |]
+[V:B] F,2 | F,3 F, (F, E,) (F, G,) | A,4 F,2 E,2 | F,2 B,,2 C,2 C,2 | F,6 F,2 | F,3 F, (F, E,) (F, G,) | A,4 F,2 C,2 | F,2 A,2 D,2 G,2 | C,6 F,2 | E,3 C, F,2 F,2 | B,4 F,2 (F, E,) | (D, E,) (F, G,) A,2 A,,2 | D,6 E,2 | F,3 F, (F, E,) (F, G,) | A,4 F,2 E,2 | F,2 B,,2 C,2 C,2 | F,,6 |]

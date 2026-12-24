@@ -1,0 +1,16 @@
+X:1
+T:ST. HELENA (ALLEN)
+%%metre 10.10.10.10
+M:3/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] d B A | A3/2 G/ G | B G F | E3 | D E F | G A B | B A G | A3 | d B A | A3/2 G/ G | B G F | E3 | D E F | G A B | c E A | G3 |]
+[V:A] G G F | F3/2 E/ E | ^D D D | (E2 C) | C C C | B, F G | G F E | (G F2) | G G F | F3/2 E/ E | ^D D D | (E C _B,) | B, ^C =C | B, E =F | E C C | B,3 |]
+[V:T] B, D C | C3/2 B,/ B, | A, B, A, | G,3 | F, G, A, | G, B, D | D ^C C | (C3 | B,) D C | C3/2 B,/ B, | A, B, A, | G,3 | G, _B, A, | G, E, G, | G, G, F, | G,3 |]
+[V:B] G, G, D, | ^D,3/2 E,/ E, | B,, B,, B,, | C,3 | D, D, D, | E, E, E, | A,, A,, A,, | (D,3 | G,) G, D, | ^D,3/2 E,/ E, | B,, B,, B,, | (C,2 ^C,) | D, D, D, | E, C, G,, | A,, A,, D, | G,3 |]

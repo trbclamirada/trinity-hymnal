@@ -1,0 +1,16 @@
+X:1
+T:LUISE
+%%metre 7.8.7.8.7.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F D G A | B B A2 | G B F D | E D C2 | B,2 F D | G A B B | A2 G B | F (B,/ A,/) E D | C2 B,2 | D =E ^F G | G ^F G2 | A B c d | c c B2 |]
+[V:A] (D/ C/) B, B, E | D D D2 | B, B, C (B,/ A,/) | (G,/ A,/) B, B, A, | B,2 (D/ C/) B, | B, E D D | D2 B, B, | C (B,/ A,/) (G,/ A,/) B, | B, A, B,2 | B, C C D | E (D/ C/) B,2 | D D F F | G (F/ E/) D2 |]
+[V:T] B, F, E, C | B, G, G, ^F, | G, F, F, F, | E, F, G, F, | D,2 B, F, | E, C B, G, | G, ^F, G, =F, | F, F, E, F, | G, F, D,2 | G, G, A, B, | A, A, G,2 | ^F, G, A, B, | B, A, B,2 |]
+[V:B] B,, B,, (E,/ D,/) C, | (G,,/ A,,/) (B,,/ C,/) D,2 | E, D, A,, B,, | C, D, E, F, | B,,2 B,, B,, | (E,/ D,/) C, (G,,/ A,,/) (B,,/ C,/) | D,2 E, D, | A,, B,, C, D, | E, F, B,,2 | G,, (C,/ B,,/) A,, G,, | C, D, E,2 | D, G, (F,/ E,/) D, | E, F, B,,2 |]

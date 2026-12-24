@@ -1,0 +1,12 @@
+X:1
+T:ALLELUIA (LOWE)
+%%metre 8.7.8.7
+M:4/4
+L:1/4
+Q:1/4=105
+K:C
+V:S clef=treble
+V:B clef=bass
+%%score S B
+[V:S] C C D3/2 D/ | D F F E | E E c3/2 B/ | A B E2 | e d c3/2 G/ | B A G ^F | G A D3/2 E/ | F G E2 || c3/2 B/ A A | d3/2 c/ B B | e3/2 d/ c A | G2 G2 |]
+[V:B] C, C, C,3/2 C,/ | C, G,, C,2 | C, B,, A,,3/2 B,,/ | C, D, E,2 | C, D, E,3/2 E,,/ | F,,2 G,, _A,, | G,,2 G,,2 | G,,2 C,2 || C,/ D,/ E,/ C,/ F, F, | D,/ E,/ ^F,/ D,/ G, G, | E,/ ^F,/ ^G,/ E,/ A, F, | G, G,, C,2 |]

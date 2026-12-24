@@ -1,0 +1,16 @@
+X:1
+T:LISBON
+%%metre 6.6.8.6
+M:4/4
+L:1/4
+Q:1/4=110
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | F E A B | c3 c | B A d c | B3 E | A A A B | c c c e | e d c B | A3 |]
+[V:A] C | D E E D | C3 E | E E (D/ E/) E | E3 E | E C C E | E =E F _G | F F E D | C3 |]
+[V:T] A, | A, G, A, G, | A,3 A, | G, A, G, A, | G,3 G, | A, A, A, G, | A, B, A, A, | =A, B, _A, G, | A,3 |]
+[V:B] A,, | D, D, C, B,, | A,,3 A,, | D, C, B,, A,, | E,3 (E,/ D,/) | C, A,, F, E, | A, G, F, C, | D, D, E, E, | A,,3 |]

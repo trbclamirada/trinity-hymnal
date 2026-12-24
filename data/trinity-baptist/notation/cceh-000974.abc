@@ -1,0 +1,16 @@
+X:1
+T:ST. DROSTANE
+%%metre 8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=105
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B F B c | d3/2 c/ B F | e d c c | c3/2 =E/ F F | F F E G | G G F A | B F G D | F3/2 E/ D |]
+[V:A] F | B F (G/ F/) E | D3/2 E/ D F | F F F F | =E3/2 C/ C C | B, B, B, B, | C C C F | (F/ E/) (D/ C/) B, B, | D C/- C/ B, |]
+[V:T] F, | B, B, (E,/ F,/) (G,/ A,/) | B,3/2 F,/ F, B, | C B, A, (G,/ A,/) | B,3/2 G,/ A, A, | F, _A, G, G, | G, B, A, C | C3/2 _A,/ G, B, | B, (A,/ F,/) F, |]
+[V:B] F, | B, D, (E,/ D,/) C, | B,,3/2 B,,/ B,, D, | A,, B,, C, C, | C,3/2 C,/ F, F, | D, D, E, E, | =E, E, F, (F,/ _E,/) | (D,/ C,/) B,,/- B,,/ E, G, | F, F, B,, |]

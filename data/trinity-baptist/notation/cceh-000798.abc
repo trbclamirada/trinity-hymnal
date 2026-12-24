@@ -1,0 +1,15 @@
+X:1
+T:MISSIONARY HYMN
+%%metre 7.6.7.6
+M:4/4
+L:1/4
+K:E
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | G B B c | B2 G E | D E A G | (G2 F) E | G B B c | B2 G F | G c B ^A | B3 B | e B A G | c2 B d | e B (B/ A/) G | (G2 F) E | G B B c | B2 G E | F A G F | E3 |]
+[V:A] B, | E E E E | E2 E B, | B, B, D E | (E2 D) B, | E E E E | E2 E D | E G F E | D3 E | G E D E | E2 E A | G E F E | (E2 D) B, | E E E E | E2 E B, | F F E D | B,3 |]
+[V:T] G, | B, G, G, A, | G,2 B, B, | B, B, B, B, | B,3 G, | B, G, G, A, | G,2 B, B, | B, E D C | B,3 G, | B, B, B, B, | A,2 B, B, | B, G, B, B, | B,3 G, | B, G, G, A, | G,2 B, B, | C C B, A, | G,3 |]
+[V:B] E, | E, E, E, E, | E,2 E, G, | A, G, F, E, | B,,3 E, | E, E, E, E, | E,2 E, B,, | E, C, F, F,, | B,,3 E, | E, G, F, E, | A,2 G, F, | E, E, D, E, | B,,3 E, | E, E, E, E, | E,2 E, G, | A, F, B, B,, | E,3 |]

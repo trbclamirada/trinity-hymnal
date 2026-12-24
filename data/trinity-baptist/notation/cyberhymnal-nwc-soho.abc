@@ -1,0 +1,16 @@
+X:1
+T:SOHO
+%%metre CM
+M:6/4
+L:1/4
+Q:1/4=125
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | D2 E F2 G | (G F) G A2 c | B2 d (^c B) A | d3- d2 d | d2 c G2 c | (c B) A (G F) E | D G c B2 A | G3- G2 |]
+[V:A] D | D2 D D2 D | C2 C C2 D | D2 G G2 G | F3- F2 =F | E2 E E2 E | ^D2 B, B,2 C | B, D G F2 F | G3- G2 |]
+[V:T] B, | B,2 B, B,2 B, | A,2 G, F,2 A, | G,2 B, (^C D) C | D3- D2 B, | G,2 G, G,2 F, | F,2 F, G,2 G, | (G, B,) E D2 C | B,3- B,2 |]
+[V:B] G, | G,2 G, G,2 G, | D,2 D, D,2 F, | G,2 E, A,2 A, | D,3- D,2 G, | C,2 C, C,2 A,, | B,,2 ^D, E,2 C, | D,2 D, D,2 D, | G,,3- G,,2 |]

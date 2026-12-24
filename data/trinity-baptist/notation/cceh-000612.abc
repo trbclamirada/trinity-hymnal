@@ -1,0 +1,15 @@
+X:1
+T:ST. LEONARD (HILES)
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | G B A G | G3/2 F/ F F | G G G G | G3 G | A c B A | A3/2 G/ G F | F F F E | F3 C | D E F F | G G A A | A A =B B | c3 c | c _e d A | c B A G | F F F E | F4 |]
+[V:A] C | D F F F | E3/2 F/ F F | F F F F | E3 E | F _E D E | D3/2 D/ D D | C C C C | C3 C | B, C C D | F E F F | G F F F | E3 E | F A A ^F | ^F G F G | C D C C | A,4 |]
+[V:T] A, | B, D C =B, | B,3/2 A,/ A, A, | D G, D G, | G,3 C | C A, B, C | B,3/2 B,/ B, _A, | G, A, B, B, | A,3 F, | F, G, F, A, | D C C C | ^C D D D | (C G, A,) B, | A, C C D | A, B, C D | A, _A, G, G, | F,4 |]
+[V:B] F, | F, F, F, F, | F,3/2 F,/ F, D, | B,, B,, =B,, B,, | C,3 C, | F, F, F, F, | B,,3/2 B,,/ B,, =B,, | C, C, C, C, | F,,3 A,, | B,, B,, A,, D, | B,, C, F, F, | E, D, G, G,, | C,3 C, | F, F, ^F, D, | G, G,, A,, B,, | C, =B,, C, C, | F,,4 |]

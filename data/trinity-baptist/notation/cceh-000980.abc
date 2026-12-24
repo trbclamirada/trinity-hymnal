@@ -1,0 +1,15 @@
+X:1
+T:STEPHANOS
+%%metre 8.5.8.3
+M:4/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B B B A | B d d c | B B A G | A3 z | D (E/ F/) G F | G (A/ B/) c B | A2 A2 | G4 |]
+[V:A] D D D D | D D G D | D D D D | D3 z | D D D D | D D C D | E2 D2 | B,4 |]
+[V:T] G, G, G, F, | G, A, B, A, | G, B, C B, | F,3 z | D C B, A, | B, A, G, G, | G,2 F,2 | B,4 |]
+[V:B] G,, B,, D, D, | G, F, E, F, | G, G, F, G, | D,3 z | B, A, G, D, | G, F, E, D, | C,2 D,2 | G,,4 |]

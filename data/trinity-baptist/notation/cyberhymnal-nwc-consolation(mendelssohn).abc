@@ -1,0 +1,15 @@
+X:1
+T:CONSOLATION
+%%metre 11.10.11.10
+M:4/4
+L:1/4
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G2 F3/2 E/ | (B A2) G | F E D3/2 E/ | G2 F2 | F2 F3/2 G/ | A3 F | C D G3/2 F/ | E4 | G2 F3/2 E/ | e3 d | c B A3/2 G/ | c2 F2 | F2 F3/2 G/ | A3 F | C D G3/2 F/ | E4 |]
+[V:A] B,2 B,3/2 B,/ | E3 E | =A, A, A,3/2 E/ | E2 D2 | _D2 C3/2 =E/ | F3 C | C B, D3/2 D/ | E4 | B,2 B,3/2 E/ | E3 E | E E =E3/2 E/ | =E2 F2 | _D2 C3/2 =E/ | F3 C | C B, D3/2 D/ | E4 |]
+[V:T] B,2 A,3/2 G,/ | E,3 E, | E, E, F,3/2 =A,/ | B,2 B,2 | B,2 C3/2 B,/ | C3 A, | A, A, A,3/2 A,/ | G,4 | B,2 A,3/2 G,/ | G,3 G, | C C C3/2 C/ | C2 C2 | B,2 C3/2 B,/ | C3 A, | A, F, B,3/2 A,/ | G,4 |]
+[V:B] E,2 E,3/2 E,/ | C,3 C, | C, C, C,3/2 C,/ | B,,2 B,,2 | B,2 A,3/2 G,/ | F,3 F, | B,, B,, B,,3/2 B,,/ | E,4 | E,2 E,3/2 E,/ | C,3 C, | C C B,3/2 B,/ | A,2 A,2 | B,2 A,3/2 G,/ | F,3 F, | B,, B,, B,,3/2 B,,/ | E,4 |]

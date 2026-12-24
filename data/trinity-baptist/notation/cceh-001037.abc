@@ -1,0 +1,16 @@
+X:1
+T:ZERAH
+%%metre 8.6.8.6
+M:3/4
+L:1/4
+Q:1/4=105
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B3/4 B/4 B D | C3/4 F/4 F F | F3/2 D/ E/ C/ | D2 F | G3/4 G/4 B G | F3/4 B/4 B F | G3/2 G/ B/ G/ | F3/2 B,/ D/ F/ | B3/2 F/ B/ c/ | d3/2 d/ d/ d/ | e2 A | B2 |]
+[V:A] D | D3/4 D/4 D B, | A,3/4 C/4 C A, | B,3/2 B,/ C/ A,/ | B,2 D | E3/4 E/4 G E | D3/4 D/4 D D | E3/2 E/ G/ E/ | D3/2 B,/ B,/ C/ | B,3/2 F/ F/ F/ | F3/2 G/ G/ G/ | G2 F | F2 |]
+[V:T] F, | F,3/4 F,/4 F, F, | F,3/4 A,/4 A, F, | F,3/2 F,/ F,/ F,/ | F,2 B, | B,3/4 B,/4 B, B, | B,3/4 F,/4 F, B, | B,3/2 B,/ B,/ B,/ | B,3/2 B,,/ F,/ F,/ | D,3/2 F,/ F,/ A,/ | B,3/2 =B,/ B,/ B,/ | C2 C | D2 |]
+[V:B] B,, | B,,3/4 B,,/4 B,, (B,,/ D,/) | F,3/4 F,/4 F, E, | D,3/2 D,/ F,,/ F,,/ | D,2 B,, | E,3/4 E,/4 E, E, | B,,3/4 B,,/4 B,, B,, | E,3/2 E,/ E,/ E,/ | B,,3/2 B,,/ B,,/ A,,/ | G,,3/2 F,/ D,/ F,/ | B,,3/2 G,/ G,/ G,/ | C,2 F, | B,,2 |]

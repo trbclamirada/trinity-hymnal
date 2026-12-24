@@ -1,0 +1,16 @@
+X:1
+T:ST. LUKE (CLARKE)
+%%metre LM
+M:4/4
+L:1/4
+Q:1/4=105
+K:Fm
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | E D C A | G F =E c | c B A B | A G A c | e d c c | B A G G | A F c B | A G F |]
+[V:A] C | B, B, A, C | C (A,/ B,/) C C | E E C F | E (E/ D/) C E | E E E A | F F E E | E D E G | F =E C |]
+[V:T] A, | G, E, E, F, | E, F, G, A, | A, G, A, D | C B, A, A, | B, G, A, E | D (D/ C/) B, B, | A, A, A, D | C (C/ B,/) A, |]
+[V:B] F,, | G,, G,, A,, F,, | C, D, C, A,, | C, E, F, D, | E, E, A,, A, | G, E, A, C, | D, B,, E, D, | C, D, A,, B,, | C, C, F, |]

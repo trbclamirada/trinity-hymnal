@@ -1,0 +1,16 @@
+X:1
+T:FARMER
+%%metre 7.6.7.6 D
+M:4/4
+L:1/4
+Q:1/4=115
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C | C3/2 C/ E G | A2 G G | e3/2 c/ B d | c3 C | C3/2 C/ E G | A2 G e | d3/2 B/ B A | G2 z G | d3/2 d/ (c/ B/) (A/ G/) | c2 G G | d3/2 d/ (c/ B/) (A/ G/) | c3 c | c3/2 c/ c c | c2 A A | G e d3/2 B/ | c3 |]
+[V:A] C | C3/2 C/ E G | A2 G G | G3/2 G/ G G | G3 C | C3/2 C/ E G | A2 G G | G3/2 G/ G ^F | G2 z G | F3/2 F/ F F | E2 E G | F3/2 F/ F F | E3 E | E3/2 E/ F G | A2 F F | E G F3/2 D/ | E3 |]
+[V:T] C, | C,3/2 C,/ E, G, | A,2 G, G, | C3/2 E/ D F | E3 C, | C,3/2 C,/ E, G, | A,2 G, C | B,3/2 G,/ D C | B,2 z G, | B,3/2 B,/ D G, | G,2 G, G, | B,3/2 B,/ D G, | G,3 C | C3/2 C/ C _B, | A,2 C C | C G, B,3/2 G,/ | G,3 |]
+[V:B] C, | C,3/2 C,/ E, G, | A,2 G, G, | G,3/2 G,/ G, G, | C,3 C, | C,3/2 C,/ E, G, | A,2 G, C, | D,3/2 D,/ D, D, | G,2 z G, | G,3/2 G,/ G, G, | C,2 C, G, | G,3/2 G,/ G, G, | C,3 C, | C,3/2 C,/ D, E, | F,2 F, F, | G, G, G,3/2 G,/ | C,3 |]

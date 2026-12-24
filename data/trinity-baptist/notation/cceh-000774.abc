@@ -1,0 +1,16 @@
+X:1
+T:SALZBURG (HINTZE)
+%%metre 7.7.7.7
+M:4/4
+L:1/4
+Q:1/4=105
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A d A B | A3/2 G/ F2 | A A G F | E E D2 | A d A B | A3/2 G/ F2 | A A G F | E E D2 | E E (F/ ^G/) A | A ^G A2 | B3/2 c/ d d | c c B2 | F F B A | A ^G A2 | B A G F | E E D2 |]
+[V:A] D D D D | D D/- D/ D2 | D (D/ C/) (B,/ C/) D | D C A,2 | D D D D | D D/- D/ D2 | D (D/ C/) (B,/ C/) D | D C A,2 | C C D C | F (E/ D/) C2 | (E/ F/) G/- G/ F F | F (F/ E/) D2 | D D D C | D D C2 | D (D/ C/) (B,/ C/) D | D C A,2 |]
+[V:T] F, (F,/ G,/) A, (G,/ F,/) | (E,/ D,/) E, D,2 | F, F, G, A, | B, A, F,2 | F, (F,/ G,/) A, (G,/ F,/) | (E,/ D,/) E, D,2 | F, F, G, A, | B, A, F,2 | A, A, A, A, | B, B, A,2 | G,3/2 A,/ B, B, | B, ^A, B,2 | A, A, (G,/ F,/) E, | (D,/ F,/) (E,/ D,/) E,2 | G, F, G, A, | B, (A,/ G,/) F,2 |]
+[V:B] D, B,, F,, G,, | A,, A,, D,2 | D, D, E, F, | G, A, D,2 | D, B,, F,, G,, | A,, A,, D,2 | D, D, E, F, | G, A, D,2 | A,, A,, D, (F,/ E,/) | D, E, A,,2 | E, E,/- E,/ (B,,/ C,/) (D,/ E,/) | F, F, B,,2 | D, D, G,, A,, | B,, B,, A,,2 | G,, D, E, F, | G, A, D,2 |]

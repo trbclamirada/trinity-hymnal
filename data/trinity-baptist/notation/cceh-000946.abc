@@ -1,0 +1,16 @@
+X:1
+T:HINCHMAN
+%%metre 7.8.7.8.7.7
+M:3/4
+L:1/4
+Q:1/4=95
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A/ F/ | C A B/ A/ | G2 G/ F/ | E F G/ A/ | G F A/ A/ | A c c/ =B/ | (=B A) c/ c/ | c e e/ d/ | d (c/ B/) A/ F/ | C A B/ A/ | G2 G/ F/ | E F G/ A/ | F2 |]
+[V:A] F/ C/ | A, F ^F/ F/ | B,2 B,/ B,/ | B, C C/ C/ | C C C/ D/ | E E E/ D/ | (D C) E/ F/ | G G F/ F/ | F E F/ C/ | A, F ^F/ F/ | B,2 B,/ B,/ | B, C C/ C/ | A,2 |]
+[V:T] C/ A,/ | F, C C/ C/ | G,2 G,/ G,/ | G, A, B,/ C/ | B, C A,/ =B,/ | C A, ^G,/ G,/ | (^G, A,) C/ D/ | E C =B,/ B,/ | =B, C C/ A,/ | F, C C/ C/ | G,2 G,/ G,/ | G, A, B,/ C/ | F,2 |]
+[V:B] F,/ F,/ | F, F, D,/ D,/ | G,,2 G,,/ G,,/ | C, C, C,/ C,/ | C, C, F,/ F,/ | E, E, E,/ E,/ | (E, A,,) A,/ _A,/ | G, G, G,/ G,,/ | G,, C, F,/ F,/ | F, F, D,/ D,/ | G,,2 G,,/ G,,/ | C, C, C,/ C,/ | F,,2 |]

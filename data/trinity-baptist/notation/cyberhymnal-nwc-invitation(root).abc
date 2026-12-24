@@ -1,0 +1,16 @@
+X:1
+T:INVITATION (ROOT)
+%%metre 9.9.9.6 D
+M:4/4
+L:1/4
+Q:1/4=105
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F G3/4 F/4 D F | B c3/4 B/4 G2 | A A3/4 B/4 c d | B A3/4 G/4 F2 | F G3/4 F/4 D F | B c3/4 B/4 G2 | A A3/4 B/4 c d | B4 | d d e3/2 d/ | d/ c/ c/ G/ c2 | c c d3/2 c/ | c/ B/ B/ G/ F2 | F G3/4 F/4 D F | B c3/4 B/4 G2 | A A3/4 B/4 c d | B4 |]
+[V:A] D E3/4 D/4 B, D | F F3/4 F/4 E2 | C C3/4 D/4 E F | D E3/4 E/4 D2 | D E3/4 D/4 B, D | F F3/4 F/4 E2 | C C3/4 D/4 E F | D4 | F F G3/2 F/ | E/ E/ E/ E/ E2 | E E F3/2 E/ | D/ D/ D/ E/ D2 | D E3/4 D/4 B, D | F F3/4 F/4 E2 | C C3/4 D/4 E F | D4 |]
+[V:T] B, B,3/4 B,/4 F, B, | B, B,3/4 B,/4 B,2 | F, F,3/4 F,/4 A, A, | B, B,3/4 B,/4 B,2 | B, B,3/4 B,/4 F, B, | B, B,3/4 B,/4 B,2 | F, F,3/4 F,/4 A, A, | B,4 | B, B, B,3/2 B,/ | G,/ G,/ G,/ G,/ G,2 | A, A, A,3/2 A,/ | B,/ B,/ B,/ B,/ B,2 | B, B,3/4 B,/4 F, B, | B, B,3/4 B,/4 B,2 | F, F,3/4 F,/4 A, A, | B,4 |]
+[V:B] B,, B,,3/4 B,,/4 B,, B,, | D, D,3/4 D,/4 E,2 | F, F,3/4 F,/4 F, F, | B,, B,,3/4 B,,/4 B,,2 | B,, B,,3/4 B,,/4 B,, B,, | D, D,3/4 D,/4 E,2 | F, F,3/4 F,/4 F, F, | B,,4 | B,, B,, B,,3/2 B,,/ | E,/ E,/ E,/ E,/ E,2 | F, F, F,3/2 F,/ | B,,/ B,,/ B,,/ B,,/ B,,2 | B,, B,,3/4 B,,/4 B,, B,, | D, D,3/4 D,/4 E,2 | F, F,3/4 F,/4 F, F, | B,,4 |]

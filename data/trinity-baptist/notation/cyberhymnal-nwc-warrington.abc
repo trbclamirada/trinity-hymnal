@@ -1,0 +1,16 @@
+X:1
+T:WARRINGTON
+%%metre LM
+M:3/4
+L:1/4
+Q:1/4=110
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F F E | (D F) B | (B3/2 c/) A | B2 d | c2 c | d2 (c/ B/) | A2 G | F3 | B B F | G2 B | (e3/2 d/) (c/ B/) | (B A) G | F2 E | z F B | B3/2 z/ A | B3 |]
+[V:A] D D C | (D C) D | E2 C | D2 F | F2 F | (F E) (F/ G/) | F2 =E | F3 | D F D | E2 F | (E3/2 F/) G | F2 E | D2 C | (D2 D/ E/) | (F z/ c/) F | F3 |]
+[V:T] B, B, A, | (B, C) B, | G,2 F, | F,2 B, | (B, A,) A, | B,2 (C/ D/) | C2 (B,/ B,/) | A,3 | B, B, B, | B,2 B, | (C z/ D,/) C | (D C) (B,/ C/) | (D B,) A, | B,2 (B,/ C/) | (D E) C | D3 |]
+[V:B] B,, D, F, | (B, A,) G, | (E, C,) F, | B,,2 B,, | F,2 F, | (B,, G,,) (A,,/ B,,/) | C,2 C, | F,3 | B,, D, B,, | E,2 D, | C,3/2 z/ E, | F,2 (G,/ A,/) | (B, D,) F, | (B,, D,) G, | (F, E,) F, | B,,3 |]

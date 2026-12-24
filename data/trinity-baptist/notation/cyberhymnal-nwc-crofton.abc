@@ -1,0 +1,15 @@
+X:1
+T:CROFTON
+%%metre 11.10.11.10
+M:4/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C2 F E | D3 D | D B A G | F2 E2 | F2 ^F F | G3 G | ^G G G G | A4 | A2 G E | F2 c2 | d c B A | c2 B2 | d2 e d | c A B D | A2 G2 | F4 |]
+[V:A] C2 C C | B,3 C | B, D C D | C2 C2 | A,2 _E D | D3 D | D F E D | (D2 ^C2) | E2 E C | C2 F2 | ^F F F F | ^F2 G2 | G2 G G | G _E D D | E2 E2 | C4 |]
+[V:T] A,2 F, F, | F,3 ^F, | G, (D,/ E,/) ^F, G, | A,2 E,2 | F,2 A, A, | (D2 B,) G, | F, D, E, F, | (F,2 E,2) | C2 C G, | F,2 A,2 | A, A, D C | A,2 B,2 | =B,2 B, B, | C C B, B, | C2 B,2 | A,4 |]
+[V:B] F,2 A,, A,, | B,,3 A,, | G,, G,, A,, B,, | C,2 C,2 | D,2 C, C, | B,,3 B,, | B,, B,, B,, B,, | A,,4 | C,2 B,, B,, | A,,2 _E,2 | D, D, D, D, | G,2 G,2 | F,2 F, F, | E, ^F, G, G,, | C,2 C,2 | F,4 |]

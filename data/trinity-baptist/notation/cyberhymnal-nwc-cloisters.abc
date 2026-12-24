@@ -1,0 +1,16 @@
+X:1
+T:CLOISTERS
+%%metre 11.11.11.5
+M:3/4
+L:1/4
+Q:1/4=110
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G G G | G2 G | B/ A/ G F | F G2 | G G G | G2 e | d3/2 c/ B/ =A/ | =A B2 | B B B | c2 c | d3/2 d/ c/ d/ | d e2 | e c A | F3 | E3 |]
+[V:A] E E E | E2 E | E/ E/ E D | D E2 | F F F | E2 G | ^F3/2 F/ F/ F/ | ^F G2 | G G G | (G F) F | F3/2 F/ F/ F/ | F E2 | E E E | (E D2) | E3 |]
+[V:T] B, B, B, | C2 C | _D/ C/ B, A, | A, G,2 | =B, B, B, | C2 C | (C =A, D/) C/ | C B,2 | _D D D | C2 C | (C =B, =A,/) B,/ | =B, C2 | C A, C | (B,2 A,) | G,3 |]
+[V:B] E, E, E, | C,2 C, | G,,/ A,,/ B,, B,, | E, E,2 | D, D, D, | C,2 C, | D,3/2 D,/ D,/ D,/ | G, G,2 | E, E, E, | A,,2 A, | G,3/2 G,/ G,/ G,/ | C, C,2 | A,, A,, A,, | B,,3 | E,3 |]

@@ -1,0 +1,136 @@
+---
+import Base from '../../layouts/Base.astro'
+import { BOOKS, load, elsewhere, slugify, pretty } from '../../lib/books.js'
+import { score, SOURCE_NAMES } from '../../lib/scores.js'
+import { deckFor, credits } from '../../lib/deck.js'
+export const getStaticPaths = () => BOOKS.flatMap((b) => load(b.id).hymns.map((h) => ({ params: { book: b.id, hymn: h.slug } })))
+const book = load(Astro.params.book), h = book.hymns.find((x) => x.slug === Astro.params.hymn), s0 = h.settings[0]
+const by = (kind, v) => `/${book.id}/by/${kind}/#${slugify(v)}`
+const same = (a, b) => JSON.stringify([a.stanzas, a.refrain]).toLowerCase().replace(/[^a-z]/g, '') === JSON.stringify([b.stanzas, b.refrain]).toLowerCase().replace(/[^a-z]/g, '')
+const refrainAt = s0.refrain?.length ? 0 : -1
+const other = elsewhere(book.id, h)
+const scores = await Promise.all(h.settings.map((s) => score(book.id, h.slug, s)))
+const players = h.settings.map((s, i) => ({ s, score: scores[i], id: s.hs.tune ? s.hs.tune.id : s.hs.text?.id, url: (s.hs.tune || s.hs.text)?.url, tune: !!s.hs.tune })).filter((p) => p.score || p.id)
+const deck = await deckFor(book, h)
+const tabs = [['words', 'Words'], players.length && ['music', 'Music'], h.pages.length && ['page', h.pages.length > 1 ? 'Pages' : 'Page'], deck && ['slides', 'Slides']].filter(Boolean)
+const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
+---
+<Base title={`${h.number ?? ''} ${h.name} · ${book.title}`} book={book} wide>
+  <article>
+    <header class="hymn">
+      <span class="no">{h.number}</span>
+      <div><h1>{h.name}</h1>
+        {h.topic && <p class="quiet"><a href={by('topics', h.topic.split(' > ').join(' · '))}>{h.topic.split(' > ').join(' · ')}</a></p>}
+        {s0.scripture_text && <p class="verse">{s0.scripture_text} <cite>{s0.scripture_ref}</cite></p>}</div>
+      <nav class="pn" aria-label="Previous and next">{h.prev && <a rel="prev" href={`/${book.id}/${h.prev.slug}/`} title={h.prev.name}>← {h.prev.number ?? 'Previous'}</a>}{h.next && <a rel="next" href={`/${book.id}/${h.next.slug}/`} title={h.next.name}>{h.next.number ?? 'Next'} →</a>}</nav>
+    </header>
+    <div class="panels" role="tablist" aria-label="Views of this hymn" data-main>{tabs.map(([id, t], i) => <button type="button" role="tab" id={`t-${id}`} aria-controls={`p-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{t}</button>)}</div>
+    <div class="cols">
+     <div>
+      <div class="words panel" id="p-words" role="tabpanel" aria-labelledby="t-words">
+        {s0.stanzas?.length ? s0.stanzas.map((st, i) => <>
+          <p class="st"><b>{s0.stanzas.length > 1 ? i + 1 : ''}</b><span>{st.map((l) => <>{l}<br /></>)}</span></p>
+          {i === refrainAt && <p class="st refrain"><b></b><span><i>Refrain</i><br />{s0.refrain.map((l) => <>{l}<br /></>)}</span></p>}
+        </>) : <p class="quiet">{h.pages.length ? 'The words are on the page image.' : 'This leaf is missing from the scans, so only the index entry is known.'}</p>}
+        {s0.amen && <p class="st"><b></b><span>Amen.</span></p>}
+      </div>
+    {players.length > 0 && <section class="play panel" id="p-music" role="tabpanel" aria-labelledby="t-music" hidden>
+      {players.length > 1 && <div class="panels sub" role="tablist" aria-label="Tunes">{players.map((p, i) => <button type="button" role="tab" id={`t-tune${i}`} aria-controls={`p-tune${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{p.s.tune || p.s.variant || `Setting ${i + 1}`}</button>)}</div>}
+      {players.map((p, i) => <div id={`p-tune${i}`} role={players.length > 1 ? 'tabpanel' : undefined} aria-labelledby={players.length > 1 ? `t-tune${i}` : undefined} hidden={i > 0}>{p.score ? <figure class="score" data-verses={p.score.verses}>
+        <div class="dock"><button type="button" class="go" disabled>Play</button><span class="where small" aria-live="polite"></span>
+          <label class="small">Verses <select class="verses">{Array.from({ length: p.score.verses }, (_, i) => <option value={i + 1} selected={i + 1 === p.score.verses}>{i + 1}</option>)}</select></label></div>
+        {p.score.systems.map((svg) => <div class="music-system" set:html={svg} />)}
+        <script type="application/json" class="timing" set:html={JSON.stringify(p.score.timing).replace(/</g, '\\u003c')} />
+        <figcaption class="small">The tune {p.s.tune}, engraved here from <a href={p.score.url}>{SOURCE_NAMES[p.score.source]}</a>{p.score.source === 'cyberhymnal' && <> (<a href="http://hymntime.com/tch/">hymntime.com</a>)</>}{p.score.moved ? `, moved ${p.score.moved} to this book's key` : ''}, with this book's words. Its harmony may differ from the book's. {p.score.license}.
+          {!p.score.confident && <> <b>Unsure match:</b> {p.score.notes.filter((x) => x.startsWith('Unsure')).map((x) => x.replace(/^Unsure: /, '')).join(' ')}</>}
+          {p.score.notes.filter((x) => !x.startsWith('Unsure') && !x.startsWith('The book')).map((x) => <> {x}</>)}
+          {p.score.warnings.length > 0 && <> Words that did not fit the notes: {p.score.warnings.slice(0, 3).join('; ')}{p.score.warnings.length > 3 ? '…' : ''}</>}</figcaption>
+      </figure> : <><p class="small">{p.tune ? `The tune ${p.s.tune}, from HymnShare. Its harmony or key may differ from this book.` : 'These words on HymnShare, with a tune chosen there.'}</p><iframe data-src={`https://hymnshare.org/embed/${p.id}`} title={`${p.s.tune || h.name} on HymnShare`} loading="lazy" height="520"></iframe></>}</div>)}
+    </section>}
+    {h.pages.length > 0 && <section class="scans panel" id="p-page" role="tabpanel" aria-labelledby="t-page" hidden>{h.pages.map((p) => <a href={`/scans/${book.id}/${p}.webp`} title="Open full size"><img src={`/scans/${book.id}/${p}.webp`} alt={`Printed page with the music of ${h.name}`} loading="lazy" /></a>)}</section>}
+    {deck && <section class="panel" id="p-slides" role="tabpanel" aria-labelledby="t-slides" hidden>
+      <form class="opts">
+        <fieldset><legend>Show</legend><label><input type="radio" name="mode" value="words" checked />Words</label><label id="withmusic"><input type="radio" name="mode" value="music" />Words and music</label></fieldset>
+        {deck.settings.length > 1 && <label>Tune <select name="tune">{deck.settings.map((s, i) => <option value={i}>{s.tune}{s.abc ? '' : ' (words only)'}</option>)}</select></label>}
+        <fieldset id="verses"><legend>Verses</legend></fieldset>
+        <fieldset><legend>Background</legend><label><input type="radio" name="bg" value="light" />Light</label><label><input type="radio" name="bg" value="dark" />Dark</label></fieldset>
+        <fieldset><legend>On each slide</legend><label><input type="checkbox" name="name" />Hymn name</label><label><input type="checkbox" name="verse" />Verse</label><label><input type="checkbox" name="count" />Slide number</label></fieldset>
+        <label>Font <input name="font" placeholder="Standard" autocomplete="off" spellcheck="false" /></label>
+      </form>
+      <div class="opts"><button type="button" class="primary" id="present">Present here</button><button type="button" class="primary" id="window">Present in a second window</button><button type="button" id="enqueue">Add to queue</button><button type="button" id="pptx">Download PowerPoint</button><span class="small" id="deckmsg" role="status"></span></div>
+      <p class="small" id="decknote"></p>
+      <div id="queued" hidden></div>
+      <div class="thumbs"></div>
+      <script type="application/json" id="deck" set:html={JSON.stringify(deck).replace(/</g, '\\u003c')} />
+    </section>}
+     </div>
+      <aside>
+        {h.settings.map((s) => <section class="setting">
+          {h.settings.length > 1 && <h2>{s.variant ? s.variant[0] + s.variant.slice(1).toLowerCase() : 'Tune'}</h2>}
+          <dl>
+            {s.tune && <><dt>Tune</dt><dd><a href={by('tunes', s.tune)}>{s.tune}</a></dd></>}
+            {s.meter && <><dt>Meter</dt><dd><a href={by('meters', s.meter)}>{s.meter}</a></dd></>}
+            {s.key && <><dt>Key</dt><dd>{pretty(s.key)}{s.mode_uncertain && ' (major or minor unsure)'}{s.time_signature && `, ${s.time_signature}`}</dd></>}
+            {credits(s).filter(([k, v]) => k !== 'Words' || s === s0 || v !== s0.author).map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}
+          </dl>
+          {s !== s0 && s.stanzas?.length > 0 && !same(s, s0) && <details><summary>Words as printed with this tune</summary>{s.stanzas.map((st, i) => <p class="st"><b>{i + 1}</b><span>{st.map((l) => <>{l}<br /></>)}</span></p>)}{s.refrain && <p class="st refrain"><b></b><span>{s.refrain.map((l) => <>{l}<br /></>)}</span></p>}</details>}
+        </section>)}
+        {notes.map((n) => <p class="small">{n}</p>)}
+        {h.copyright.map((c) => <p class="small copy">{c}</p>)}
+        {other.length > 0 && <p class="small">Also in {other.map((o, i) => <>{i > 0 && ', '}<a href={`/${o.book.id}/${o.hymn.slug}/`}>{o.book.title} {o.hymn.number}</a></>)}</p>}
+        {[...new Map(h.settings.flatMap((s) => [s.hs.text, s.hs.tune]).filter(Boolean).map((x) => [x.url, x])).values()].map((x) => <p class="small"><a href={x.url}>{x.title || x.name} on HymnShare</a></p>)}
+      </aside>
+    </div>
+  </article>
+  <script is:inline>
+    // Tabs. The view (not the tune) is kept in the address and for the next hymn opened.
+    for (const list of document.querySelectorAll('[role=tablist]')) {
+      const tabs = [...list.querySelectorAll('[role=tab]')], main = 'main' in list.dataset
+      const pick = (t, keep) => {
+        for (const x of tabs) { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on }
+        if (main && keep) { const id = t.id.slice(2); history.replaceState(null, '', '#' + id); try { sessionStorage.view = id } catch {} }
+        dispatchEvent(new CustomEvent('view', { detail: t.id.slice(2) }))
+      }
+      list.addEventListener('click', (e) => { const t = e.target.closest('[role=tab]'); if (t) pick(t, true) })
+      list.addEventListener('keydown', (e) => {
+        const i = tabs.indexOf(document.activeElement), n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key]
+        if (n === undefined || i < 0) return
+        e.preventDefault(); const t = tabs[(n + tabs.length) % tabs.length]; pick(t, true); t.focus()
+      })
+      if (main) {
+        const from = (v) => tabs.find((t) => t.id === 't-' + v)
+        let last; try { last = sessionStorage.view } catch {}
+        const t = from(location.hash.slice(1)) || from(last); if (t) pick(t)
+        addEventListener('hashchange', () => { const t = from(location.hash.slice(1)); if (t) pick(t) })
+      }
+    }
+  </script>
+  <script>
+    import { setupSlides } from '../../lib/slides/tab.js'
+    import { dropdown } from '../../lib/dropdown.js'
+    setupSlides()
+    document.querySelectorAll('main select').forEach(dropdown)
+    const frames = [...document.querySelectorAll<HTMLIFrameElement>('iframe[data-src]')]
+    const theme = () => { for (const f of frames) f.src = `${f.dataset.src}?theme=${document.documentElement.dataset.theme}` }
+    if (frames.length) { theme(); addEventListener('themechange', theme) }
+    addEventListener('message', (e) => {
+      if (e.origin !== 'https://hymnshare.org' || e.data?.type !== 'hymnshare:resize') return
+      const f = frames.find((x) => x.contentWindow === e.source); if (f) f.style.height = `${e.data.height}px`
+    })
+
+    import { Player } from 'pulpweaver4-music-player'
+    let ctx: AudioContext | undefined
+    const audio = () => (ctx ??= new AudioContext())
+    const all: Player[] = []
+    for (const fig of document.querySelectorAll<HTMLElement>('figure.score')) {
+      const timing = JSON.parse(fig.querySelector('.timing')!.textContent!)
+      const go = fig.querySelector<HTMLButtonElement>('.go')!, where = fig.querySelector('.where')!, verses = fig.querySelector<HTMLSelectElement>('.verses')!
+      const report = (st: { playing: boolean; label: string; error: string }) => { go.textContent = st.playing ? 'Pause' : 'Play'; where.textContent = st.error || st.label }
+      const make = () => new Player(timing, +verses.value, report, { root: fig, audio, follow: (el) => el.closest('.music-system')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }) })
+      let p = make(); all.push(p)
+      go.disabled = false
+      go.addEventListener('click', () => { for (const o of all) if (o !== p && o.state().playing) o.pause(); p.toggle() })
+      verses.addEventListener('change', () => { const i = all.indexOf(p); p.dispose(); p = all[i] = make(); report(p.state()) })
+    }
+  </script>
+</Base>

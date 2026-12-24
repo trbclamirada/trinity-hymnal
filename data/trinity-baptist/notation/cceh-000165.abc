@@ -1,0 +1,16 @@
+X:1
+T:AMAZING GRACE
+%%metre 8.6.8.6
+M:3/4
+L:1/4
+Q:1/4=140
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | G2 (B/ G/) | B2 A | G2 E | D2 D | G2 (B/ G/) | B2 A | d3- | d2 B | (d3/2 B/) (d/ B/) | G2 D | (E3/2 G/) (G/ E/) | D2 D | G2 (B/ G/) | B2 A | G3- | G2 |]
+[V:A] B, | B,2 D | D2 C | B,2 C | B,2 B, | B,2 D | D2 D | D3- | D2 D | D2 D- | D z D | (C3/2 D/) C | B,2 D | B,2 D | G2 F | D3- | D2 |]
+[V:T] G, | D,2 G, | G,2 F, | G,2 G, | G,2 G, | D,2 G, | G,2 F, | G,3- | G,2 G, | (B,3/2 G,/) (B,/ G,/) | G,2 G, | G,2 (E,/ G,/) | G,2 G, | G,2 (G,/ B,/) | D2 C | B,3- | B,2 |]
+[V:B] G,, | G,,2 (G,,/ B,,/) | D,2 D, | E,2 C, | G,,2 G,, | G,,2 (G,,/ B,,/) | D,2 C, | B,,3- | B,,2 G,, | G,2 G, | B,,2 B,, | (C,3/2 B,,/) C, | G,,2 B,, | E,2 D, | D,2 D, | G,3- | G,2 |]

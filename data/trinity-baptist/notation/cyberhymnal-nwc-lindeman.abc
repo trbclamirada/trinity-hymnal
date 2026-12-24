@@ -1,0 +1,16 @@
+X:1
+T:LINDEMAN
+%%metre 12.11.11.7.8.6
+M:4/4
+L:1/4
+Q:1/4=110
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A G F C | D2 C3/2 z/ | c B A F | A2 G3/2 z/ | A c c =B | c3 z | A G F C | D2 C3/2 z/ | c B A F | A2 G3/2 z/ | A c c =B | c3 z | G G A3/2 G/ | F B G3/2 z/ | c3/2 B/ A F | d d c A | B A G F | A2 G2 | F4 |]
+[V:A] A, B, A, C | (C B,) A,3/2 z/ | F E F C | C2 C3/2 z/ | C C D F | E3 z | F E C C | B,2 A,3/2 z/ | E E E D | D2 E3/2 z/ | C F G F | E3 z | E D E3/2 E/ | D D E3/2 z/ | F3/2 F/ F F | F B A F | F F E F | (D C B,2) | A,4 |]
+[V:T] F, E, F, F, | F,2 F,3/2 z/ | C C C F, | F,2 E,3/2 z/ | F, G, A, G, | G,3 z | A, B, A, A, | F, G, A,3/2 z/ | G, G, A, A, | =B,2 C3/2 z/ | A, A, E D | E3 z | C D ^C3/2 A,/ | A, B, C3/2 z/ | C3/2 D/ C A, | B, G, A, C | F, C C C | F,3 E, | F,4 |]
+[V:B] F,, C, D, A,, | B,,2 F,3/2 z/ | A, G, F, A,, | C,2 C,3/2 z/ | F, E, F, G, | C,3 z | F, G, A, F, | D, E, F,3/2 z/ | C, C, ^C, D, | F,2 C,3/2 z/ | F, A, G, G,, | C,3 z | C, B,, A,,3/2 C,/ | D, G, C,3/2 z/ | A,,3/2 B,,/ C, D, | D, E, F, A, | D, C, B,, A,, | (B,,2 C,2 | F,,4) |]

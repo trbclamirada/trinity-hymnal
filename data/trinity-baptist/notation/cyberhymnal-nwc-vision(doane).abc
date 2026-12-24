@@ -1,0 +1,16 @@
+X:1
+T:VISION (DOANE)
+%%metre 8.8.8.8.8.8
+M:4/2
+L:1/4
+Q:1/4=170
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G2 F E B3 B | c2 e2 B4 | G2 F E B3 c | B2 G2 F4 | G2 F E B3 B | c2 (d e) e4 | e2 d c (B G) (E A) | G2 F2 E4 | B2 B B B4 | c2 d e e4 | e2 d c (B G) (E A) | G2 F2 E4 |]
+[V:A] E2 D E E3 E | E2 E2 E4 | E2 D E E3 E | E2 E2 D4 | E2 D E G3 G | A2 E2 G4 | E2 E E E2 (E F) | E2 D2 E4 | D2 E F (E2 G2) | A2 A A G4 | E2 E E E2 (E F) | E2 D2 E4 |]
+[V:T] B,2 A, G, G,3 G, | A,2 A,2 G,4 | B,2 A, G, G,3 A, | G,2 B,2 B,4 | B,2 A, G, E3 E | E2 (B, C) B,4 | C2 B, A, (G, B,) (G, C) | B,2 A,2 G,4 | F,2 G, A, (G, B, E2) | E2 B, C B,4 | C2 B, A, (G, B,) (G, C) | B,2 A,2 G,4 |]
+[V:B] E,2 E, E, E,3 E, | A,,2 C,2 E,4 | E,2 E, E, E,3 E, | E,2 E,2 B,,4 | E,2 E, E, E,3 E, | A,2 A,2 E,4 | A,,2 A,, A,, B,,2 (C, A,,) | B,,2 B,,2 E,4 | B,,2 B,, B,, E,4 | A,2 A, A, E,4 | A,,2 A,, A,, B,,2 (C, A,,) | B,,2 B,,2 E,4 |]

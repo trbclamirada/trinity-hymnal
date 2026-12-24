@@ -1,0 +1,15 @@
+X:1
+T:ST. KEVIN
+%%metre 7.6.7.6
+M:4/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B B (B/ A/) G | B c d2 | G A B c | B2 A2 | A A (^c/ B/) A | d d F2 | A A B (A/ G/) | F2 D2 | A A (A/ G/) A | B A B2 | B B (c/ d/) e | G2 F2 | B B (B/ A/) G | B c d2 | G A B c | A2 G2 |]
+[V:A] G G (G/ F/) G | G F G2 | E F G A | G2 F2 | G G E E | D D D2 | F F G (F/ E/) | D2 D2 | F F (F/ E/) D | D F G2 | ^G G A E | D2 D2 | G G (G/ F/) G | G G G2 | G G G G | F2 G2 |]
+[V:T] D D (D/ C/) B, | D D D2 | B, D D E | D2 D2 | ^C C (A,/ B,/) C | D A, D2 | D D ^C C | D2 D,2 | C C (C/ B,/) A, | G, D D2 | E E (E/ D/) C | B,2 A,2 | D D (D/ C/) B, | D D =F2 | E E D C | C2 B,2 |]
+[V:B] G, G, G, G, | G, A, B,2 | E, D, G, C, | D,2 D,2 | E, E, G, G, | F, F, B,2 | A, A, A,, A,, | D,2 D,2 | D, D, (D,/ E,/) F, | G, D, G,2 | E, E, A, C, | D,2 D,2 | G, G, G, G, | G, A, B,2 | C C B, A, | D,2 G,2 |]

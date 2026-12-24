@@ -1,0 +1,16 @@
+X:1
+T:GOD SEES THE LITTLE SPARROW FALL
+%%metre C. M. with refrain
+M:4/4
+L:1/4
+Q:1/4=112
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C | F F G G | A c G B | A A G F | G3 C | F F G G | A c G B | A F G E | F3 c | d c A c | d c A c | d c A c | G3 C | F F G G | A c G B | A F G E | F3 |]
+[V:A] C | C C E E | F F E G | F F C F | E3 C | C C E E | F F E E | F F D C | C3 F | F F F F | F F F F | F F F F | E3 C | C C E E | F F E E | F F D C | C3 |]
+[V:T] A, | A, A, C C | C C C C | C C C =B, | C3 B, | A, A, C C | C C C C | C C B, B, | A,3 A, | B, A, C A, | B, A, C A, | B, A, C C | C3 B, | A, A, C C | C C C C | C C B, B, | A,3 |]
+[V:B] F, | F, F, C, C, | F, A,, C, C, | F, F, E, D, | C,3 C, | F, F, C, C, | F, A,, C, C, | F, A,, B,, C, | F,3 F, | F, F, F, F, | F, F, F, F, | F, F, F, A,, | C,3 C, | F, F, C, C, | F, A,, C, C, | F, A,, B,, C, | F,,3 |]

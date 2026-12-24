@@ -1,0 +1,16 @@
+X:1
+T:NUREMBERG
+%%metre 7.7.7.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c A B e | c A B2 | A A A A | B (c/ B/) A2 | E E E E | F B G2 | A A A A | B (c/ B/) A2 |]
+[V:A] E E E E | E A G2 | F E F C | F (E/ D/) C2 | C B, (E/ D/) C | D F E2 | C E F C | F (E/ D/) C2 |]
+[V:T] A, A, G, B, | E E E2 | C A, A, A, | A, G, A,2 | A, G, A, A, | A, D B,2 | A, A, A, A, | A, G, A,2 |]
+[V:B] A,, C, E, G, | A, C, E,2 | F, C, D, A,, | D, E, A,,2 | A,, (E,/ D,/) (C,/ B,,/) A,, | D, B,, E,2 | F, C, D, A,, | D, E, A,,2 |]

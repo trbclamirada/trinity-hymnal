@@ -1,0 +1,16 @@
+X:1
+T:TRURO
+%%metre 8.8.8.8
+M:2/2
+L:1/4
+Q:1/4=180
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D2 F3/2 G/ | A3 A | B2 c2 | d3 A | d2 A2 | (G F) (E D) | G2 F2 | E3 E | A2 B2 | c3 e | (e d) (c B) | A3 A | A2 d2 | (E B) (A G) | F2 E2 | D4 |]
+[V:A] D2 D3/2 D/ | D3 D | G2 G2 | F3 C | D2 D2 | (C D) (A, B,) | C2 D2 | C3 C | E2 E2 | E3 E | F2 (E D) | C3 E | D2 D2 | (E C) (F E) | D2 C2 | D4 |]
+[V:T] F,2 A,3/2 A,/ | A,3 D | D2 A,2 | A,3 A, | A,2 A,2 | A,2 (C D) | A,2 A,2 | A,3 A, | A,2 ^G,2 | A,3 A, | A,2 (A, ^G,) | A,3 C | D2 F,2 | (B, G,) (A, B,) | A,2 (G, F,) | F,4 |]
+[V:B] D,2 D,3/2 E,/ | F,3 F, | G,2 E,2 | D,3 E, | F,2 F,2 | (E, D,) (G, F,) | E,2 D,2 | A,,3 A,, | C,2 E,2 | A,3 C, | D,2 E,2 | A,,3 G, | F,2 D,2 | (G, E,) (F, G,) | A,2 A,,2 | D,4 |]

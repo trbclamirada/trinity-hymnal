@@ -1,0 +1,16 @@
+X:1
+T:GALILEE (JUDE)
+%%metre 8.7.8.7
+M:3/4
+L:1/4
+Q:1/4=100
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c/ E/ | B B B/ E/ | A A A/ A/ | A3/2 F/ A/ B/ | c2 c/ F/ | B B B/ E/ | A A c/ c/ | d F c/ B/ | A2 |]
+[V:A] C/ C/ | D D D/ D/ | C C E/ =E/ | F3/2 F/ F/ F/ | =E2 _E/ E/ | =D D E/ _D/ | C C E/ E/ | D D D/ D/ | C2 |]
+[V:T] A,/ A,/ | G, G, G,/ B,/ | A, A, A,/ A,/ | A,3/2 A,/ F,/ F,/ | G,2 =A,/ C/ | B, A, G,/ B,/ | A, A, A,/ A,/ | A, A, G,/ G,/ | A,2 |]
+[V:B] A,,/ A,,/ | E, E, E,/ E,/ | A,, A,, C,/ C,/ | D,3/2 D,/ D,/ D,/ | C,2 F,/ F,/ | B,, B,, E,/ E,/ | A,, A,, _G,/ G,/ | F, F, E,/ E,/ | A,,2 |]

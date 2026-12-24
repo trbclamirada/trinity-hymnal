@@ -1,0 +1,16 @@
+X:1
+T:PRAISE JEHOVAH
+%%metre 8.7.8.7 D refrain
+M:4/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D3/4 D/4 | G D G A | B3/2 A/ G B3/4 c/4 | d d c B | A3 D3/4 D/4 | G D G A | B3/2 A/ G B3/4 B/4 | A d d ^c | d3 d3/4 d/4 | c B A G | F3/2 E/ D d3/4 d/4 | c B A G | A3 D3/4 D/4 | G B A c | (B d) c e3/4 e/4 | d3/2 G/ G F | G3 B3/4 c/4 | d2- d3/4 c/4 B3/4 c/4 | d2 B d3/4 d/4 | e d c B | A3 D3/4 D/4 | G2- G3/4 D/4 G3/4 A/4 | B2 G G3/4 A/4 | B2- B3/4 A/4 B3/4 c/4 | d2 B G3/4 G/4 | e2- e3/4 d/4 c3/4 e/4 | d2 B d3/4 d/4 | d3/2 c/ B A | G3 |]
+[V:A] D3/4 D/4 | B, B, D D | D3/2 C/ B, D3/4 D/4 | D G F G | F3 D3/4 D/4 | B, B, D D | D3/2 C/ B, G3/4 G/4 | F F E G | F3 d3/4 d/4 | c B A G | F3/2 E/ D B3/4 B/4 | A G F E | F3 D3/4 D/4 | D G F A | G2 G G3/4 G/4 | G3/2 E/ E D | D3 G3/4 A/4 | B2- B3/4 A/4 G3/4 A/4 | B2 G G3/4 G/4 | G G F G | F3 D3/4 D/4 | B,2- B,3/4 B,/4 B,3/4 B,/4 | D2 B, G3/4 G/4 | G2- G3/4 D/4 G3/4 A/4 | B2 G G3/4 G/4 | G2- G3/4 G/4 G3/4 G/4 | G2 G G3/4 G/4 | F3/2 F/ F F | D3 |]
+[V:T] D,3/4 D,/4 | D, G, G, F, | G,2 G, G,3/4 A,/4 | B, D D D | D3 D,3/4 D,/4 | D, G, G, F, | G,2 G, D3/4 D/4 | D A, A, A, | A,3 D3/4 D/4 | C B, A, G, | F,3/2 E,/ D, D,3/4 D,/4 | D D C (B,/ ^C/) | D3 D,3/4 D,/4 | B, D D D | (D B,) C C3/4 C/4 | B,3/2 B,/ A, C | B,3 z | D D D3/4 D/4 D3/4 D/4 | D2 D B,3/4 B,/4 | C D D D | D3 z | D, D, D,3/4 D,/4 D,3/4 D,/4 | G,2 G, z | D D D3/4 D/4 D3/4 D/4 | D2 D z | C C C3/4 C/4 C3/4 C/4 | B,2 D B,3/4 B,/4 | A,3/2 A,/ D C | B,3 |]
+[V:B] D,3/4 D,/4 | G,, G,, B,, D, | G,2 G, G,3/4 G,/4 | G, B, A, G, | D,3 D,3/4 D,/4 | G,, G,, B,, D, | G,2 G, G,3/4 G,/4 | A, A, A,, A,, | D,3 D3/4 D/4 | C B, A, G, | F,3/2 E,/ D, D,3/4 D,/4 | D, D, D, E, | D,3 D,3/4 D,/4 | G,, G,, D, D, | (G, =F,) E, C,3/4 C,/4 | D,3/2 D,/ D, D, | G,,3 z | G, G, G,3/4 G,/4 G,3/4 G,/4 | G,2 G, G,3/4 G,/4 | C B, A, G, | D,3 z | G,, G,, G,,3/4 G,,/4 G,,3/4 G,,/4 | G,,2 G,, z | G, G, G,3/4 G,/4 G,3/4 G,/4 | G,2 G, z | C, C, C,3/4 D,/4 E,3/4 C,/4 | G,2 G, G,3/4 G,/4 | D,3/2 D,/ D, D, | G,,3 |]

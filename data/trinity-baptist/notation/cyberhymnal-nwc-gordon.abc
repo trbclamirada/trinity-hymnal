@@ -1,0 +1,16 @@
+X:1
+T:GORDON
+%%metre 11.11.11.11
+M:4/4
+L:1/4
+Q:1/4=115
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | A2 B B | (A3/2 G/) F A | G2 E E | F3 F | A2 B B | (A3/2 G/) F A | G2 E E | F3 A c2 d c | (B A) G C | (A c) B G | (F2 E) F | A2 B B | (A3/2 G/) F A | (c B) A G | F3 |]
+[V:A] C | F2 F F | (F3/2 C/) C F | E2 C C | C3 C | F2 F F | (F3/2 C/) C F | E2 C C | C3 F F2 F F | (E F) C C | C2 D D | C3 C | F2 F F | (F3/2 C/) C F | F2 E C | C3 |]
+[V:T] A, | C2 D D | (C3/2 B,/) A, C | B,2 G, G, | A,3 A, | C2 D D | (C3/2 B,/) A, C | B,2 G, G, | A,3 C C2 B, C | C2 C C | (C A,) G, B, | (A,2 G,) A, | C2 D D | (C3/2 B,/) A, C | (A, G,) C B, | A,3 |]
+[V:B] F, | F,2 F, F, | F,2 F, F, | C,2 C, C, | F,3 F, | F,2 F, F, | F,2 F, F, | C,2 C, C, | F,3 F, A,2 B, A, | (G, F,) E, D, | F,2 B,, B,, | C,3 F, | F,2 F, F, | F,2 F, F, | C,2 C, C, | F,3 |]

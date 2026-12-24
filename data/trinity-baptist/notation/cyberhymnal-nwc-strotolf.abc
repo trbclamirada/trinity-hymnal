@@ -1,0 +1,16 @@
+X:1
+T:ST. ROTOLF
+%%metre 8.8.6
+M:4/4
+L:1/4
+Q:1/4=113
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B | d B B A | G A B G | e d B G | A3/2 B/ A2 | B3/2 c/ d (B/ G/) | A2 G |]
+[V:A] G | G G F F | E F G F | E G G G | F3/2 G/ F2 | G3/2 F/ G G | F2 G |]
+[V:T] D | D D D C | B, D D (C/ D/) | C D D ^C | D3/2 D/ D2 | D3/2 D/ D (D/ ^C/) | (D C) B, |]
+[V:B] G, | B, G, D, D, | E, D, G, (A,/ B,/) | C B, G, E, | D,3/2 G,/ D,2 | G,3/2 A,/ B, (G,/ E,/) | D,2 G, |]

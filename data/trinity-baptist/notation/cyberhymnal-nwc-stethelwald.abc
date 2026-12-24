@@ -1,0 +1,16 @@
+X:1
+T:ST. ETHELWALD
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] d | c B A (B/ c/) | B3 B | A D E E | D3 D | E F G B | A A B B | c B A A | G3 |]
+[V:A] G | (E/ F/) G G F | G3 D | D D D ^C | D3 D | D C B, (G/ F/) | E E ^D E | (E/ F/) G G F | G3 |]
+[V:T] B, | C D E D | D3 G, | A, (B,/ A,/) B, A, | F,3 F, | G, A, G, G, | (A,/ G,/) (F,/ E,/) F, ^G, | A, G, (G,/ A,/) (B,/ C/) | B,3 |]
+[V:B] G, | A, B, C D | G,3 G, | F, (G,/ F,/) G, A, | D,3 D, | C, A,, E, (E,/ D,/) | C, C, B,, E, | A,, (B,,/ C,/) D, D, | G,,3 |]

@@ -1,0 +1,16 @@
+X:1
+T:JEHOVAH-NISSI
+%%metre 8.8.6 D
+M:4/2
+L:1/4
+Q:1/4=216
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E2 | G2 E2 G2 B2 | e3 e d2 c2 | B2 c2 A2 B2 | (A G) (F E) F2 B2 | c2 d2 e2 c2 | B6 B2 | f3 e d2 (c d) | e2 B2 G2 B2 | e3 _d c2 G2 | B2 A2 F2 c2 | c2 B2 A2 G F | E6 |]
+[V:A] E2 | G2 E2 G2 B2 | G3 G G2 A2 | E2 G2 F2 F2 | E2 E2 D2 D2 | G2 G2 G2 (F E) | D6 B2 | A3 A A2 F2 | E2 D2 E2 G2 | G3 F =E2 G2 | =E2 F2 D2 A2 | G2 G2 (F E) D2 | E6 |]
+[V:T] E,2 | G,2 E,2 G,2 B,2 | E3 E E2 E2 | E2 C2 B,2 B,2 | B,2 =A,2 B,2 B,2 | B,2 B,2 B,2 =A,2 | B,6 B,2 | D3 E F2 B,2 | B,2 B,2 B,2 B,2 | B,3 A, G,2 C2 | _D2 C2 B,2 =D2 | E2 _D2 C2 (B, A,) | G,6 |]
+[V:B] E,2 | G,2 E,2 G,2 B,2 | C3 C B,2 A,2 | G,2 G,2 F,2 D,2 | E,2 C,2 B,,2 G, F, | E,2 D,2 C,2 F,2 | B,,6 B,2 | B,3 B, B,2 A,2 | G,2 F,2 E,2 E,2 | B,,3 B,, C,2 (D, =E,) | F,2 F,2 B,,2 B,,2 | E,2 E,2 A,,2 B,,2 | E,6 |]

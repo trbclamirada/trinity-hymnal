@@ -1,0 +1,16 @@
+X:1
+T:ST. MARTIN’S
+%%metre CM
+M:3/4
+L:1/4
+Q:1/4=115
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | (F3/4 G/4 F) C | (F3/4 G/4 A) (A3/4 B/4) | (c3/4 B/4 A) F | G2 A | (c3/4 B/4 A) F | G F E | F2 (A3/4 B/4) | c2 d | (c3/4 B/4 A) A/ B/ | c B A | G2 c | (d3/4 c/4 B) A | (G F) E | F2 |]
+[V:A] C | D2 C | C2 C | C2 D | E2 C | C2 F | D C C | C2 F | F2 F | F2 F/ E/ | (F/ C/ D/ E/) F | E2 F | F E F | (D C) C | C2 |]
+[V:T] A, | B,2 B, | (A,3/4 B,/4 C) (F,3/4 G,/4) | (A,3/4 G,/4 F,) A, | C2 F, | G, F, C | B, A, G, | A,2 (F,3/4 G,/4) | A,2 B, | (A,3/4 G,/4) F, C | C G, (A,/ B,/) | C2 F, | F, G, C | (B, A,) G, | A,2 |]
+[V:B] F, | B,,2 C, | F,,2 F, | F,2 D, | C,2 F, | E, F, A,, | B,, C, C, | F,,2 F, | F,2 F, | F,2 (F,/ G,/) | A, G, F, | C,2 A,, | (B,,3/4 A,,/4 G,,) A,, | (B,, C,) C, | F,,2 |]

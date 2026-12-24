@@ -1,0 +1,16 @@
+X:1
+T:BERA
+%%metre LM
+M:2/2
+L:1/4
+Q:1/4=130
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G2 G F | E2 B2 | (B F) (G A) | G4 | e2 e c | B2 G2 | (F d) (d c) | B4 | B2 B c | A2 (A B) | G2 (G A) | F4 | (G3/2 F/) E E | E2 E2 | (D A) (A D) | E4 |]
+[V:A] E2 E B, | B,2 G2 | (F D) (E F) | E4 | G2 A A | G2 E2 | (D F) F2 | F4 | G2 G A | F2 (F G) | E2 (E F) | D4 | (E3/2 B,/) B, B, | C2 B,2 | (B, D) (D B,) | B,4 |]
+[V:T] B,2 B, A, | G,2 E2 | (D B,) B,2 | B,4 | B,2 C E | E2 B,2 | B,2 (=A, E) | D4 | B,2 B, B, | B,2 B,2 | B,2 B,2 | B,4 | (B,3/2 A,/) G, G, | A,2 G,2 | F,2 (F, A,) | G,4 |]
+[V:B] E,2 E, E, | E,2 E,2 | B,,2 B,,2 | E,4 | E,2 E, E, | E,2 E,2 | F,2 F,2 | B,,4 | B,,2 B,, B,, | B,,2 B,,2 | B,,2 B,,2 | B,,4 | E,2 E, E, | A,,2 E,2 | B,,2 B,,2 | E,4 |]

@@ -1,0 +1,16 @@
+X:1
+T:HARWELL
+%%metre 8.7.8.7
+M:3/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D3/4 D/4 | G3/2 D/ G/ B/ | A A d3/4 d/4 | d3/2 G/ B/ A/ | G2 D3/4 D/4 | G3/2 D/ G/ B/ | A A d3/4 d/4 | d3/2 G/ B/ A/ | G2 c3/4 B/4 | A/ B/ c/ d/ c | A d3/4 c/4 B/ c/ | d/ e/ (d B) | D3/4 D/4 G3/2 D/ | G/ B/ A A | d3/4 d/4 d3/2 G/ | B/ A/ G2 |]
+[V:A] B,3/4 B,/4 | D3/2 D/ D/ G/ | F F F3/4 F/4 | G3/2 D/ D/ F/ | G2 B,3/4 B,/4 | D3/2 D/ D/ G/ | F F F3/4 F/4 | G3/2 D/ D/ F/ | G2 A3/4 G/4 | F/ G/ A/ B/ A | F B3/4 A/4 G/ A/ | B/ c/ (B G) | B,3/4 B,/4 D3/2 D/ | D/ G/ F F | F3/4 F/4 G3/2 D/ | D/ F/ G2 |]
+[V:T] G,3/4 G,/4 | B,3/2 B,/ D/ D/ | D D A,3/4 A,/4 | B,3/2 D/ D/ C/ | B,2 G,3/4 G,/4 | B,3/2 B,/ D/ D/ | D D A,3/4 A,/4 | B,3/2 D/ D/ C/ | B,2 D3/4 D/4 | D/ D/ D/ D/ D | D G,3/4 G,/4 G,/ G,/ | G,/ G,/ G,2 | G,3/4 G,/4 B,3/2 B,/ | D/ D/ D D | A,3/4 A,/4 B,3/2 D/ | D/ C/ B,2 |]
+[V:B] G,3/4 G,/4 | G,3/2 G,/ B,/ G,/ | D, D, D,3/4 D,/4 | G,3/2 B,,/ D,/ D,/ | G,,2 G,3/4 G,/4 | G,3/2 G,/ B,/ G,/ | D, D, D,3/4 D,/4 | G,3/2 B,,/ D,/ D,/ | G,,2 D,3/4 D,/4 | D,/ D,/ D,/ D,/ D, | D, G,3/4 G,/4 G,/ G,/ | G,/ G,/ G,2 | G,3/4 G,/4 G,3/2 G,/ | B,/ G,/ D, D, | D,3/4 D,/4 G,3/2 B,,/ | D,/ D,/ G,,2 |]

@@ -1,0 +1,15 @@
+X:1
+T:HASTINGS
+%%metre 8.6.8.6.8.8
+M:6/4
+L:1/4
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] (E/ F/) | G2 G e2 d | (c B) A (G F) E | A2 G (G F) E | (E3 D2) (E/ F/) | G2 G e2 d | (c B) A (G E) G | A2 d c2 B | c3- c2 c | B2 c d2 c | (c B) c d2 (c/ B/) | A2 A G2 (c/ d/) | e3 d3 | c3- c2 |]
+[V:A] (C/ D/) | E2 E G2 F | (E G) F (E D) C | C2 C B,2 C | (C3 B,2) (C/ D/) | E2 E G2 F | (E G) F (E C) C | C2 F E2 D | E3- E2 E | F2 F F2 E | (E D) E F2 E | F2 F E2 (G/ A/) | G3 F3 | E3- E2 |]
+[V:T] G, | C2 C C2 G, | G,2 C (C G,) G, | F,2 G, G,2 G, | G,3- G,2 G, | C2 C C2 G, | G,2 C C2 G, | F,2 A, G,2 G, | G,3- G,2 C | D2 C B,2 C | G,2 C B,2 C | C2 C C2 C | C3 B,3 | C3- C2 |]
+[V:B] C, | C,2 C, C,2 C, | C,2 C, C,2 C, | F,2 E, D,2 C, | G,,3- G,,2 C, | C,2 C, C,2 C, | C,2 C, C,2 E, | F,2 D, G,2 G,, | C,3- C,2 G, | G,2 G, G,2 G, | G,2 G, G,2 C, | F,2 F, C,2 (E,/ F,/) | G,3 G,,3 | C,3- C,2 |]

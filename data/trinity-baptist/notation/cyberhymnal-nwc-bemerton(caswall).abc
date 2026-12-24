@@ -1,0 +1,16 @@
+X:1
+T:BEMERTON (CASWALL)
+%%metre 6.5.6.5
+M:4/4
+L:1/4
+Q:1/4=110
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A A G G | F2 E2 | F F G G | A4 | c c B B | A2 G2 | A A G G | F4 |]
+[V:A] F F F E | (D C) ^C2 | D F F E | F4 | E F D G | (F E) E2 | F F F E | F4 |]
+[V:T] C C C C | A,2 A,2 | A, A, C C | C4 | C A, B, C | C2 C2 | C C D C | A,4 |]
+[V:B] F, F, C, C, | D,2 A,,2 | D, D, C, C, | F,4 | A, F, G, E, | F,2 C,2 | F, A,, B,, C, | F,4 |]

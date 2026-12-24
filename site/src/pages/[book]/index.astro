@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro'
+import Pager from '../../layouts/Pager.astro'
+import { BOOKS, load, indexesFor, slugify } from '../../lib/books.js'
+export const getStaticPaths = () => BOOKS.map((b) => ({ params: { book: b.id } }))
+const book = load(Astro.params.book)
+const range = (hs) => { const n = hs.map((h) => h.number).filter((x) => x != null); return n.length > 1 ? `${n[0]}–${n.at(-1)}` : n[0] ?? '' }
+const groups = []
+for (const h of book.hymns) {
+  const [under, sub] = h.topic?.split(' > ') || ['Other'], head = sub || under
+  if (groups.at(-1)?.head !== head || groups.at(-1).top !== under) groups.push({ id: `${slugify(under)}${sub ? `.${slugify(sub)}` : ''}`, top: under, under: sub && under, head, hymns: [] })
+  groups.at(-1).hymns.push(h)
+}
+for (const [i, g] of groups.entries()) if (groups.findIndex((x) => x.id === g.id) < i) g.id += `.${i}`
+---
+<Base title={book.title} book={book} wide>
+  <h1>{book.title}</h1><p class="quiet">{book.edition}</p>
+  <nav class="tabs" aria-label="Indexes"><a href={`/${book.id}/`} aria-current="page">Numbers</a>{indexesFor(book).map((x) => <a href={`/${book.id}/by/${x.id}/`}>{x.title}</a>)}</nav>
+  <Pager groups={groups}>
+  {groups.map((g) => <section id={g.id}><h2>{g.head} <small>{range(g.hymns)}</small></h2><ol class="list">{g.hymns.map((h) => <li><a href={`/${book.id}/${h.slug}/`}><span class="num">{h.number ?? '–'}</span><span class="name">{h.name}</span><span class="sub">{h.type === 'reading' ? 'Scripture reading' : h.tunes.join(', ') || h.authors.join(', ')}</span></a></li>)}</ol></section>)}
+  </Pager>
+</Base>

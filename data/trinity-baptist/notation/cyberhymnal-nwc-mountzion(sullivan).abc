@@ -1,0 +1,16 @@
+X:1
+T:MOUNT ZION (SULLIVAN)
+%%metre 7.7.7.7.7.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F G A B | d c d2 | A F B B | B E E2 | E F G G | G3/2 A/ (G F) | d c B A | A ^G A A | A F E F | G G G2 | F G A B | D E D2 |]
+[V:A] D D D D | D G F2 | E D F ^D | E D C2 | C D E E | E3/2 F/ (E D) | D E F F | E E E E | F ^D C D | E E E2 | D D D D | A, B, D2 |]
+[V:T] A, G, F, E, | F, A, A,2 | A, A, B, A, | G, ^G, A,2 | A, A, C B, | (A, A,) (A, A,) | B, ^A, B, D | C D C C | =C B, B, B, | B, B, A,2 | A, G, F, E, | F, G, F,2 |]
+[V:B] D, B,, A,, G,, | A,, A,, D,2 | C, D, ^D, B,, | E, E, A,,2 | G, F, E, D, | (C, C,) (D, D,) | B,, C, D, B,, | E, E, A,, A,, | A,, A, G, F, | E, D, C,2 | D, B,, A,, G,, | A,, A,, D,2 |]

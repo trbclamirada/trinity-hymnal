@@ -1,0 +1,16 @@
+X:1
+T:STABAT MATER (DYKES)
+%%metre 8.8.7.8.8.7
+M:3/2
+L:1/4
+Q:1/4=135
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F G | A3 F B A | (A G) F2 F G | A3 F B A | (A G) F2 A A | G G G2 G2 | G4 G A | B3 A G A | A2 B2 A A | A3 ^G ^F G | ^G2 A2 F =G | G A B2 (A G) | F4 |]
+[V:A] F F | F3 F F F | E2 F2 C E | F3 F G F | E2 F2 C D | D E F2 (E D) | E4 _E F | F3 _E E E | _E2 D2 C F | E3 D D D | D2 C2 F F | F F (E D) E2 | F4 |]
+[V:T] A, B, | C3 A, D C | (C B,) A, B, C B, | C3 D B, B, | (C B,) A, B, C C | C C (=B, A,) B,2 | C4 _E E | D3 C B, C | F,2 (F, G,) A, =B, | C3 =B, A, B, | =B,2 C2 A, _B, | B, A, G,2 (C B,) | A,4 |]
+[V:B] F, F, | F,3 F, F, F, | C,2 F, G, A, G, | F,3 D, G, G, | C,2 F,2 F, F, | G, G, G,2 G,2 | C,4 C C | B,3 F, F, F, | F,2 B,,2 F, D, | E,3 E, E, E, | E,2 A,,2 D, B,, | C, C, C,2 C,2 | F,4 |]

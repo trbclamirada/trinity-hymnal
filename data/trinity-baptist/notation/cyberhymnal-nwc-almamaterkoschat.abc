@@ -1,0 +1,16 @@
+X:1
+T:ALMA MATER (KOSCHAT)
+%%metre 11.11.11.11.11
+M:3/4
+L:1/4
+Q:1/4=112
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C/ | A A A | A F z/ C/ | A A A | B2 z/ C/ | B B B | B B z/ B/ | B B B | (B A) z/ C/ | A A A | A F z/ C/ | A A A | (A G) z/ G/ | d d d | d c z/ C/ | B A G | F2 z/ F/ | d d d | d c z/ A/ | B A G | F2 z/ |]
+[V:A] C/ | F E D | C A, z/ C/ | (F/ C/) (D/ C/) (A,/ F/) | E2 z/ C/ | G G F | E E z/ E/ | E F G | F2 z/ C/ | F E D | C A, z/ C/ | F E _E | D2 z/ D/ | (D/ E/) ^F G | ^G A z/ C/ | E E E | F2 z/ F/ | F ^F G | F F z/ F/ | E E E | F2 z/ |]
+[V:T] C/ | C C C | C C z/ A,/ | C C C | D2 z/ C/ | (C/ D/) E D | C G, z/ G,/ | (B,/ C/) D E | (D C) z/ C/ | C C C | C C z/ A,/ | C C C | B,2 z/ B,/ | B, C D | F F z/ C/ | D C B, | A,2 z/ F,/ | D C B, | A, A, z/ C/ | D C B, | A,2 z/ |]
+[V:B] C,/ | F, F, F, | F, F, z/ F,/ | F, F, F, | G,2 z/ C,/ | C, C, C, | C, C, z/ C,/ | A,, C, C, | F,2 z/ C,/ | F, F, F, | F, F, z/ F,/ | F, F, ^F, | G,2 z/ G,/ | G, A, B, | =B, C z/ C,/ | C, C, ^C, | D,2 z/ F,/ | B, A, G, | C, C, z/ C,/ | C, C, C, | F,2 z/ |]

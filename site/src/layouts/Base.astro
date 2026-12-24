@@ -1,0 +1,78 @@
+---
+import '../style.css'
+import { BOOKS } from '../lib/books.js'
+const { title, book, wide } = Astro.props
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title><link rel="icon" href="data:," />
+  <script is:inline>
+    // Before the first paint: the reader's choice, or the system's setting. The button stores a choice only while it differs from the system's.
+    (() => {
+      const sys = matchMedia('(prefers-color-scheme: dark)'), system = () => (sys.matches ? 'dark' : 'light')
+      const saved = () => { try { return localStorage.theme } catch { return null } }
+      const apply = () => { document.documentElement.dataset.theme = saved() || system(); dispatchEvent(new Event('themechange')) }
+      window.toggleTheme = () => {
+        const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+        try { next === system() ? localStorage.removeItem('theme') : (localStorage.theme = next) } catch {}
+        document.documentElement.dataset.theme = next; dispatchEvent(new Event('themechange'))
+      }
+      sys.addEventListener('change', apply); addEventListener('storage', (e) => { if (e.key === 'theme') apply() }); apply()
+    })()
+  </script>
+</head>
+<body style={book && `--accent-l:${book.accent};--accent-d:${book.dark}`} data-book={book?.id}>
+  <header class="top">
+    <nav aria-label="Hymnals">{BOOKS.map((b) => <a href={`/${b.id}/`} aria-current={b.id === book?.id ? 'true' : undefined}>{b.title}</a>)}</nav>
+    <div class="icons"><button id="theme" type="button" aria-label="Switch between light and dark" title="Light or dark" onclick="toggleTheme()"></button><button id="find" type="button">Search <kbd>/</kbd></button></div>
+  </header>
+  <main class={wide ? 'wide' : ''}><slot /></main>
+  <dialog id="search" aria-label="Search">
+    <form method="dialog"><input id="q" type="search" placeholder="Number, title, tune, author or any words" autocomplete="off" aria-label="Search the hymnals" /><button>Close</button></form>
+    <ol id="hits"></ol>
+  </dialog>
+  <script>
+    import { loadRows, find, item } from '../lib/search.js'
+    import { vimMove } from '../lib/dropdown.js'
+    const dlg = document.querySelector<HTMLDialogElement>('#search')!, q = document.querySelector<HTMLInputElement>('#q')!, hits = document.querySelector('#hits')!
+    const here = document.body.dataset.book
+    let ready = false, sel = 0
+    async function open() {
+      if (!dlg.open) dlg.showModal()
+      q.select()
+      if (!ready) { await loadRows(); ready = true; run() }
+    }
+    function run() {
+      if (!ready) return
+      sel = 0
+      const out = find(q.value, here)
+      hits.replaceChildren(...out.map((r, i) => {
+        const li = document.createElement('li'), a = item('a', r, q.value) as HTMLAnchorElement
+        a.href = `/${r.b}/${r.s}/`; a.className = i ? '' : 'on'
+        li.append(a); return li
+      }))
+      if (!out.length && q.value.trim()) { const li = document.createElement('li'); li.className = 'none'; li.textContent = 'No hymn has all of those words.'; hits.append(li) }
+    }
+    q.addEventListener('input', run)
+    document.querySelector('#find')!.addEventListener('click', open)
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close() })
+    addEventListener('keydown', (e) => {
+      const as = [...hits.querySelectorAll('a')]
+      if (dlg.open) {
+        if (e.key === 'Enter' && as[sel]) { e.preventDefault(); as[sel].click() }
+        const by = vimMove(e) || { ArrowDown: 1, ArrowUp: -1 }[e.key]
+        if (by) { e.preventDefault(); as[sel]?.classList.remove('on'); sel = Math.max(0, Math.min(as.length - 1, sel + by)); as[sel]?.classList.add('on'); as[sel]?.scrollIntoView({ block: 'nearest' }) }
+        return
+      }
+      if (e.ctrlKey && e.key === 'k' || e.metaKey && e.key === 'k') { e.preventDefault(); return open() }
+      if (e.ctrlKey || e.metaKey || e.altKey || (e.target as Element).closest('input,textarea,select,dialog,.drop,[role=tablist],hymnshare-hymn')) return
+      if (e.key === '/') { e.preventDefault(); open() }
+      else if (/^\d$/.test(e.key)) { e.preventDefault(); q.value = e.key; open().then(() => {}); q.setSelectionRange(1, 1); run() }
+      else if (e.key === 'ArrowLeft') document.querySelector<HTMLAnchorElement>('a[rel=prev]')?.click()
+      else if (e.key === 'ArrowRight') document.querySelector<HTMLAnchorElement>('a[rel=next]')?.click()
+    })
+  </script>
+</body>
+</html>

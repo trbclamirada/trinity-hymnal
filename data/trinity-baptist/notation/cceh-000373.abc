@@ -1,0 +1,15 @@
+X:1
+T:GORTON
+%%metre 6.6.8.6
+M:4/4
+L:1/4
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | E E F F | E3 E | E E A A | B3 || B c c A A | B B A A | A A A G | A3 |]
+[V:A] C | C C D D | C3 C | B, B, C C | E3 || E E E D D | F G A E | E E E E | E3 |]
+[V:T] A, | A, A, A, A, | A,3 A, | B, B, A, A, | G,3 || G, A, A, F, F, | D D C C | C _C B, B, | C3 |]
+[V:B] A,, | A,, A,, D, D, | A,,3 A, | G, G, F, F, | E,3 || E, A,, A,, D, D, | B,, E, A,, C, | E, E, E, E, | A,,3 |]

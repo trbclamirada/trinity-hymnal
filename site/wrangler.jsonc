@@ -1,0 +1,10 @@
+// The hymnal's own Cloudflare Worker: static files only, no code. Deploy: npm run deploy (from this folder).
+{
+  "name": "trbc-hymnal",
+  // The church's Cloudflare account, which has the trbclamirada.org domain.
+  "account_id": "11ddd368e4027a064b057584a04bb10f",
+  "compatibility_date": "2026-10-06",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  // Deploying creates the DNS record and certificate.
+  "routes": [{ "pattern": "hymnal.trbclamirada.org", "custom_domain": true }]
+}

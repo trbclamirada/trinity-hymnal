@@ -1,0 +1,15 @@
+X:1
+T:ST. CLEMENT
+%%metre 9.8.9.8
+M:3/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | (B c) B | (d B) A | (G A) E | G F E | D2 D | (G A) B | A2 G | F2 D | (B c) B | (d B) A | (G A) E | G F E | (D E) F | (G B) A | (E G) F | G2 |]
+[V:A] D | (D E) D | F2 F | E2 E | C C C | (C B,) D | E2 D | (D ^C) C | D2 D | (D E) D | F2 F | E2 E | C C A, | D2 C | (B, D) E | E2 D | D2 |]
+[V:T] D, | G,2 G, | (A, D) C | (B, C) A, | A, A, G, | (A, B,) A, | B,2 G, | E,2 A, | A,2 A, | G,2 G, | (A, D) C | (B, C) A, | A, A, F, | G,2 A, | G,2 C | C2 A, | B,2 |]
+[V:B] D, | G,,2 G, | D,2 D, | (E, A,,) C, | D, D, E, | (F, G,) F, | E,2 E, | A,,2 A,, | D,2 F, | G,2 G, | D,2 D, | (E, A,,) C, | D, D, C, | B,,2 D, | (E, B,,) C, | (C, A,,) D, | G,,2 |]

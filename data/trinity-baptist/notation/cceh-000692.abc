@@ -1,0 +1,16 @@
+X:1
+T:HIDING IN THEE
+%%metre 11.11.11.11+4.4.11
+M:4/4
+L:1/4
+Q:1/4=125
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c | c2 B A | A2 G F | (F E) D E | F3 F | B2 A d | c2 A F | G2 A =B | c3 c | c2 B A | A2 G F | (F E) D E | F3 F | B2 A d | c2 A F | A2 A3/2 G/ | F3 z | G2 G3/2 A/ | B3 z | A2 A3/2 B/ | c3 c | f2 e3/2 d/ | c2 A F | A2 A3/2 G/ | F3 |]
+[V:A] F | F2 F F | F2 C C | B,2 C C | C3 F | F2 F F | F2 F F | E2 F F | E3 E | F2 F F | F2 C C | B,2 C C | C3 F | F2 F F | F2 F F | F2 E3/2 E/ | F3 z | E2 E3/2 F/ | G3 z | F2 F3/2 F/ | F3 A | A2 c3/2 B/ | A2 F F | F2 E3/2 E/ | C3 |]
+[V:T] A, | A,2 D C | C2 B, A, | G,2 B, B, | A,3 A, | D2 C B, | A,2 C C | C2 C G, | G,3 B, | A,2 D C | C2 B, A, | G,2 B, B, | A,3 A, | D2 C B, | A,2 C =B, | C2 C3/2 B,/ | A,3 z | C2 C3/2 C/ | C3 z | C2 C3/2 G,/ | A,3 C | C2 C3/2 F/ | F2 C =B, | C2 C3/2 B,/ | A,3 |]
+[V:B] F, | F,2 F, F, | F,2 F, F, | C,2 C, C, | F,3 F, | F,2 F, F, | F,2 F, A,, | C,2 F, D, | C,3 C, | F,2 F, F, | F,2 F, F, | C,2 C, C, | F,3 F, | F,2 F, F, | F,2 F, D, | C,2 C,3/2 C,/ | F,3 z | C,2 C,3/2 C,/ | C,3 z | F,2 F,3/2 F,/ | F,3 F, | F,2 F,3/2 F,/ | F,2 F, D, | C,2 C,3/2 C,/ | F,3 |]

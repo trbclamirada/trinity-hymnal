@@ -1,0 +1,16 @@
+X:1
+T:LAMBETH
+%%metre 8.6.8.6
+M:3/4
+L:1/4
+Q:1/4=135
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B B B | c2 F | E2 F | G3 | G A B | d2 c | (B3 | A3) | B B B | c2 F | E2 F | G3 | G F G | B2 A | G3- | G3 |]
+[V:A] G G G | F2 C | C2 C | B,3 | D D D | E2 E | (G3 | F3) | G G G | F2 C | C2 C | B,3 | ^C C C | (D G) F | G3- | G3 |]
+[V:T] D D D | D2 A, | G,2 A, | G,3 | G, F, G, | ^G,2 A, | D3- | D3 | D D D | D2 A, | G,2 A, | G,3 | G, A, G, | (G, B,) C | B,3- | B,3 |]
+[V:B] G, G, G, | A,2 D, | D,2 D, | G,,3 | B,, D, G, | C,2 C, | D,3- | D,3 | G, G, G, | A,2 D, | D,2 D, | E,3 | E, E, E, | D,2 D, | G,,3- | G,,3 |]

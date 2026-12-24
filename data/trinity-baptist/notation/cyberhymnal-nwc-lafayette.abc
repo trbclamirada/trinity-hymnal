@@ -1,0 +1,16 @@
+X:1
+T:LAFAYETTE
+%%metre CM
+M:4/4
+L:1/4
+Q:1/4=110
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c | c3/2 B/ A A | A3/2 G/ F (F/ E/) | D F B d | c3 c | c3/2 B/ A A | A3/2 G/ F d | c A G3/2 F/ | F3 |]
+[V:A] A | A3/2 G/ F F | F3/2 C/ C C | B, D D F | F3 F | E3/2 E/ F D | ^C3/2 C/ D F | F F E3/2 F/ | F3 |]
+[V:T] F, | F,3/2 F,/ F, C | C3/2 B,/ A, F, | F, F, F, B, | A,3 A, | G,3/2 G,/ F, F, | E,3/2 E,/ D, B, | A, C B,3/2 A,/ | A,3 |]
+[V:B] F, | F,3/2 F,/ F, F, | F,3/2 F,/ F, A,, | B,, B,, B,, B,, | F,3 F, | C,3/2 C,/ D, D, | A,,3/2 A,,/ B,, B,, | C, C, C,3/2 F,/ | F,3 |]

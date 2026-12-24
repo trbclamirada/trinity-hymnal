@@ -1,0 +1,16 @@
+X:1
+T:ST. LOUIS
+%%metre 8.6.8.6.7.6.8.6
+M:4/4
+L:1/4
+Q:1/4=105
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | A A ^G A | (c B) D G | F (E/ F/) G C | A3 A | A A d c | c B D G | F (E/ F/) A3/2 G/ | F3 A | A A G F | E2 E E | D E F G | A3 A | A A ^G A | c B D d | c F A3/2 G/ | F3 |]
+[V:A] C | C C =B, C | (_E D) B, D | C C C C | C3 C | C F ^F F | G D B, D | C C E3/2 E/ | F3 F | F F E D | ^C2 C C | D E F D | E3 F | C C =B, C | D D B, (D/ E/) | F =B, C3/2 _B,/ | A,3 |]
+[V:T] F, | F, F, F, F, | ^F, G, G, B, | A, (G,/ A,/) B, B, | A,3 F, | F, A, A, D | D D D B, | A, (^G,/ A,/) C3/2 B,/ | A,3 C | C A, B, =B, | ^C2 C A, | D, E, F, D | ^C3 =C | C A, F, F, | ^F, G, G, B, | A, (G,/ F,/) F,3/2 E,/ | F,3 |]
+[V:B] F, | F, F, F, F, | B,, B,, B,, B,, | C, C, C, C, | F,3 F, | F, _E, D, D, | G, G, G,, B,, | C,3/2 C,/ C,3/2 C,/ | F,3 F, | F, F, G, ^G, | A,2 A, A,, | D, E, F, B, | A,3 F, | F, F, F, F, | B,, B,, B,, B,, | C, D, C,3/2 C,/ | F,,3 |]

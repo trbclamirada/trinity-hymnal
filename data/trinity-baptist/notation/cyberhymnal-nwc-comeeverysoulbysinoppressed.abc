@@ -1,0 +1,16 @@
+X:1
+T:COME, EVERY SOUL BY SIN OPPRESSED
+%%metre C. M. (with refrain)
+M:4/4
+L:1/4
+Q:1/4=113
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | D3/2 E/ D G | B3/2 B/ A G | d d B G | A3 B | d3/2 d/ B G | G3/2 G/ E D | D G B A | G4 || d3/2 B/ (B/ A/) G | G3/2 E/ E D | D G B G | A4 | d3/2 B/ (B/ A/) G | G3/2 E/ E D | D G B A | G3 |]
+[V:A] B, | B,3/2 C/ B, D | G3/2 G/ D D | G G G G | F3 G | G3/2 G/ G D | E3/2 E/ C B, | B, D G F | D4 || G3/2 G/ (B/ A/) D | E3/2 C/ C B, | D D G D | F4 | G3/2 G/ G D | E3/2 C/ C B, | B, D G F | D3 |]
+[V:T] G, | G,3/2 G,/ G, B, | D3/2 D/ C B, | B, B, D D | D3 D | B,3/2 B,/ D D | C3/2 C/ G, G, | G, B, D C | B,4 || B,3/2 D/ (D/ C/) B, | C3/2 G,/ G, G, | B, B, D B, | D4 | B,3/2 D/ (D/ C/) B, | C3/2 G,/ G, G, | G, B, D C | B,3 |]
+[V:B] G, | G,3/2 G,/ G, G, | G,3/2 G,/ G, G, | G,, G,, G,, B,, | D,3 G, | G,3/2 G,/ G, B,, | C,3/2 C,/ C, G,, | D, D, D, D, | G,4 || G,3/2 G,/ G, G, | C,3/2 C,/ G,, G,, | G, G, G, G, | D,4 | G,3/2 G,/ G, G, | C,3/2 C,/ G,, G,, | D, D, D, D, | G,3 |]

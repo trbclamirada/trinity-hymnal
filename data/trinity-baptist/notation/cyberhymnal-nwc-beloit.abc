@@ -1,0 +1,15 @@
+X:1
+T:BELOIT
+%%metre LM
+M:3/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | (D E) F | (G A) B | B c ^G | A2 D | (D E) F | (G A) B | B c ^G | A2 A | d2 d | (d e) d | (d c) B | (d c) A | (G F) G | B2 A | B2 A | G2 |]
+[V:A] B, | B,2 B, | B,2 D | D F ^E | F2 C | B,2 B, | B,2 D | D F ^E | F2 F | =F2 F | =F2 F | E2 E | E2 E | (D C) B, | ^C2 C | D2 C | B,2 |]
+[V:T] G, | G,2 D, | D,2 G, | (G, A,) B, | C2 F, | G,2 D, | D,2 G, | (G, A,) B, | C2 C | B,2 B, | B,2 B, | G,2 G, | (^G, A,) C | (B, A,) G, | E,2 G, | F,2 F, | G,2 |]
+[V:B] G,, | G,,2 G,, | G,,2 G,, | D,2 D, | D,2 D, | G,,2 G,, | G,,2 G,, | D,2 D, | D,2 D, | G,,2 G, | G,2 G, | C,2 C, | C,2 C, | D,2 E, | A,,2 A,, | D,2 D, | G,,2 |]

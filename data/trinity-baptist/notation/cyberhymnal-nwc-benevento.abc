@@ -1,0 +1,16 @@
+X:1
+T:BENEVENTO
+%%metre 7.7.7.7 D
+M:4/4
+L:1/4
+Q:1/4=110
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E E E E | G3/2 F/ E2 | F F F F | A3/2 G/ F2 | G G G F | B B B2 | c d e G | G F E2 | B B B B | d3/2 c/ B2 | F F F F | A3/2 G/ F2 | G G G F | B B B2 | c d e G | G F E2 |]
+[V:A] B, B, B, B, | E3/2 D/ E2 | D D B, D | F3/2 E/ D2 | E E E D | E A G2 | G F E E | E D E2 | D D F D | F3/2 E/ D2 | D D B, D | F3/2 E/ D2 | E E E D | E A G2 | G F E E | E D E2 |]
+[V:T] G, G, G, G, | B,3/2 A,/ G,2 | B, B, F, B, | B,3/2 B,/ B,2 | B, B, B, B, | B, D E2 | C =B, C _B, | B, A, G,2 | B, B, B, B, | B,3/2 =A,/ B,2 | B, B, F, B, | B,3/2 B,/ B,2 | B, B, B, B, | B, D E2 | C =B, C _B, | B, A, G,2 |]
+[V:B] E, G,, B,, E, | B,,3/2 B,,/ E,2 | B,, F, D, B,, | D,3/2 E,/ B,,2 | E, G, B, A, | G, F, E,2 | E, D, C, E, | B,, B,, E,2 | B,, F, D, B,, | F,3/2 F,/ B,,2 | B,, F, D, B,, | D,3/2 E,/ B,,2 | E, G, B, A, | G, F, E,2 | E, D, C, E, | B,, B,, E,2 |]

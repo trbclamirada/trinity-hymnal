@@ -1,0 +1,15 @@
+X:1
+T:LISCHER
+%%metre 6.6.6.6+8.8.8
+M:4/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | G3/2 A/ B (c/ e/) | d3 (G/ B/) | d d c (d/ c/) | B3 D | G3/2 A/ B (c/ e/) | d3 (G/ B/) | d d c (d/ c/) | B3 (G/ B/) | d d d (e/ d/) | (d/ c/) (c/ B/) c d | B B (B/ d/) (c/ B/) | (A/ G/) (F/ G/) A (G/ A/) | (B2- B/ d/) (c/ e/) | d3 (G/ A/) | B2 A2 | G3 |]
+[V:A] D | D3/2 D/ G G | G3 G | G G F (F/ A/) | G3 D | D3/2 D/ G G | G3 G | G G F (F/ A/) | G3 G | B B B (c/ B/) | (B/ A/) (A/ G/) A F | G G (G/ B/) (A/ G/) | (F/ E/) (D/ E/) F (B,/ D/) | (G2- G/ B/) (A/ c/) | B3 G | G2 (F3/2 D/) | D3 |]
+[V:T] B, | B,3/2 C/ D (E/ C/) | B,3 G, | B, B, A, (A,/ D/) | D3 B, | B,3/2 C/ D (E/ C/) | B,3 G, | B, B, A, (A,/ D/) | D3 G, | G, G, G, G, | D, D, D, D, | G, G, G, G, | D, D, D, z | z4 | z/ G,/ G,/ G,/ G, (D/ E/) | D2 (C D/ C/) | B,3 |]
+[V:B] G, | G,3/2 G,/ G, G, | G,3 G, | G, G,, D, D, | G,,3 G, | G,3/2 G,/ G, G, | G,3 G, | G, G,, D, D, | G,,3 G, | G, G, G, G,, | D, D, D, D, | G, G, G, G,, | D, D, D, z | z4 | z/ G,/ G,/ G,/ G, (B,,/ C,/) | D,2 D,2 | G,,3 |]

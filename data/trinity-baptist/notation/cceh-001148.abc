@@ -1,0 +1,16 @@
+X:1
+T:BRYNTEG
+%%metre 8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=110
+K:Em
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | G A B (E/ F/) | G F E G | A B c B | B A B B | B ^c d B | e (G/ A/) B G | A c B (E/ F/) | G F E |]
+[V:A] E | E E ^D E | E ^D E E | E E E ^D | E E ^D =D | F F F F | E E ^D E | E E ^D E | E ^D E |]
+[V:T] G, | B, A, A, (G,/ A,/) | B, A, G, B, | A, G, A, F, | (E,/ G,/) (F,/ E,/) F, (F,/ B,/) | B, ^A, B, D | B, B, B, B, | A, A, A, (G,/ A,/) | B, A, G, |]
+[V:B] E, | E, C, B,, C, | G,, B,, E, E, | C, E, A,, B,, | C, C, B,, B,, | D, F, B, B, | G, E, B,, E, | C, A,, B,, C, | B,, B,, E, |]

@@ -1,0 +1,16 @@
+X:1
+T:SAVOY CHAPEL
+%%metre 7.6.7.6 D
+M:4/4
+L:1/4
+Q:1/4=115
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C | C A A G | G2 F F | F B B A | G3 G | G d d c | (E B) B A | A G D G | G3 C | C A A G | G2 F A | A A B A | d3 G | G d d c | (=B f) e d | c A A G | F3 |]
+[V:A] C | C C D E | E2 F C | F F ^F F | G3 G | E E F F | E2 F F | F F D F | (F2 E) C | C A, =B, ^C | E2 D F | ^F F F F | G3 F | E E F F | F2 F F | F F F E | F3 |]
+[V:T] A, | A, C B, B, | B,2 A, A, | B, B, _E E | D3 D | C C C C | G,2 F, ^C | C =B, C B, | B,3 B, | A, F, E, A, | A,2 A, D | _E E D D | D3 D | C C C C | (D =B,) A, B, | C D C B, | A,3 |]
+[V:B] F, | F, F, F, F, | F,2 F, _E, | D, D, B,, B,, | B,,3 B,, | B, B, A, A,, | (C, ^C,) D, D, | G,, G,, G, G, | C,3 E, | F, F, A,, A,, | D,2 D, D, | C, C, C C | B,3 B, | B, B, A, A, | G,2 G, G,, | A,, B,, C, C, | F,,3 |]

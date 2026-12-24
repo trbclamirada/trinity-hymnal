@@ -1,0 +1,36 @@
+---
+// A long index as one section at a time, picked from the list beside it (above it on a phone). Give it groups with an id,
+// a head and optionally `under` (a heading the list shows before the first of them); the slot holds one <section id> each.
+const { groups, short } = Astro.props
+---
+<div class="split">
+  <nav class:list={['jump', { short }]} aria-label="Sections">
+    <button type="button" class="all" aria-pressed="false" hidden>Show all</button>
+    {groups.map((g, i) => <>{g.under && g.under !== groups[i - 1]?.under && <b>{g.under}</b>}<a href={`#${g.id}`}>{g.head}</a></>)}
+  </nav>
+  <div class="pages"><slot /></div>
+</div>
+<script is:inline>
+  {
+    const nav = document.querySelector('.split > .jump'), secs = [...document.querySelectorAll('.pages > section')], links = [...nav.querySelectorAll('a')], all = nav.querySelector('.all')
+    const key = 'section:' + location.pathname
+    let every = false
+    const show = (sec) => {
+      for (const s of secs) s.hidden = !every && s !== sec
+      for (const a of links) if (!every && a.hash === '#' + sec.id) { a.setAttribute('aria-current', 'true'); const n = nav.getBoundingClientRect(), r = a.getBoundingClientRect(); if (r.top < n.top || r.bottom > n.bottom) nav.scrollTop += r.top - n.top - n.height / 3; if (r.left < n.left || r.right > n.right) nav.scrollLeft += r.left - n.left - 16 } else a.removeAttribute('aria-current')
+      all.setAttribute('aria-pressed', every)
+      if (sec) try { sessionStorage[key] = sec.id } catch {}
+    }
+    const target = () => document.getElementById(decodeURIComponent(location.hash.slice(1)))
+    const follow = () => { const t = target(), sec = t?.closest('.pages > section'); if (!sec) return false; show(sec); if (t !== sec || every) t.scrollIntoView(); else scrollTo(0, 0); return true }
+    if (secs.length > 1) {
+      all.hidden = false
+      all.addEventListener('click', () => { every = !every; show(secs.find((s) => !s.hidden) || secs[0]) })
+      addEventListener('hashchange', follow)
+      for (const a of links) a.addEventListener('click', () => { if (a.hash === location.hash) follow() })
+      let last; try { last = sessionStorage[key] } catch {}
+      if (!follow()) show(secs.find((s) => s.id === last) || secs.find((s) => s.querySelectorAll('li, dt').length > 1) || secs[0])
+      addEventListener('load', () => { if (location.hash) follow() })
+    }
+  }
+</script>

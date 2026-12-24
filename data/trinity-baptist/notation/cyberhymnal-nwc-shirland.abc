@@ -1,0 +1,16 @@
+X:1
+T:SHIRLAND
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=105
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | A B (c/ A/) (d/ F/) | G3 G | (F/ A/) d (B/ e/) (d/ ^c/) | d3 (G/ B/) | (B/ A/) (A/ c/) (c/ B/) (B/ d/) | (d/ c/) (c/ B/) B A/ A/ | (B/ c/) (d/ e/) B A | G3 |]
+[V:A] D | F G E (F/ D/) | D3 D | (D/ F/) A G (F/ E/) | F3 G | (G/ F/) (F/ A/) (A/ G/) (G/ B/) | (B/ A/) (A/ G/) G F/ F/ | G G G F | G3 |]
+[V:T] B, | D D C (A,/ C/) | B,3 B, | A, A, B, A, | A,3 (B,/ D/) | D D D D | D D D3/2 D/ | (D/ E/) (D/ G,/) (G,/ B,/) (C/ C/) | B,3 |]
+[V:B] G, | D, G, C, D, | G,,3 G,, | D, F, G, A, | D,3 G, | D, D, G, G, | F, G, D,3/2 D,/ | (G,/ E,/) (B,,/ C,/) D, D, | G,,3 |]

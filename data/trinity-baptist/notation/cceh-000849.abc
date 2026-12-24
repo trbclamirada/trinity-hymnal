@@ -1,0 +1,15 @@
+X:1
+T:MENDEBRAS
+%%metre 7.6.7.6
+M:4/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] (F3/4 G/4) | A3/2 A/ (A/ G/) (F/ G/) | F C2 (F/ A/) | c c (c/ B/) (A/ B/) | A3 (F3/4 G/4) | A3/2 A/ (A/ G/) (F/ G/) | F C2 (F/ A/) | c c (c/ B/) (A/ B/) | A3 c | d3/2 d/ d d | c A2 c | c (B/ A/) B c | A3 c | d3/2 d/ f d | c A2 c | c (A/ c/) (c/ B/) (A/ G/) | F3 |]
+[V:A] C | C3/2 C/ C C | C C2 (C/ F/) | A A (A/ G/) (F/ G/) | F3 C | C3/2 C/ C C | C C2 (C/ F/) | A A (A/ G/) (F/ G/) | F3 F | F3/2 F/ F F | F F2 F | A (G/ F/) G E | F3 F | F3/2 F/ F F | F C2 F | F (F/ A/) (A/ G/) (F/ E/) | F3 |]
+[V:T] (A,3/4 B,/4) | C3/2 C/ (C/ B,/) (A,/ B,/) | A, A,2 (A,/ C/) | F C C C | C3 (A,3/4 B,/4) | C3/2 C/ (C/ B,/) (A,/ B,/) | A, A,2 (A,/ C/) | F C C C | C3 A, | B,3/2 B,/ B, B, | A, C2 A, | C C C C | C3 A, | B,3/2 B,/ D B, | A, C2 A, | A, C C (C/ B,/) | A,3 |]
+[V:B] F, | F,3/2 F,/ C, C, | F, F,2 F, | F, F, C, C, | F,3 F, | F,3/2 F,/ C, C, | F, F,2 F, | F, F, C, C, | F,3 F, | B,,3/2 B,,/ (B,,/ C,/) (D,/ E,/) | F, F,2 F, | C, C, C, C, | F,3 F, | B,,3/2 B,,/ B,, D, | F, F,2 F, | C, C, C, C, | F,3 |]

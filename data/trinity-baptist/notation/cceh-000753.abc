@@ -1,0 +1,16 @@
+X:1
+T:HANFORD (SULLIVAN)
+%%metre 8.8.8.4
+M:4/4
+L:1/4
+Q:1/4=170
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B2 B B | B3 B | A2 G2 | F4 | c2 c c | c3 c | B2 A2 | G3 e | e3 e | e2 d2 | c2 B2 | A4 | G4 | A2 F2 | E4 |]
+[V:A] G2 G G | G3 G | F2 E2 | D4 | A2 A A | A3 A | G2 F2 | E3 E | E3 E | F2 F2 | E2 =E2 | F4 | =E4 | D2 D2 | E4 |]
+[V:T] B,2 B, B, | B,3 B, | B,2 B,2 | B,4 | D2 D D | D3 D | E2 B,2 | B,3 B, | B,3 B, | =B,2 B,2 | C2 C2 | C4 | B,4 | F,2 A,2 | G,4 |]
+[V:B] E,2 E, E, | E,3 E, | F,2 G,2 | A,4 | B,,2 B,, B,, | B,,3 B,, | C,2 D,2 | E,3 G, | G,3 G, | G,2 G,2 | A,2 C2 | F,4 | B,,4 | B,,2 B,,2 | E,4 |]

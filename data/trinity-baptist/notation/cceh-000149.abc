@@ -1,0 +1,16 @@
+X:1
+T:NATIONAL HYMN
+%%metre 10.10.10.10
+M:4/4
+L:1/4
+Q:1/4=125
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E2 E3/2 G/ | G3 A | G E E D | E4 | G2 G3/2 G/ | B3 c | d B B =A | B4 | B2 B3/2 B/ | B3 B | _d B B =A | B4 | e2 d3/2 c/ | B3 B | A G F F | E4 |]
+[V:A] B,2 C3/2 D/ | E3 E | E E B, B, | B,4 | E2 E3/2 E/ | D3 =E | F F F F | F4 | B2 B3/2 B/ | B,3 D | F F F E | D4 | E2 E3/2 E/ | E3 G | F E E D | E4 |]
+[V:T] G,2 G,3/2 B,/ | B,3 C | B, G, F, F, | G,4 | B,2 C3/2 C/ | G,3 B, | B, D C C | D4 | B,2 B,3/2 B,/ | B,3 B, | B, _D C C | B,4 | B,2 A,3/2 A,/ | G,3 _D | C B, B, A, | G,4 |]
+[V:B] E,2 C,3/2 B,,/ | E,3 A,, | B,, B,, B,, B,, | E,4 | E,2 C,3/2 C,/ | G,3 G, | F, F, F, F, | B,,4 | B,2 B,3/2 B,/ | _G,,3 B, | F, F, F, F, | B,,4 | G,2 A,3/2 A,/ | E,3 =E, | F, (G,/ A,/) B, B,, | E,4 |]

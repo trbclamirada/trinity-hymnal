@@ -1,0 +1,16 @@
+X:1
+T:ALCESTER
+%%metre 7.7.7.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:E
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B (G/ F/) E B | e c B2 | A G c B | A G F2 | E F G E | B A F2 | (B/ A/) (G/ F/) E A | G F E2 |]
+[V:A] E E E D | E E E2 | D E E E | (E/ D/) E D2 | B, D B, B, | E E D2 | E E E E | E D E2 |]
+[V:T] G, B, E, F, | B, A, G,2 | B, B, A, B, | B, B, B,2 | B, B, B, G, | B, C B,2 | B, (B,/ A,/) G, C | B,3/2 A,/ G,2 |]
+[V:B] E, B,, C, (B,,/ A,,/) | G,, A,, E,2 | F, E, A, G, | F, E, B,,2 | G, B, E, E, | G,, A,, B,,2 | G,, B,, C, A,, | (B,, B,, E,2) |]

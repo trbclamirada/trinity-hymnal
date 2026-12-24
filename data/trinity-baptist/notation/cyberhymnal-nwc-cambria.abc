@@ -1,0 +1,16 @@
+X:1
+T:CAMBRIA
+%%metre 6.4.6.4.6.6.6.4
+M:3/4
+L:1/4
+Q:1/4=110
+K:E
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E E G | G3/2 F/ E | F C D | E3 | E E G | G3/2 F/ F | G B ^A | B3 | G G G | G3/2 F/ F | F F A | A3/2 G/ G | B B e | e3/2 c/ c | B B B | E3 |]
+[V:A] B, B, E | E3/2 D/ C | C C B, | B,3 | B, B, E | E3/2 D/ D | G F E | D3 | E E E | E3/2 D/ D | D D F | F3/2 E/ E | E D E | E3/2 E/ E | (D/ F/) E D | E3 |]
+[V:T] G, G, B, | B,3/2 A,/ G, | A, F, F, | G,3 | G, G, B, | B,3/2 B,/ B, | B, D C | B,3 | B, B, B, | B,3/2 B,/ B, | B, B, B, | B,3/2 B,/ B, | G, A, B, | C3/2 A,/ A, | A, G, F, | G,3 |]
+[V:B] E, E, E, | B,,3/2 B,,/ C, | A,, A,, B,, | E,3 | E, E, E, | B,,3/2 B,,/ B,, | E, F, F,, | B,,3 | E, G, E, | B,,3/2 B,,/ B,, | B,, D, B,, | E,3/2 E,/ E, | E, F, G, | A,3/2 A,,/ A,, | B,, B,, B,, | E,3 |]

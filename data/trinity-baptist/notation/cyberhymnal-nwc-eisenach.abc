@@ -1,0 +1,16 @@
+X:1
+T:EISENACH
+%%metre 8.8.8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=103
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] |: D | F G A A | G F E A | B c d c | B B A A | d c B A | G F E A | G F E G | F E D |]
+[V:A] |: A, | D D E D | (B,/ C/) D C E | ^G A E E | E (E/ D/) C C | D E F F | (B,/ C/) D C (F/ E/) | D D B, B, | D C D |]
+[V:T] |: F, | A, G, E, F, | G, (A,/ B,/) C C | D E B, (C/ A,/) | A, ^G, A, (A,/ =G,/) | F, F, B, B, | B, A, A, C | B, A, B, G, | A,3/2 G,/ F, |]
+[V:B] |: D, | D, B,, C, D, | E, (F,/ G,/) A, C | B, A, ^G, A, | E, E, A,, A,, | B,, C, D, ^D, | E, (F,/ G,/) A, F, | (B,,/ C,/) D, G, E, | A,, A,, D, |]

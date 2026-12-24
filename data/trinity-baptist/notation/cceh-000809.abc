@@ -1,0 +1,15 @@
+X:1
+T:SERAPH
+%%metre 8.7.8.7
+M:4/4
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B B A G | F3/2 G/ F F | G c B A | B3 F | B B A G | F3/2 G/ F d | c B A G | F3 F | A F B F | c F d B | e d c B | B2 A F | B B A G | F3/2 G/ F F | G c B A | B3 |]
+[V:A] F | D F F E | D3/2 E/ D B, | E G F E | D3 F | D F F E | D3/2 E/ D F | F F F =E | F3 F | C C D B, | E E F D | G G G G | (F =E F) F | D F F E | D3/2 E/ D B, | E G F E | F3 |]
+[V:T] F, | B, F, (E,/ F,/) (G,/ A,/) | B, A, B, B, | B, E D C | B,3 F, | B, B, B, (B,/ C/) | D B, B, F, | C B, C B, | A,3 F, | F, F, F, B, | A, A, B, G, | C =B, C ^C | (D _D C) F, | B, B, B, (B,/ C/) | D B, B, B, | B, E D E | D3 |]
+[V:B] F, | B,, D, E, E, | B,, B,, B,, D, | E, C, F, F,, | B,,3 F, | B,, D, (E,/ F,/) (G,/ A,/) | B, B,, B,, B,, | A,, D, C, C, | F,3 F, | F,, A,, B,, D, | F, F, B,, G, | C, D, E, =E, | F,3 F, | B,, D, (E,/ F,/) (G,/ A,/) | B, B,, B,, D, | E, C, F, F,, | B,,3 |]

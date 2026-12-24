@@ -1,0 +1,19 @@
+{
+ "name": "hymnals",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "astro dev",
+  "build": "astro build",
+  "preview": "astro preview",
+  "deploy": "astro build && npx wrangler deploy"
+ },
+ "dependencies": {
+  "astro": "^7.5.3",
+  "hast-util-to-html": "9.0.7",
+  "pptxgenjs": "^4.0.1",
+  "pulpweaver4": "0.0.225",
+  "pulpweaver4-music": "0.0.65",
+  "pulpweaver4-music-player": "0.0.8"
+ }
+}

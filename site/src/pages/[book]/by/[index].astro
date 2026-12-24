@@ -1,0 +1,21 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Pager from '../../../layouts/Pager.astro'
+import { BOOKS, load, indexesFor, slugify } from '../../../lib/books.js'
+export const getStaticPaths = () => BOOKS.flatMap((b) => indexesFor(load(b.id)).map((x) => ({ params: { book: b.id, index: x.id }, props: { x } })))
+const { x } = Astro.props
+const book = load(Astro.params.book), all = indexesFor(book)
+const url = (h) => `/${book.id}/${h.slug}/`
+const short = x.groups.every((g) => g.head.length < 3)
+---
+<Base title={`${x.title} · ${book.title}`} book={book} wide>
+  <h1>{x.title}</h1>
+  <nav class="tabs" aria-label="Indexes"><a href={`/${book.id}/`}>Numbers</a>{all.map((y) => <a href={`/${book.id}/by/${y.id}/`} aria-current={y.id === x.id ? 'page' : undefined}>{y.title}</a>)}</nav>
+  <Pager groups={x.groups.map((g) => ({ id: slugify(g.head), head: g.head }))} short={short}>
+  {x.groups.map((g) => <section id={slugify(g.head)}><h2>{g.head}</h2>
+    {x.flat
+      ? <ol class="list">{g.hymns.map((h) => <li><a href={url(h)}><span class="num">{h.number ?? '–'}</span><span class="name">{h.name}</span><span class="sub">{(g.tunes ? h.settings.filter((s) => s.meter === g.head).map((s) => s.tune) : h.tunes).join(', ')}</span></a></li>)}</ol>
+      : <dl class="index">{g.items.map((i) => <div id={slugify(i.label)}><dt>{i.label}</dt><dd>{i.hymns.map((h) => <a href={url(h)} title={h.name}>{h.number ?? '–'}</a>)}</dd></div>)}</dl>}
+  </section>)}
+  </Pager>
+</Base>

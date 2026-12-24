@@ -1,0 +1,16 @@
+X:1
+T:REFUGE
+%%metre 7.6.7.6
+M:4/4
+L:1/4
+Q:1/4=127
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B A3/4 G/4 D G | (B3/2 c/) B2 | d e3/4 d/4 B G | A3 z | B A3/4 G/4 D G | (B3/2 c/) d2 | (d/ c/) B/ A/ G F | G3 z | A A3/4 B/4 A A | A2 d2 | ^c c3/4 c/4 B A | (A2 d2) | A A3/4 B/4 A d | d2 B2 | A ^c3/4 d/4 e c | d2 c2 | B A3/4 G/4 D G | (B3/2 c/) B2 | d e3/4 d/4 B G | A3 z | B A3/4 G/4 D G | (B3/2 c/) d2 | (d/ c/) B/ A/ G F | G3 z |]
+[V:A] D D3/4 D/4 D D | G2 G2 | G G3/4 G/4 G G | F3 z | D D3/4 D/4 D D | G2 =F2 | E E/ E/ D D | D3 z | F F3/4 G/4 F F | F2 F2 | E G3/4 G/4 G G | F4 | F F3/4 G/4 F F | G2 G2 | F E3/4 F/4 G E | (F G A2) | D D3/4 D/4 D D | G2 G2 | G G3/4 G/4 G G | F3 z | D D3/4 D/4 D D | G2 =F2 | E E/ E/ D D | D3 z |]
+[V:T] D C3/4 B,/4 B, B, | (D3/2 E/) D2 | B, C3/4 B,/4 D D | D3 z | D C3/4 B,/4 B, B, | D2 G,2 | (G,/ A,/) D/ C/ B, (A,/ C/) | B,3 z | D D3/4 D/4 D D | D2 A,2 | A, E3/4 E/4 D ^C | (D2 A,2) | D D3/4 D/4 D C | B,2 D2 | D A,3/4 A,/4 A, A, | A,2 D2 | D C3/4 B,/4 B, B, | (D3/2 E/) D2 | B, C3/4 B,/4 D D | D3 z | D C3/4 B,/4 B, B, | D2 G,2 | (G,/ A,/) D/ C/ B, (A,/ C/) | B,3 z |]
+[V:B] G, G,3/4 G,/4 G, G, | G,2 G,2 | G, G,3/4 G,/4 G, B,, | D,3 z | G, G,3/4 G,/4 G, G, | G,2 B,,2 | C, C,/ C,/ D, D, | G,,3 z | D, D,3/4 D,/4 D, D, | D,2 D,2 | A, A,3/4 A,/4 A, A, | D,4 | D, D,3/4 D,/4 D, D, | G,2 G,2 | A, A,3/4 A,/4 A,, A,, | (D, E, F,2) | G, G,3/4 G,/4 G, G, | G,2 G,2 | G, G,3/4 G,/4 G, B,, | D,3 z | G, G,3/4 G,/4 G, G, | G,2 B,,2 | C, C,/ C,/ D, D, | G,,3 z |]

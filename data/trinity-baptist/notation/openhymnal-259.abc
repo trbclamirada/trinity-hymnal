@@ -1,0 +1,14 @@
+X:1
+T:RIPLEY (GREGORIAN)
+M:3/2
+L:1/4
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S]  E G | B3 G A c | B2 G2 B E | A G F2 F2 | E4 E G | B3 G A c | B2 G2 B E | A G F2 F2 | E4 e d | e3 B c c | B2 B2 e d | e3 B c c | B4 E G | B3 G A c | B2 G2 B E | A B F2 F2 | E4|]
+[V:A] E E | G3 E E A | G2 E2 E B, | C/D/ E E2 D2 | E4 E E | G3 E E A | G2 E2 E B, | C/D/ E E2 D2 | E4 G A | B3 G A A | G2 G2 G A | B3 G A A | G4 E E | G3 E E A | G2 E2 E B, | C/D/ E E2 D2 | E4 |]
+[V:T] G, B, | E3 B, C E | E2 B,2 B, G, | A, B, C2 (B, A,) | G,4 G, B, | E3 B, C E | E2 B,2 B, G, | A, B, C2 (B, A,) | G,4 B, B, | B,3 E E E | E2 B,2 B, B, | B,3 E E E | E4 G, B, | E3 B, C E | E2 B,2 B, G, | A, B, C2 (B, A,) | G,4 |]
+[V:B] E, E, | E,3 _D, C, A,, | E,2 E,2 G, G, | F, E, A,,2 B,,2 | E,4 E, E, | E,3 _D, C, A,, | E,2 E,2 G, G, | F, E, A,,2 B,,2 | E,4 E, F, | G,3 E, A,, C, | E,2 E,2 E, F, | G,3 E, A,, C, | E,4 E, E, | E,3 _D, C, A,, | E,2 E,2 G, G, | F, E, A,,2 B,,2 | E,4 |]

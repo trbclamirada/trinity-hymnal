@@ -1,0 +1,16 @@
+X:1
+T:EVENING PRAYER (STEBBINS)
+%%metre 8.7.8.7
+M:2/4
+L:1/4
+Q:1/4=110
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F G | G3/2 F/ | F B | B A | B G | F (F/ G/) | A (G/ c/) | (c F) | F G | G3/2 F/ | F d | d c | B B | B3/2 G/ | F F | F2 |]
+[V:A] D D | E3/2 E/ | F F | E E | D E | F F | F =E | (E F) | D D | E3/2 E/ | F F | F F | D _A | G3/2 E/ | (C/ D/) E | D2 |]
+[V:T] F, B, | A,3/2 A,/ | B, D | C C | B, B, | B, =B, | C B, | A,2 | F, B, | A,3/2 A,/ | B, B, | B, A, | B, D | (E B,/) C/ | (A,/ B,/) C | B,2 |]
+[V:B] B,, B,, | C,3/2 C,/ | D, B,, | F, F, | G, E, | D, D, | C, C, | F,2 | B,, B,, | C,3/2 C,/ | D, B,, | F, F, | G, F, | E,3/2 E,/ | F, F,, | B,,2 |]

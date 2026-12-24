@@ -1,0 +1,2783 @@
+{
+ "1|": {
+  "text": {
+   "id": "qhgJPkxMNQGS",
+   "url": "https://hymnshare.org/hymn/qhgJPkxMNQGS/all-people-that-on-earth-do-dwell",
+   "title": "All People That on Earth Do Dwell"
+  }
+ },
+ "2|": {
+  "tune": {
+   "id": "69pSgSgnIvPo",
+   "url": "https://hymnshare.org/tune/69pSgSgnIvPo/stuttgart",
+   "name": "Stuttgart",
+   "key": "G major"
+  }
+ },
+ "3|FIRST TUNE": {
+  "tune": {
+   "id": "tISz5S4R5_3m",
+   "url": "https://hymnshare.org/tune/tISz5S4R5_3m/duke-street",
+   "name": "Duke Street",
+   "key": "E♭ major"
+  }
+ },
+ "13|": {
+  "tune": {
+   "id": "_CZSfRxuYK8Q",
+   "url": "https://hymnshare.org/tune/_CZSfRxuYK8Q/lyons",
+   "name": "Lyons",
+   "key": "G major"
+  },
+  "text": {
+   "id": "5tlPPtDVc784",
+   "url": "https://hymnshare.org/hymn/5tlPPtDVc784/o-worship-the-king",
+   "title": "O Worship the King"
+  }
+ },
+ "14|": {
+  "tune": {
+   "id": "dCMY2jzVkOnm",
+   "url": "https://hymnshare.org/tune/dCMY2jzVkOnm/laban",
+   "name": "Laban",
+   "key": "C major"
+  },
+  "text": {
+   "id": "ePOzFUvpcraE",
+   "url": "https://hymnshare.org/hymn/ePOzFUvpcraE/stand-up-and-bless-the-lord",
+   "title": "Stand Up and Bless the Lord"
+  }
+ },
+ "16|": {
+  "tune": {
+   "id": "ZEwlPxQQMrke",
+   "url": "https://hymnshare.org/tune/ZEwlPxQQMrke/faben",
+   "name": "Faben",
+   "key": "C major"
+  },
+  "text": {
+   "id": "W6eOYHCvrMlD",
+   "url": "https://hymnshare.org/hymn/W6eOYHCvrMlD/praise-the-lord-ye-heavens-adore-him",
+   "title": "Praise the Lord! Ye Heavens, Adore Him"
+  }
+ },
+ "17|": {
+  "tune": {
+   "id": "P3Y4AA67tbvu",
+   "url": "https://hymnshare.org/tune/P3Y4AA67tbvu/darwall-s-148th",
+   "name": "Darwall's 148th",
+   "key": "D major"
+  }
+ },
+ "19|": {
+  "tune": {
+   "id": "gzvX7xui_0Oi",
+   "url": "https://hymnshare.org/tune/gzvX7xui_0Oi/irish",
+   "name": "Irish",
+   "key": "E major"
+  },
+  "text": {
+   "id": "BP5A7zllv0uw",
+   "url": "https://hymnshare.org/hymn/BP5A7zllv0uw/o-come-let-us-sing-to-the-lord",
+   "title": "O Come, Let Us Sing to the Lord"
+  }
+ },
+ "21|": {
+  "text": {
+   "id": "6Y36LykcJPzk",
+   "url": "https://hymnshare.org/hymn/6Y36LykcJPzk/light-shining-out-of-darkness",
+   "title": "Light Shining out of Darkness"
+  }
+ },
+ "22|": {
+  "tune": {
+   "id": "F5KRlBOz3fQ7",
+   "url": "https://hymnshare.org/tune/F5KRlBOz3fQ7/windsor",
+   "name": "Windsor",
+   "key": "G minor"
+  },
+  "text": {
+   "id": "G8AceydeWsb-",
+   "url": "https://hymnshare.org/hymn/G8AceydeWsb-/great-god-how-infinite-art-thou",
+   "title": "Great God, How Infinite Art Thou"
+  }
+ },
+ "26|FIRST TUNE": {
+  "tune": {
+   "id": "k_TcOfzRyBOV",
+   "url": "https://hymnshare.org/tune/k_TcOfzRyBOV/st-anne",
+   "name": "St. Anne",
+   "key": "C major"
+  },
+  "text": {
+   "id": "J2tf7_bOvAUI",
+   "url": "https://hymnshare.org/hymn/J2tf7_bOvAUI/our-god-our-help-in-ages-past",
+   "title": "Our God, Our Help in Ages Past"
+  }
+ },
+ "26|SECOND TUNE": {
+  "text": {
+   "id": "J2tf7_bOvAUI",
+   "url": "https://hymnshare.org/hymn/J2tf7_bOvAUI/our-god-our-help-in-ages-past",
+   "title": "Our God, Our Help in Ages Past"
+  }
+ },
+ "28|": {
+  "tune": {
+   "id": "XOkqJloOgrwL",
+   "url": "https://hymnshare.org/tune/XOkqJloOgrwL/dundee",
+   "name": "Dundee",
+   "key": "E♭ major"
+  }
+ },
+ "30|": {
+  "tune": {
+   "id": "BTOJOAk764gl",
+   "url": "https://hymnshare.org/tune/BTOJOAk764gl/monkland",
+   "name": "Monkland",
+   "key": "C major"
+  },
+  "text": {
+   "id": "niqSVrmVztKv",
+   "url": "https://hymnshare.org/hymn/niqSVrmVztKv/let-us-with-a-gladsome-mind",
+   "title": "Let Us with a Gladsome Mind"
+  }
+ },
+ "31|": {
+  "tune": {
+   "id": "n6eSn0_fpfgQ",
+   "url": "https://hymnshare.org/tune/n6eSn0_fpfgQ/st-etheldreda",
+   "name": "St. Etheldreda",
+   "key": "F major"
+  }
+ },
+ "34|": {
+  "tune": {
+   "id": "H69C_9HvuvbP",
+   "url": "https://hymnshare.org/tune/H69C_9HvuvbP/federal-street",
+   "name": "Federal Street",
+   "key": "F major"
+  },
+  "text": {
+   "id": "CWV34UCpuIZa",
+   "url": "https://hymnshare.org/hymn/CWV34UCpuIZa/all-that-i-am-i-owe-to-thee",
+   "title": "All That I Am I Owe to Thee"
+  }
+ },
+ "36|": {
+  "tune": {
+   "id": "u4TCVFzx3VPo",
+   "url": "https://hymnshare.org/tune/u4TCVFzx3VPo/adeste-fideles",
+   "name": "Adeste Fideles",
+   "key": "G major"
+  },
+  "text": {
+   "id": "f-vf5g_H5zN1",
+   "url": "https://hymnshare.org/hymn/f-vf5g_H5zN1/divine-power-in-manifestation",
+   "title": "Divine Power in Manifestation"
+  }
+ },
+ "37|": {
+  "text": {
+   "id": "pWez19VvS3LQ",
+   "url": "https://hymnshare.org/hymn/pWez19VvS3LQ/god-is-our-refuge-and-our-strength",
+   "title": "God Is Our Refuge and Our Strength"
+  }
+ },
+ "41|": {
+  "text": {
+   "id": "b7XaTKbV-zW5",
+   "url": "https://hymnshare.org/hymn/b7XaTKbV-zW5/the-wonderful-deeds-of-god",
+   "title": "The Wonderful Deeds of God"
+  }
+ },
+ "44|": {
+  "text": {
+   "id": "KLkA_ONxsT2-",
+   "url": "https://hymnshare.org/hymn/KLkA_ONxsT2-/whole-hearted-praise",
+   "title": "Whole-Hearted Praise"
+  }
+ },
+ "46|": {
+  "text": {
+   "id": "AMd_cVmYC7Hg",
+   "url": "https://hymnshare.org/hymn/AMd_cVmYC7Hg/god-the-righteous-judge",
+   "title": "God the Righteous Judge"
+  }
+ },
+ "47|": {
+  "text": {
+   "id": "9FrWm26VltKS",
+   "url": "https://hymnshare.org/hymn/9FrWm26VltKS/prayer-and-protection",
+   "title": "Prayer and Protection"
+  }
+ },
+ "50|": {
+  "tune": {
+   "id": "0q3AQa4HMINo",
+   "url": "https://hymnshare.org/tune/0q3AQa4HMINo/lobe-den-herren",
+   "name": "Lobe Den Herren",
+   "key": "G major"
+  },
+  "text": {
+   "id": "Nr7Abe8FMQ13",
+   "url": "https://hymnshare.org/hymn/Nr7Abe8FMQ13/praise-to-the-lord-the-almighty",
+   "title": "Praise to the Lord, the Almighty"
+  }
+ },
+ "54|": {
+  "tune": {
+   "id": "tISz5S4R5_3m",
+   "url": "https://hymnshare.org/tune/tISz5S4R5_3m/duke-street",
+   "name": "Duke Street",
+   "key": "E♭ major"
+  }
+ },
+ "55|": {
+  "text": {
+   "id": "yij0NXTeQJO7",
+   "url": "https://hymnshare.org/hymn/yij0NXTeQJO7/the-love-and-justice-of-god",
+   "title": "The Love and Justice of God"
+  }
+ },
+ "56|": {
+  "tune": {
+   "id": "d_-yfuR6OINA",
+   "url": "https://hymnshare.org/tune/d_-yfuR6OINA/winchester-new",
+   "name": "Winchester New",
+   "key": "C major"
+  }
+ },
+ "57|": {
+  "tune": {
+   "id": "nyhX3NWK3jew",
+   "url": "https://hymnshare.org/tune/nyhX3NWK3jew/st-matthew",
+   "name": "St. Matthew",
+   "key": "B♭ major"
+  }
+ },
+ "60|": {
+  "tune": {
+   "id": "5Q3PE5PjQsC-",
+   "url": "https://hymnshare.org/tune/5Q3PE5PjQsC-/regent-square",
+   "name": "Regent Square",
+   "key": "C major"
+  }
+ },
+ "64|": {
+  "tune": {
+   "id": "3hUaCx7-SECQ",
+   "url": "https://hymnshare.org/tune/3hUaCx7-SECQ/mendon",
+   "name": "Mendon",
+   "key": "A♭ major"
+  }
+ },
+ "65|": {
+  "tune": {
+   "id": "14OQNg4aXG4V",
+   "url": "https://hymnshare.org/tune/14OQNg4aXG4V/wesley-mason",
+   "name": "Wesley",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "iMVM_s2oXHN5",
+   "url": "https://hymnshare.org/hymn/iMVM_s2oXHN5/the-universal-king",
+   "title": "The Universal King"
+  }
+ },
+ "66|": {
+  "text": {
+   "id": "J8CofeShrgRV",
+   "url": "https://hymnshare.org/hymn/J8CofeShrgRV/the-divine-king-and-the-worshiper",
+   "title": "The Divine King and the Worshiper"
+  }
+ },
+ "70|": {
+  "text": {
+   "id": "jExMWV23Vu4A",
+   "url": "https://hymnshare.org/hymn/jExMWV23Vu4A/praise-my-soul-the-king-of-heaven",
+   "title": "Praise, My Soul, the King of Heaven"
+  }
+ },
+ "72|": {
+  "tune": {
+   "id": "kRZqXmg3sTp4",
+   "url": "https://hymnshare.org/tune/kRZqXmg3sTp4/st-michael",
+   "name": "St. Michael",
+   "key": "G major"
+  }
+ },
+ "77|FIRST TUNE": {
+  "tune": {
+   "id": "nJF9uz1xAOL2",
+   "url": "https://hymnshare.org/tune/nJF9uz1xAOL2/evan",
+   "name": "Evan",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "SUR_4fPxtOvS",
+   "url": "https://hymnshare.org/hymn/SUR_4fPxtOvS/the-lord-s-my-shepherd",
+   "title": "The Lord's My Shepherd"
+  }
+ },
+ "77|SECOND TUNE": {
+  "tune": {
+   "id": "zeKvbXlLPbme",
+   "url": "https://hymnshare.org/tune/zeKvbXlLPbme/ballerma",
+   "name": "Ballerma",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "SUR_4fPxtOvS",
+   "url": "https://hymnshare.org/hymn/SUR_4fPxtOvS/the-lord-s-my-shepherd",
+   "title": "The Lord's My Shepherd"
+  }
+ },
+ "77|FOURTH TUNE": {
+  "text": {
+   "id": "SUR_4fPxtOvS",
+   "url": "https://hymnshare.org/hymn/SUR_4fPxtOvS/the-lord-s-my-shepherd",
+   "title": "The Lord's My Shepherd"
+  }
+ },
+ "78|": {
+  "tune": {
+   "id": "lNnY6lZ3nPuu",
+   "url": "https://hymnshare.org/tune/lNnY6lZ3nPuu/under-his-wings",
+   "name": "Under His Wings",
+   "key": "D♭ major"
+  }
+ },
+ "80|": {
+  "text": {
+   "id": "62VeeIDa66nh",
+   "url": "https://hymnshare.org/hymn/62VeeIDa66nh/how-firm-a-foundation",
+   "title": "How Firm a Foundation"
+  }
+ },
+ "81|": {
+  "tune": {
+   "id": "CLi9EIEUds7p",
+   "url": "https://hymnshare.org/tune/CLi9EIEUds7p/ein-feste-burg-isorhythmic",
+   "name": "Ein Feste Burg",
+   "key": "D major"
+  },
+  "text": {
+   "id": "e36WGPz4-E7w",
+   "url": "https://hymnshare.org/hymn/e36WGPz4-E7w/a-mighty-fortress-is-our-god",
+   "title": "A Mighty Fortress Is Our God"
+  }
+ },
+ "86|": {
+  "tune": {
+   "id": "eiijs755qEz2",
+   "url": "https://hymnshare.org/tune/eiijs755qEz2/nun-danket",
+   "name": "Nun Danket",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "WJJsqWKN-XrK",
+   "url": "https://hymnshare.org/hymn/WJJsqWKN-XrK/now-thank-we-all-our-god",
+   "title": "Now Thank We All Our God"
+  }
+ },
+ "87|": {
+  "tune": {
+   "id": "2d98-CIfDQEM",
+   "url": "https://hymnshare.org/tune/2d98-CIfDQEM/nicaea",
+   "name": "Nicaea",
+   "key": "D major"
+  },
+  "text": {
+   "id": "jShvxWXNOeyo",
+   "url": "https://hymnshare.org/hymn/jShvxWXNOeyo/holy-holy-holy-lord-god-almighty",
+   "title": "Holy, Holy, Holy! Lord God Almighty"
+  }
+ },
+ "88|": {
+  "tune": {
+   "id": "sxozlNlT6Dkk",
+   "url": "https://hymnshare.org/tune/sxozlNlT6Dkk/angelus",
+   "name": "Angelus",
+   "key": "E♭ major"
+  }
+ },
+ "90|": {
+  "tune": {
+   "id": "XOkqJloOgrwL",
+   "url": "https://hymnshare.org/tune/XOkqJloOgrwL/dundee",
+   "name": "Dundee",
+   "key": "E♭ major"
+  }
+ },
+ "91|": {
+  "text": {
+   "id": "6kO2HD8jzfAg",
+   "url": "https://hymnshare.org/hymn/6kO2HD8jzfAg/lord-keep-us-steadfast-in-thy-word",
+   "title": "Lord, Keep Us Steadfast in Thy Word"
+  }
+ },
+ "97|": {
+  "text": {
+   "id": "olsvovHiVR2P",
+   "url": "https://hymnshare.org/hymn/olsvovHiVR2P/o-thou-my-soul-bless-god-the-lord",
+   "title": "O Thou My Soul, Bless God the Lord"
+  }
+ },
+ "100|": {
+  "text": {
+   "id": "-zRmBQmvUgcl",
+   "url": "https://hymnshare.org/hymn/-zRmBQmvUgcl/the-house-of-god",
+   "title": "The House of God"
+  }
+ },
+ "101|": {
+  "tune": {
+   "id": "8KrmO9DijzON",
+   "url": "https://hymnshare.org/tune/8KrmO9DijzON/maryton",
+   "name": "Maryton",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "4BLjBRV3bIE0",
+   "url": "https://hymnshare.org/hymn/4BLjBRV3bIE0/the-mercies-and-faithfulness-of-god",
+   "title": "The Mercies and Faithfulness of God"
+  }
+ },
+ "105|": {
+  "tune": {
+   "id": "5mI5zb4DGim5",
+   "url": "https://hymnshare.org/tune/5mI5zb4DGim5/kirkpatrick",
+   "name": "Kirkpatrick",
+   "key": "D major"
+  }
+ },
+ "106|": {
+  "tune": {
+   "id": "GsHaf0TTcJmR",
+   "url": "https://hymnshare.org/tune/GsHaf0TTcJmR/ortonville",
+   "name": "Ortonville",
+   "key": "G major"
+  },
+  "text": {
+   "id": "jwQUkGA1_Rx6",
+   "url": "https://hymnshare.org/hymn/jwQUkGA1_Rx6/praise-for-creation-and-providence",
+   "title": "Praise for Creation and Providence"
+  }
+ },
+ "107|": {
+  "text": {
+   "id": "3ahMUF4baT4P",
+   "url": "https://hymnshare.org/hymn/3ahMUF4baT4P/god-s-glory-in-his-works",
+   "title": "God's Glory in His Works"
+  }
+ },
+ "111|": {
+  "tune": {
+   "id": "93DN83KeH1Ve",
+   "url": "https://hymnshare.org/tune/93DN83KeH1Ve/webb",
+   "name": "Webb",
+   "key": "B♭ major"
+  }
+ },
+ "113|": {
+  "tune": {
+   "id": "7ZXAVkLe-h5d",
+   "url": "https://hymnshare.org/tune/7ZXAVkLe-h5d/st-magnus",
+   "name": "St. Magnus",
+   "key": "G major"
+  }
+ },
+ "115|": {
+  "tune": {
+   "id": "Vf0kxfMMS1IE",
+   "url": "https://hymnshare.org/tune/Vf0kxfMMS1IE/rossetti",
+   "name": "Rossetti",
+   "key": "D major"
+  },
+  "text": {
+   "id": "V9M4O4QCyn_O",
+   "url": "https://hymnshare.org/hymn/V9M4O4QCyn_O/none-other-lamb",
+   "title": "None Other Lamb"
+  }
+ },
+ "116|": {
+  "tune": {
+   "id": "LWPDoFm5-xsz",
+   "url": "https://hymnshare.org/tune/LWPDoFm5-xsz/arlington",
+   "name": "Arlington",
+   "key": "F major"
+  }
+ },
+ "121|": {
+  "tune": {
+   "id": "kMmUcydVw61e",
+   "url": "https://hymnshare.org/tune/kMmUcydVw61e/melcombe",
+   "name": "Melcombe",
+   "key": "E♭ major"
+  }
+ },
+ "122|": {
+  "text": {
+   "id": "Jq6-YI2DWQkE",
+   "url": "https://hymnshare.org/hymn/Jq6-YI2DWQkE/of-the-father-s-love-begotten",
+   "title": "Of the Father's Love Begotten"
+  }
+ },
+ "125|": {
+  "tune": {
+   "id": "XhPHxLIo_TeT",
+   "url": "https://hymnshare.org/tune/XhPHxLIo_TeT/leominster",
+   "name": "Leominster",
+   "key": "D major"
+  }
+ },
+ "127|": {
+  "text": {
+   "id": "EiguGWGdM3tv",
+   "url": "https://hymnshare.org/hymn/EiguGWGdM3tv/praise-for-redeeming-love",
+   "title": "Praise for Redeeming Love"
+  }
+ },
+ "128|": {
+  "text": {
+   "id": "p-MLGT1pRFSJ",
+   "url": "https://hymnshare.org/hymn/p-MLGT1pRFSJ/hail-thou-once-despised-jesus",
+   "title": "Hail, Thou Once Despised Jesus"
+  }
+ },
+ "131|": {
+  "tune": {
+   "id": "eYciyzCLf2vU",
+   "url": "https://hymnshare.org/tune/eYciyzCLf2vU/laudes-domini",
+   "name": "Laudes Domini",
+   "key": "C major"
+  },
+  "text": {
+   "id": "zHVe-xIRw4i8",
+   "url": "https://hymnshare.org/hymn/zHVe-xIRw4i8/when-morning-gilds-the-skies",
+   "title": "When Morning Gilds the Skies"
+  }
+ },
+ "133|": {
+  "tune": {
+   "id": "iy15KR0ytCTy",
+   "url": "https://hymnshare.org/tune/iy15KR0ytCTy/azmon",
+   "name": "Azmon",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "7dvTTuF3Tf-4",
+   "url": "https://hymnshare.org/hymn/7dvTTuF3Tf-4/o-for-a-thousand-tongues-to-sing",
+   "title": "O for a Thousand Tongues to Sing"
+  }
+ },
+ "136|": {
+  "tune": {
+   "id": "_CZSfRxuYK8Q",
+   "url": "https://hymnshare.org/tune/_CZSfRxuYK8Q/lyons",
+   "name": "Lyons",
+   "key": "G major"
+  },
+  "text": {
+   "id": "qFyYvZLo2g6B",
+   "url": "https://hymnshare.org/hymn/qFyYvZLo2g6B/ye-servants-of-god",
+   "title": "Ye Servants of God"
+  }
+ },
+ "137|": {
+  "tune": {
+   "id": "OEJBlnscBwKH",
+   "url": "https://hymnshare.org/tune/OEJBlnscBwKH/the-ninety-and-nine",
+   "name": "The Ninety and Nine",
+   "key": "A♭ major"
+  }
+ },
+ "142|": {
+  "text": {
+   "id": "jiIvHqiVyQ4y",
+   "url": "https://hymnshare.org/hymn/jiIvHqiVyQ4y/a-friend-that-sticketh-closer-than-a-brother",
+   "title": "A Friend That Sticketh Closer than a Brother"
+  }
+ },
+ "143|": {
+  "tune": {
+   "id": "GsHaf0TTcJmR",
+   "url": "https://hymnshare.org/tune/GsHaf0TTcJmR/ortonville",
+   "name": "Ortonville",
+   "key": "G major"
+  }
+ },
+ "145|": {
+  "tune": {
+   "id": "vFSvs_8L0Rrc",
+   "url": "https://hymnshare.org/tune/vFSvs_8L0Rrc/hyfrydol",
+   "name": "Hyfrydol",
+   "key": "F major"
+  }
+ },
+ "146|": {
+  "tune": {
+   "id": "mNY69oRgkzIF",
+   "url": "https://hymnshare.org/tune/mNY69oRgkzIF/macht-hoch-die-tur-lemke",
+   "name": "Macht Hoch die Tür",
+   "key": "A major"
+  },
+  "text": {
+   "id": "6e6g4pqHqKuZ",
+   "url": "https://hymnshare.org/hymn/6e6g4pqHqKuZ/lift-up-your-heads-ye-mighty-gates",
+   "title": "Lift Up Your Heads, Ye Mighty Gates"
+  }
+ },
+ "147|": {
+  "tune": {
+   "id": "XesidTB3j1Ut",
+   "url": "https://hymnshare.org/tune/XesidTB3j1Ut/veni-emmanuel",
+   "name": "Veni Emmanuel",
+   "key": "E minor"
+  },
+  "text": {
+   "id": "6n5gQB2kZKrt",
+   "url": "https://hymnshare.org/hymn/6n5gQB2kZKrt/o-come-o-come-emmanuel",
+   "title": "O Come, O Come, Emmanuel"
+  }
+ },
+ "149|": {
+  "tune": {
+   "id": "s8RMEFi8U5mt",
+   "url": "https://hymnshare.org/tune/s8RMEFi8U5mt/antioch",
+   "name": "Antioch",
+   "key": "D major"
+  },
+  "text": {
+   "id": "RhkQEXDPmVIv",
+   "url": "https://hymnshare.org/hymn/RhkQEXDPmVIv/joy-to-the-world",
+   "title": "Joy to the World"
+  }
+ },
+ "150|": {
+  "text": {
+   "id": "XEMjZLIZ2vat",
+   "url": "https://hymnshare.org/hymn/XEMjZLIZ2vat/all-my-heart-this-night-rejoices",
+   "title": "All My Heart This Night Rejoices"
+  }
+ },
+ "151|": {
+  "tune": {
+   "id": "u4TCVFzx3VPo",
+   "url": "https://hymnshare.org/tune/u4TCVFzx3VPo/adeste-fideles",
+   "name": "Adeste Fideles",
+   "key": "G major"
+  }
+ },
+ "152|": {
+  "tune": {
+   "id": "bmuEITte1ht-",
+   "url": "https://hymnshare.org/tune/bmuEITte1ht-/st-louis",
+   "name": "St. Louis",
+   "key": "F major"
+  },
+  "text": {
+   "id": "YsV7oCivXpzz",
+   "url": "https://hymnshare.org/hymn/YsV7oCivXpzz/o-little-town-of-bethlehem",
+   "title": "O Little Town of Bethlehem"
+  }
+ },
+ "154|": {
+  "tune": {
+   "id": "Ez0mkr5pIywy",
+   "url": "https://hymnshare.org/tune/Ez0mkr5pIywy/dix",
+   "name": "Dix",
+   "key": "G major"
+  },
+  "text": {
+   "id": "v0KJBfDRC5nh",
+   "url": "https://hymnshare.org/hymn/v0KJBfDRC5nh/as-with-gladness-men-of-old",
+   "title": "As with Gladness Men of Old"
+  }
+ },
+ "156|": {
+  "text": {
+   "id": "XchcmWAgMIHh",
+   "url": "https://hymnshare.org/hymn/XchcmWAgMIHh/while-shepherds-watched-their-flocks",
+   "title": "While Shepherds Watched Their Flocks"
+  }
+ },
+ "157|": {
+  "tune": {
+   "id": "lpAS_t_RCD9K",
+   "url": "https://hymnshare.org/tune/lpAS_t_RCD9K/carol",
+   "name": "Carol",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "xE0akL74kqpv",
+   "url": "https://hymnshare.org/hymn/xE0akL74kqpv/it-came-upon-a-midnight-clear",
+   "title": "It Came Upon a Midnight Clear"
+  }
+ },
+ "158|": {
+  "text": {
+   "id": "-lWx5WH_zGqa",
+   "url": "https://hymnshare.org/hymn/-lWx5WH_zGqa/see-amid-the-winter-s-snow",
+   "title": "See Amid the Winter's Snow"
+  }
+ },
+ "162|": {
+  "text": {
+   "id": "rvAact2bJ8ov",
+   "url": "https://hymnshare.org/hymn/rvAact2bJ8ov/hark-the-glad-sound",
+   "title": "Hark, the Glad Sound"
+  }
+ },
+ "164|": {
+  "tune": {
+   "id": "5Q3PE5PjQsC-",
+   "url": "https://hymnshare.org/tune/5Q3PE5PjQsC-/regent-square",
+   "name": "Regent Square",
+   "key": "C major"
+  },
+  "text": {
+   "id": "SWnTqZVOTxDQ",
+   "url": "https://hymnshare.org/hymn/SWnTqZVOTxDQ/angels-from-the-realms-of-glory",
+   "title": "Angels From the Realms of Glory"
+  }
+ },
+ "165|": {
+  "tune": {
+   "id": "rYsH9UGbprQh",
+   "url": "https://hymnshare.org/tune/rYsH9UGbprQh/nun-komm-der-heiden-heiland",
+   "name": "Nun Komm, der Heiden Heiland",
+   "key": "A minor"
+  },
+  "text": {
+   "id": "aSRdRu97DhU-",
+   "url": "https://hymnshare.org/hymn/aSRdRu97DhU-/savior-of-the-nations-come",
+   "title": "Savior of the Nations, Come"
+  }
+ },
+ "167|": {
+  "tune": {
+   "id": "P2msL6C1BmLe",
+   "url": "https://hymnshare.org/tune/P2msL6C1BmLe/morning-star",
+   "name": "Morning Star",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "yxT0-XWMAj-p",
+   "url": "https://hymnshare.org/hymn/yxT0-XWMAj-p/brightest-and-best-of-the-sons-of-the-morning",
+   "title": "Brightest and Best of the Sons of the Morning"
+  }
+ },
+ "171|": {
+  "tune": {
+   "id": "H69C_9HvuvbP",
+   "url": "https://hymnshare.org/tune/H69C_9HvuvbP/federal-street",
+   "name": "Federal Street",
+   "key": "F major"
+  }
+ },
+ "173|": {
+  "tune": {
+   "id": "88lS_lIwZ6Ox",
+   "url": "https://hymnshare.org/tune/88lS_lIwZ6Ox/st-theodulph",
+   "name": "St. Theodulph",
+   "key": "C major"
+  }
+ },
+ "175|": {
+  "text": {
+   "id": "ak3KMjKU8Z77",
+   "url": "https://hymnshare.org/hymn/ak3KMjKU8Z77/hallelujah-what-a-savior",
+   "title": "Hallelujah, What a Savior!"
+  }
+ },
+ "176|": {
+  "text": {
+   "id": "NahxibBkMOwg",
+   "url": "https://hymnshare.org/hymn/NahxibBkMOwg/not-all-the-blood-of-beasts",
+   "title": "Not All the Blood of Beasts"
+  }
+ },
+ "177|": {
+  "tune": {
+   "id": "Obk19kqM9cnz",
+   "url": "https://hymnshare.org/tune/Obk19kqM9cnz/st-christopher",
+   "name": "St. Christopher",
+   "key": "D♭ major"
+  }
+ },
+ "178|": {
+  "tune": {
+   "id": "Qb_9ydrit1ze",
+   "url": "https://hymnshare.org/tune/Qb_9ydrit1ze/passion-chorale",
+   "name": "Passion Chorale",
+   "key": "C major"
+  },
+  "text": {
+   "id": "S1aWd3Fok9pV",
+   "url": "https://hymnshare.org/hymn/S1aWd3Fok9pV/o-sacred-head-now-wounded",
+   "title": "O Sacred Head, Now Wounded"
+  }
+ },
+ "181|": {
+  "tune": {
+   "id": "CgSfqMaxMwUA",
+   "url": "https://hymnshare.org/tune/CgSfqMaxMwUA/herzliebster-jesu",
+   "name": "Herzliebster Jesu",
+   "key": "G minor"
+  },
+  "text": {
+   "id": "MQlGNv4GRxhd",
+   "url": "https://hymnshare.org/hymn/MQlGNv4GRxhd/o-dearest-jesus-what-law-hast-thou-broken",
+   "title": "O Dearest Jesus, What Law Hast Thou Broken"
+  }
+ },
+ "182|": {
+  "tune": {
+   "id": "E1rTxftWO-FO",
+   "url": "https://hymnshare.org/tune/E1rTxftWO-FO/olive-s-brow",
+   "name": "Olive's Brow",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "-lDWyrZ4q8OF",
+   "url": "https://hymnshare.org/hymn/-lDWyrZ4q8OF/tis-midnight-and-on-olive-s-brow",
+   "title": "'Tis Midnight and on Olive's Brow"
+  }
+ },
+ "184|": {
+  "text": {
+   "id": "vMZGqXDUoqWq",
+   "url": "https://hymnshare.org/hymn/vMZGqXDUoqWq/suffered-under-pontius-pilate-was-crucified-dead-and-buried",
+   "title": "Suffered under Pontius Pilate, Was Crucified, Dead, and Buried"
+  }
+ },
+ "186|": {
+  "tune": {
+   "id": "93h-L4PQd-Mn",
+   "url": "https://hymnshare.org/tune/93h-L4PQd-Mn/hamburg",
+   "name": "Hamburg",
+   "key": "F major"
+  },
+  "text": {
+   "id": "PfJAnuPHYS_h",
+   "url": "https://hymnshare.org/hymn/PfJAnuPHYS_h/when-i-survey-the-wondrous-cross",
+   "title": "When I Survey the Wondrous Cross"
+  }
+ },
+ "188|": {
+  "text": {
+   "id": "RrxRfR0RQn6Z",
+   "url": "https://hymnshare.org/hymn/RrxRfR0RQn6Z/there-is-a-fountain-filled-with-blood",
+   "title": "There Is a Fountain Filled with Blood"
+  }
+ },
+ "195|": {
+  "tune": {
+   "id": "FBhjtSMnquZm",
+   "url": "https://hymnshare.org/tune/FBhjtSMnquZm/martyrdom",
+   "name": "Martyrdom",
+   "key": "G major"
+  },
+  "text": {
+   "id": "IF1mZX6FjSq4",
+   "url": "https://hymnshare.org/hymn/IF1mZX6FjSq4/alas-and-did-my-savior-bleed",
+   "title": "Alas! and Did My Savior Bleed"
+  }
+ },
+ "197|": {
+  "tune": {
+   "id": "VjH968pFNZzd",
+   "url": "https://hymnshare.org/tune/VjH968pFNZzd/lancashire",
+   "name": "Lancashire",
+   "key": "D major"
+  }
+ },
+ "198|": {
+  "tune": {
+   "id": "LbWZwrrGOPM1",
+   "url": "https://hymnshare.org/tune/LbWZwrrGOPM1/easter-hymn",
+   "name": "Easter Hymn",
+   "key": "C major"
+  }
+ },
+ "199|": {
+  "tune": {
+   "id": "0-ZKLN13r2t6",
+   "url": "https://hymnshare.org/tune/0-ZKLN13r2t6/st-alban",
+   "name": "St. Alban",
+   "key": "G major"
+  }
+ },
+ "202|": {
+  "tune": {
+   "id": "d2zFl2qguB13",
+   "url": "https://hymnshare.org/tune/d2zFl2qguB13/waltham-calkin",
+   "name": "Waltham",
+   "key": "E♭ major"
+  }
+ },
+ "207|": {
+  "tune": {
+   "id": "tcf2MaJ2F4iU",
+   "url": "https://hymnshare.org/tune/tcf2MaJ2F4iU/christ-lag-in-todesbanden",
+   "name": "Christ Lag in Todesbanden",
+   "key": "D dorian"
+  },
+  "text": {
+   "id": "hkpYi5dFoYQd",
+   "url": "https://hymnshare.org/hymn/hkpYi5dFoYQd/christ-jesus-lay-in-death-s-strong-bands",
+   "title": "Christ Jesus Lay in Death's Strong Bands"
+  }
+ },
+ "215|": {
+  "tune": {
+   "id": "7ZXAVkLe-h5d",
+   "url": "https://hymnshare.org/tune/7ZXAVkLe-h5d/st-magnus",
+   "name": "St. Magnus",
+   "key": "G major"
+  },
+  "text": {
+   "id": "nvmg6jCfSaUN",
+   "url": "https://hymnshare.org/hymn/nvmg6jCfSaUN/the-head-that-once-was-crowned-with-thorns",
+   "title": "The Head That Once Was Crowned with Thorns"
+  }
+ },
+ "216|": {
+  "tune": {
+   "id": "bkylAhFNcdtl",
+   "url": "https://hymnshare.org/tune/bkylAhFNcdtl/diademata",
+   "name": "Diademata",
+   "key": "D major"
+  },
+  "text": {
+   "id": "iWcuYnF-5So6",
+   "url": "https://hymnshare.org/hymn/iWcuYnF-5So6/crown-him-with-many-crowns",
+   "title": "Crown Him with Many Crowns"
+  }
+ },
+ "217|": {
+  "tune": {
+   "id": "3REAB-MLr8px",
+   "url": "https://hymnshare.org/tune/3REAB-MLr8px/coronae",
+   "name": "Coronae",
+   "key": "F major"
+  },
+  "text": {
+   "id": "wTw2mlqzVjjo",
+   "url": "https://hymnshare.org/hymn/wTw2mlqzVjjo/look-ye-saints-the-sight-is-glorious",
+   "title": "Look, Ye Saints! The Sight Is Glorious"
+  }
+ },
+ "218|FIRST TUNE": {
+  "tune": {
+   "id": "2zRCuxjQ5ey2",
+   "url": "https://hymnshare.org/tune/2zRCuxjQ5ey2/coronation",
+   "name": "Coronation",
+   "key": "G major"
+  },
+  "text": {
+   "id": "04A9koCWe2-h",
+   "url": "https://hymnshare.org/hymn/04A9koCWe2-h/all-hail-the-power-of-jesus-name",
+   "title": "All Hail the Power of Jesus’ Name"
+  }
+ },
+ "218|SECOND TUNE": {
+  "text": {
+   "id": "04A9koCWe2-h",
+   "url": "https://hymnshare.org/hymn/04A9koCWe2-h/all-hail-the-power-of-jesus-name",
+   "title": "All Hail the Power of Jesus’ Name"
+  }
+ },
+ "223|": {
+  "tune": {
+   "id": "mkEbrK0bqEbC",
+   "url": "https://hymnshare.org/tune/mkEbrK0bqEbC/lenox",
+   "name": "Lenox",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "wFALPR-iW6Eg",
+   "url": "https://hymnshare.org/hymn/wFALPR-iW6Eg/arise-my-soul-arise",
+   "title": "Arise, My Soul, Arise"
+  }
+ },
+ "224|": {
+  "tune": {
+   "id": "xFVkHhOUYNw7",
+   "url": "https://hymnshare.org/tune/xFVkHhOUYNw7/aurelia",
+   "name": "Aurelia",
+   "key": "D major"
+  }
+ },
+ "226|": {
+  "tune": {
+   "id": "aroICkzCr293",
+   "url": "https://hymnshare.org/tune/aroICkzCr293/arthur-s-seat",
+   "name": "Arthur's Seat",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "r-nupEOeArZb",
+   "url": "https://hymnshare.org/hymn/r-nupEOeArZb/rejoice-the-lord-is-king",
+   "title": "Rejoice, the Lord Is King"
+  }
+ },
+ "227|": {
+  "tune": {
+   "id": "K0HKxlNlD_KN",
+   "url": "https://hymnshare.org/tune/K0HKxlNlD_KN/uxbridge",
+   "name": "Uxbridge",
+   "key": "E major"
+  },
+  "text": {
+   "id": "rmvNXqcjsWJE",
+   "url": "https://hymnshare.org/hymn/rmvNXqcjsWJE/christ-s-inheritance",
+   "title": "Christ's Inheritance"
+  }
+ },
+ "228|": {
+  "tune": {
+   "id": "7S0HlfJ4vXL2",
+   "url": "https://hymnshare.org/tune/7S0HlfJ4vXL2/edom",
+   "name": "Edom",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "s9qD65D1JE_7",
+   "url": "https://hymnshare.org/hymn/s9qD65D1JE_7/who-is-this-that-comes-from-edom",
+   "title": "Who Is This That Comes from Edom"
+  }
+ },
+ "231|": {
+  "tune": {
+   "id": "bMKQKTPPI1jj",
+   "url": "https://hymnshare.org/tune/bMKQKTPPI1jj/wachet-auf",
+   "name": "Wachet Auf",
+   "key": "C major"
+  }
+ },
+ "233|": {
+  "tune": {
+   "id": "VjH968pFNZzd",
+   "url": "https://hymnshare.org/tune/VjH968pFNZzd/lancashire",
+   "name": "Lancashire",
+   "key": "D major"
+  }
+ },
+ "237|": {
+  "text": {
+   "id": "2-KAHtu9rMVa",
+   "url": "https://hymnshare.org/hymn/2-KAHtu9rMVa/lo-he-comes-with-clouds-descending",
+   "title": "Lo! He Comes with Clouds Descending"
+  }
+ },
+ "239|": {
+  "tune": {
+   "id": "bkylAhFNcdtl",
+   "url": "https://hymnshare.org/tune/bkylAhFNcdtl/diademata",
+   "name": "Diademata",
+   "key": "D major"
+  }
+ },
+ "240|": {
+  "tune": {
+   "id": "hCnYZVtGCviN",
+   "url": "https://hymnshare.org/tune/hCnYZVtGCviN/luther-s-hymn",
+   "name": "Luther's Hymn",
+   "key": "G major"
+  },
+  "text": {
+   "id": "k3DWSQL8SA9H",
+   "url": "https://hymnshare.org/hymn/k3DWSQL8SA9H/great-god-what-do-i-see-and-hear",
+   "title": "Great God, What Do I See and Hear"
+  }
+ },
+ "241|": {
+  "text": {
+   "id": "2M7Suf7rN_rT",
+   "url": "https://hymnshare.org/hymn/2M7Suf7rN_rT/the-day-of-judgment",
+   "title": "The Day of Judgment"
+  }
+ },
+ "242|": {
+  "tune": {
+   "id": "THZD5be-W2vz",
+   "url": "https://hymnshare.org/tune/THZD5be-W2vz/st-cross",
+   "name": "St. Cross",
+   "key": "D minor"
+  }
+ },
+ "243|": {
+  "tune": {
+   "id": "17LQuuBa9q10",
+   "url": "https://hymnshare.org/tune/17LQuuBa9q10/melita",
+   "name": "Melita",
+   "key": "C major"
+  }
+ },
+ "250|": {
+  "tune": {
+   "id": "H69C_9HvuvbP",
+   "url": "https://hymnshare.org/tune/H69C_9HvuvbP/federal-street",
+   "name": "Federal Street",
+   "key": "F major"
+  }
+ },
+ "253|": {
+  "tune": {
+   "id": "3hUaCx7-SECQ",
+   "url": "https://hymnshare.org/tune/3hUaCx7-SECQ/mendon",
+   "name": "Mendon",
+   "key": "A♭ major"
+  }
+ },
+ "257|": {
+  "tune": {
+   "id": "mnNnsFMVk3YC",
+   "url": "https://hymnshare.org/tune/mnNnsFMVk3YC/seraph",
+   "name": "Seraph",
+   "key": "B♭ major"
+  }
+ },
+ "258|": {
+  "tune": {
+   "id": "GsHaf0TTcJmR",
+   "url": "https://hymnshare.org/tune/GsHaf0TTcJmR/ortonville",
+   "name": "Ortonville",
+   "key": "G major"
+  },
+  "text": {
+   "id": "gL5jDWRYWxTS",
+   "url": "https://hymnshare.org/hymn/gL5jDWRYWxTS/the-light-and-glory-of-the-word",
+   "title": "The Light and Glory of the Word"
+  }
+ },
+ "259|": {
+  "tune": {
+   "id": "15enOEmYQVlS",
+   "url": "https://hymnshare.org/tune/15enOEmYQVlS/beatitudo",
+   "name": "Beatitudo",
+   "key": "G major"
+  }
+ },
+ "261|": {
+  "tune": {
+   "id": "gti1akmgr9ng",
+   "url": "https://hymnshare.org/tune/gti1akmgr9ng/kirby-bedon",
+   "name": "Kirby Bedon",
+   "key": "F major"
+  },
+  "text": {
+   "id": "eVAckJrF8IrR",
+   "url": "https://hymnshare.org/hymn/eVAckJrF8IrR/christ-in-his-word-draws-near",
+   "title": "Christ in His Word Draws Near"
+  }
+ },
+ "262|": {
+  "tune": {
+   "id": "DtoVmiebFQc3",
+   "url": "https://hymnshare.org/tune/DtoVmiebFQc3/germany",
+   "name": "Germany",
+   "key": "B♭ major"
+  }
+ },
+ "263|": {
+  "tune": {
+   "id": "K0HKxlNlD_KN",
+   "url": "https://hymnshare.org/tune/K0HKxlNlD_KN/uxbridge",
+   "name": "Uxbridge",
+   "key": "E major"
+  }
+ },
+ "265|": {
+  "tune": {
+   "id": "JaQ6gLMRZ07g",
+   "url": "https://hymnshare.org/tune/JaQ6gLMRZ07g/belmont",
+   "name": "Belmont",
+   "key": "G major"
+  },
+  "text": {
+   "id": "gpB02oTVrF0s",
+   "url": "https://hymnshare.org/hymn/gpB02oTVrF0s/how-precious-is-the-book-divine",
+   "title": "How Precious Is the Book Divine"
+  }
+ },
+ "267|": {
+  "tune": {
+   "id": "MYwlzKVl9iUS",
+   "url": "https://hymnshare.org/tune/MYwlzKVl9iUS/munich",
+   "name": "Munich",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "YeVVsoZaG0Hq",
+   "url": "https://hymnshare.org/hymn/YeVVsoZaG0Hq/o-word-of-god-incarnate",
+   "title": "O Word of God Incarnate"
+  }
+ },
+ "268|": {
+  "tune": {
+   "id": "5Q3PE5PjQsC-",
+   "url": "https://hymnshare.org/tune/5Q3PE5PjQsC-/regent-square",
+   "name": "Regent Square",
+   "key": "C major"
+  }
+ },
+ "269|": {
+  "tune": {
+   "id": "I8D8h1eHFUNM",
+   "url": "https://hymnshare.org/tune/I8D8h1eHFUNM/austrian-hymn",
+   "name": "Austrian Hymn",
+   "key": "F major"
+  },
+  "text": {
+   "id": "-pFoHfjpMCWX",
+   "url": "https://hymnshare.org/hymn/-pFoHfjpMCWX/glorious-things-of-thee-are-spoken",
+   "title": "Glorious Things of Thee Are Spoken"
+  }
+ },
+ "270|": {
+  "tune": {
+   "id": "xFVkHhOUYNw7",
+   "url": "https://hymnshare.org/tune/xFVkHhOUYNw7/aurelia",
+   "name": "Aurelia",
+   "key": "D major"
+  },
+  "text": {
+   "id": "ayS-nYekT2XZ",
+   "url": "https://hymnshare.org/hymn/ayS-nYekT2XZ/the-church-s-one-foundation",
+   "title": "The Church's One Foundation"
+  }
+ },
+ "272|": {
+  "tune": {
+   "id": "y67Kwl4rWzAk",
+   "url": "https://hymnshare.org/tune/y67Kwl4rWzAk/glasgow",
+   "name": "Glasgow",
+   "key": "G major"
+  },
+  "text": {
+   "id": "5KNZ46TGbjsq",
+   "url": "https://hymnshare.org/hymn/5KNZ46TGbjsq/behold-the-mountain-of-the-lord",
+   "title": "Behold! the Mountain of the Lord"
+  }
+ },
+ "274|": {
+  "tune": {
+   "id": "14OQNg4aXG4V",
+   "url": "https://hymnshare.org/tune/14OQNg4aXG4V/wesley-mason",
+   "name": "Wesley",
+   "key": "B♭ major"
+  }
+ },
+ "277|": {
+  "tune": {
+   "id": "gzvX7xui_0Oi",
+   "url": "https://hymnshare.org/tune/gzvX7xui_0Oi/irish",
+   "name": "Irish",
+   "key": "E major"
+  },
+  "text": {
+   "id": "_yph3DFQP4JV",
+   "url": "https://hymnshare.org/hymn/_yph3DFQP4JV/how-glorious-zion-s-courts-appear",
+   "title": "How Glorious Zion's Courts Appear"
+  }
+ },
+ "285|FIRST TUNE": {
+  "tune": {
+   "id": "5v85HAFzHrq2",
+   "url": "https://hymnshare.org/tune/5v85HAFzHrq2/boylston",
+   "name": "Boylston",
+   "key": "C major"
+  },
+  "text": {
+   "id": "q6YVkW8PG3t5",
+   "url": "https://hymnshare.org/hymn/q6YVkW8PG3t5/blest-be-the-tie-that-binds",
+   "title": "Blest Be the Tie That Binds"
+  }
+ },
+ "285|SECOND TUNE": {
+  "tune": {
+   "id": "5PBX10ikzkKa",
+   "url": "https://hymnshare.org/tune/5PBX10ikzkKa/dennis",
+   "name": "Dennis",
+   "key": "G major"
+  },
+  "text": {
+   "id": "q6YVkW8PG3t5",
+   "url": "https://hymnshare.org/hymn/q6YVkW8PG3t5/blest-be-the-tie-that-binds",
+   "title": "Blest Be the Tie That Binds"
+  }
+ },
+ "290|": {
+  "tune": {
+   "id": "aroICkzCr293",
+   "url": "https://hymnshare.org/tune/aroICkzCr293/arthur-s-seat",
+   "name": "Arthur's Seat",
+   "key": "B♭ major"
+  }
+ },
+ "293|": {
+  "tune": {
+   "id": "XOkqJloOgrwL",
+   "url": "https://hymnshare.org/tune/XOkqJloOgrwL/dundee",
+   "name": "Dundee",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "qYZW0C3vclso",
+   "url": "https://hymnshare.org/hymn/qYZW0C3vclso/let-children-hear-the-mighty-deeds",
+   "title": "Let Children Hear the Mighty Deeds"
+  }
+ },
+ "294|": {
+  "tune": {
+   "id": "7ZXAVkLe-h5d",
+   "url": "https://hymnshare.org/tune/7ZXAVkLe-h5d/st-magnus",
+   "name": "St. Magnus",
+   "key": "G major"
+  }
+ },
+ "296|": {
+  "tune": {
+   "id": "2fXUEOGdOI-Z",
+   "url": "https://hymnshare.org/tune/2fXUEOGdOI-Z/breslau",
+   "name": "Breslau",
+   "key": "A major"
+  }
+ },
+ "301|": {
+  "tune": {
+   "id": "0L_fInKRPVoH",
+   "url": "https://hymnshare.org/tune/0L_fInKRPVoH/hanover",
+   "name": "Hanover",
+   "key": "A♭ major"
+  }
+ },
+ "302|": {
+  "tune": {
+   "id": "P3Y4AA67tbvu",
+   "url": "https://hymnshare.org/tune/P3Y4AA67tbvu/darwall-s-148th",
+   "name": "Darwall's 148th",
+   "key": "D major"
+  }
+ },
+ "304|": {
+  "text": {
+   "id": "fq7AUUt9_P8s",
+   "url": "https://hymnshare.org/hymn/fq7AUUt9_P8s/open-now-thy-gates-of-beauty",
+   "title": "Open Now Thy Gates of Beauty"
+  }
+ },
+ "309|": {
+  "text": {
+   "id": "RvoK9BxwiTT9",
+   "url": "https://hymnshare.org/hymn/RvoK9BxwiTT9/another",
+   "title": "Another"
+  }
+ },
+ "310|": {
+  "tune": {
+   "id": "bjRdLsuxLAXC",
+   "url": "https://hymnshare.org/tune/bjRdLsuxLAXC/morecambe",
+   "name": "Morecambe",
+   "key": "C major"
+  }
+ },
+ "315|": {
+  "tune": {
+   "id": "YAyHFjDUoewu",
+   "url": "https://hymnshare.org/tune/YAyHFjDUoewu/wunderbarer-konig",
+   "name": "Wunderbarer König",
+   "key": "G major"
+  }
+ },
+ "318|": {
+  "text": {
+   "id": "mZUfB80DsYgm",
+   "url": "https://hymnshare.org/hymn/mZUfB80DsYgm/hebrews-13-20-24",
+   "title": "Hebrews 13:20, 24"
+  }
+ },
+ "321|": {
+  "text": {
+   "id": "eTriCCXVmxZH",
+   "url": "https://hymnshare.org/hymn/eTriCCXVmxZH/o-day-of-rest-and-gladness",
+   "title": "O Day of Rest and Gladness"
+  }
+ },
+ "322|": {
+  "tune": {
+   "id": "DtoVmiebFQc3",
+   "url": "https://hymnshare.org/tune/DtoVmiebFQc3/germany",
+   "name": "Germany",
+   "key": "B♭ major"
+  }
+ },
+ "323|": {
+  "tune": {
+   "id": "15enOEmYQVlS",
+   "url": "https://hymnshare.org/tune/15enOEmYQVlS/beatitudo",
+   "name": "Beatitudo",
+   "key": "G major"
+  }
+ },
+ "324|": {
+  "tune": {
+   "id": "d_-yfuR6OINA",
+   "url": "https://hymnshare.org/tune/d_-yfuR6OINA/winchester-new",
+   "name": "Winchester New",
+   "key": "C major"
+  },
+  "text": {
+   "id": "EG1zwAD9DMZ0",
+   "url": "https://hymnshare.org/hymn/EG1zwAD9DMZ0/this-day-at-thy-creating-word",
+   "title": "This Day at Thy Creating Word"
+  }
+ },
+ "326|": {
+  "tune": {
+   "id": "LWPDoFm5-xsz",
+   "url": "https://hymnshare.org/tune/LWPDoFm5-xsz/arlington",
+   "name": "Arlington",
+   "key": "F major"
+  }
+ },
+ "328|": {
+  "text": {
+   "id": "loV2Ead8jted",
+   "url": "https://hymnshare.org/hymn/loV2Ead8jted/every-morning-mercies-new",
+   "title": "Every Morning Mercies New"
+  }
+ },
+ "331|": {
+  "tune": {
+   "id": "2uy7uG0PxGmk",
+   "url": "https://hymnshare.org/tune/2uy7uG0PxGmk/morning-hymn",
+   "name": "Morning Hymn",
+   "key": "G major"
+  },
+  "text": {
+   "id": "f0OIf566PeJb",
+   "url": "https://hymnshare.org/hymn/f0OIf566PeJb/awake-my-soul-and-with-the-sun",
+   "title": "Awake, My Soul, and with the Sun"
+  }
+ },
+ "335|": {
+  "tune": {
+   "id": "FAiAmu0e5I0Y",
+   "url": "https://hymnshare.org/tune/FAiAmu0e5I0Y/eventide",
+   "name": "Eventide",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "OjrYAO1nrGOx",
+   "url": "https://hymnshare.org/hymn/OjrYAO1nrGOx/abide-with-me",
+   "title": "Abide with Me"
+  }
+ },
+ "336|": {
+  "tune": {
+   "id": "sxozlNlT6Dkk",
+   "url": "https://hymnshare.org/tune/sxozlNlT6Dkk/angelus",
+   "name": "Angelus",
+   "key": "E♭ major"
+  }
+ },
+ "340|": {
+  "tune": {
+   "id": "_OCxE1OQttzJ",
+   "url": "https://hymnshare.org/tune/_OCxE1OQttzJ/evening-prayer",
+   "name": "Evening Prayer",
+   "key": "F major"
+  }
+ },
+ "341|": {
+  "text": {
+   "id": "gOwmRHlGY45_",
+   "url": "https://hymnshare.org/hymn/gOwmRHlGY45_/all-praise-to-thee-my-god-this-night",
+   "title": "All Praise to Thee, My God, This Night"
+  }
+ },
+ "344|": {
+  "text": {
+   "id": "4OvZCEuDXZsV",
+   "url": "https://hymnshare.org/hymn/4OvZCEuDXZsV/god-that-madest-earth-and-heaven",
+   "title": "God, That Madest Earth and Heaven"
+  }
+ },
+ "346|": {
+  "text": {
+   "id": "TmDCkGCJe8Ks",
+   "url": "https://hymnshare.org/hymn/TmDCkGCJe8Ks/sun-of-my-soul-thou-savior-dear",
+   "title": "Sun of My Soul, Thou Savior Dear"
+  }
+ },
+ "347|": {
+  "tune": {
+   "id": "IwRfE2dKtY81",
+   "url": "https://hymnshare.org/tune/IwRfE2dKtY81/seymour",
+   "name": "Seymour",
+   "key": "F major"
+  },
+  "text": {
+   "id": "fqHxj4Ftaaoz",
+   "url": "https://hymnshare.org/hymn/fqHxj4Ftaaoz/softly-now-the-light-of-day",
+   "title": "Softly Now the Light of Day"
+  }
+ },
+ "349|": {
+  "tune": {
+   "id": "xFVkHhOUYNw7",
+   "url": "https://hymnshare.org/tune/xFVkHhOUYNw7/aurelia",
+   "name": "Aurelia",
+   "key": "D major"
+  }
+ },
+ "358|": {
+  "text": {
+   "id": "BB8ePQUia-zR",
+   "url": "https://hymnshare.org/hymn/BB8ePQUia-zR/bread-of-the-world-in-mercy-broken",
+   "title": "Bread of the World in Mercy Broken"
+  }
+ },
+ "359|": {
+  "text": {
+   "id": "STIqrLiIfN7h",
+   "url": "https://hymnshare.org/hymn/STIqrLiIfN7h/twas-on-that-night-when-doomed-to-know",
+   "title": "'Twas on That Night, When Doomed to Know"
+  }
+ },
+ "363|": {
+  "tune": {
+   "id": "LshzvDd59k1A",
+   "url": "https://hymnshare.org/tune/LshzvDd59k1A/schumann",
+   "name": "Schumann",
+   "key": "A♭ major"
+  }
+ },
+ "364|": {
+  "tune": {
+   "id": "n1qqc-NR8OwM",
+   "url": "https://hymnshare.org/tune/n1qqc-NR8OwM/st-agnes",
+   "name": "St. Agnes",
+   "key": "G major"
+  },
+  "text": {
+   "id": "ncIlGdRf6V9l",
+   "url": "https://hymnshare.org/hymn/ncIlGdRf6V9l/shepherd-of-souls-refresh-and-bless",
+   "title": "Shepherd of Souls, Refresh and Bless"
+  }
+ },
+ "365|": {
+  "tune": {
+   "id": "NpV-MXuesU2V",
+   "url": "https://hymnshare.org/tune/NpV-MXuesU2V/st-george-s-windsor",
+   "name": "St. George`s Windsor",
+   "key": "G major"
+  }
+ },
+ "367|": {
+  "tune": {
+   "id": "LshzvDd59k1A",
+   "url": "https://hymnshare.org/tune/LshzvDd59k1A/schumann",
+   "name": "Schumann",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "YqWxXI8FoSWE",
+   "url": "https://hymnshare.org/hymn/YqWxXI8FoSWE/we-give-thee-but-thine-own",
+   "title": "We Give Thee but Thine Own"
+  }
+ },
+ "373|": {
+  "tune": {
+   "id": "3REAB-MLr8px",
+   "url": "https://hymnshare.org/tune/3REAB-MLr8px/coronae",
+   "name": "Coronae",
+   "key": "F major"
+  }
+ },
+ "374|": {
+  "text": {
+   "id": "k2tDUPn-CvXQ",
+   "url": "https://hymnshare.org/hymn/k2tDUPn-CvXQ/jesus-shall-reign-where-er-the-sun",
+   "title": "Jesus Shall Reign Where'er the Sun"
+  }
+ },
+ "375|": {
+  "tune": {
+   "id": "dCMY2jzVkOnm",
+   "url": "https://hymnshare.org/tune/dCMY2jzVkOnm/laban",
+   "name": "Laban",
+   "key": "C major"
+  }
+ },
+ "378|": {
+  "tune": {
+   "id": "d2zFl2qguB13",
+   "url": "https://hymnshare.org/tune/d2zFl2qguB13/waltham-calkin",
+   "name": "Waltham",
+   "key": "E♭ major"
+  }
+ },
+ "381|": {
+  "text": {
+   "id": "y3aa1yaFSHpa",
+   "url": "https://hymnshare.org/hymn/y3aa1yaFSHpa/all-lands-to-god-in-joyful-sounds",
+   "title": "All Lands to God, in Joyful Sounds"
+  }
+ },
+ "391|": {
+  "tune": {
+   "id": "uIUDPIOJ682q",
+   "url": "https://hymnshare.org/tune/uIUDPIOJ682q/something-for-jesus",
+   "name": "Something for Jesus",
+   "key": "G major"
+  },
+  "text": {
+   "id": "lLmTUEVLYYaH",
+   "url": "https://hymnshare.org/hymn/lLmTUEVLYYaH/come-for-the-feast-is-spread",
+   "title": "Come, for the Feast Is Spread"
+  }
+ },
+ "392|": {
+  "tune": {
+   "id": "mkEbrK0bqEbC",
+   "url": "https://hymnshare.org/tune/mkEbrK0bqEbC/lenox",
+   "name": "Lenox",
+   "key": "B♭ major"
+  }
+ },
+ "398|": {
+  "tune": {
+   "id": "LWPDoFm5-xsz",
+   "url": "https://hymnshare.org/tune/LWPDoFm5-xsz/arlington",
+   "name": "Arlington",
+   "key": "F major"
+  }
+ },
+ "400|": {
+  "tune": {
+   "id": "zL0sKd0f1ddn",
+   "url": "https://hymnshare.org/tune/zL0sKd0f1ddn/nettleton",
+   "name": "Nettleton",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "LuGryA_AiONf",
+   "url": "https://hymnshare.org/hymn/LuGryA_AiONf/come-thou-fount-of-every-blessing",
+   "title": "Come, Thou Fount of Every Blessing"
+  }
+ },
+ "402|": {
+  "text": {
+   "id": "SQ7z6f4qaA7l",
+   "url": "https://hymnshare.org/hymn/SQ7z6f4qaA7l/amazing-grace",
+   "title": "Amazing Grace"
+  }
+ },
+ "403|": {
+  "tune": {
+   "id": "XhPHxLIo_TeT",
+   "url": "https://hymnshare.org/tune/XhPHxLIo_TeT/leominster",
+   "name": "Leominster",
+   "key": "D major"
+  }
+ },
+ "404|": {
+  "tune": {
+   "id": "MYwlzKVl9iUS",
+   "url": "https://hymnshare.org/tune/MYwlzKVl9iUS/munich",
+   "name": "Munich",
+   "key": "E♭ major"
+  }
+ },
+ "412|": {
+  "tune": {
+   "id": "-QWfFuhuEaAW",
+   "url": "https://hymnshare.org/tune/-QWfFuhuEaAW/southwell",
+   "name": "Southwell",
+   "key": "F minor"
+  }
+ },
+ "413|": {
+  "tune": {
+   "id": "93h-L4PQd-Mn",
+   "url": "https://hymnshare.org/tune/93h-L4PQd-Mn/hamburg",
+   "name": "Hamburg",
+   "key": "F major"
+  }
+ },
+ "415|": {
+  "text": {
+   "id": "UWsbrR-RoT5M",
+   "url": "https://hymnshare.org/hymn/UWsbrR-RoT5M/a-penitent-s-plea",
+   "title": "A Penitent's Plea"
+  }
+ },
+ "417|": {
+  "text": {
+   "id": "9SbYk9lDfror",
+   "url": "https://hymnshare.org/hymn/9SbYk9lDfror/forgiving-mercy-besought",
+   "title": "Forgiving Mercy Besought"
+  }
+ },
+ "421|FIRST TUNE": {
+  "tune": {
+   "id": "p4XC-kSZQU5v",
+   "url": "https://hymnshare.org/tune/p4XC-kSZQU5v/toplady",
+   "name": "Toplady",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "tOYVNuBCFP-O",
+   "url": "https://hymnshare.org/hymn/tOYVNuBCFP-O/rock-of-ages",
+   "title": "Rock of Ages"
+  }
+ },
+ "421|SECOND TUNE": {
+  "text": {
+   "id": "tOYVNuBCFP-O",
+   "url": "https://hymnshare.org/hymn/tOYVNuBCFP-O/rock-of-ages",
+   "title": "Rock of Ages"
+  }
+ },
+ "423|": {
+  "text": {
+   "id": "Jqs3EpLClt3N",
+   "url": "https://hymnshare.org/hymn/Jqs3EpLClt3N/the-effort-in-another-measure",
+   "title": "The Effort—in Another Measure"
+  }
+ },
+ "427|FIRST TUNE": {
+  "tune": {
+   "id": "3UzXHAv0WNJK",
+   "url": "https://hymnshare.org/tune/3UzXHAv0WNJK/aberystwyth-parry",
+   "name": "Aberystwyth",
+   "key": "D minor"
+  },
+  "text": {
+   "id": "oRqD-7J1GEOG",
+   "url": "https://hymnshare.org/hymn/oRqD-7J1GEOG/jesus-lover-of-my-soul",
+   "title": "Jesus, Lover of My Soul"
+  }
+ },
+ "427|SECOND TUNE": {
+  "tune": {
+   "id": "kBMq5osFZBy4",
+   "url": "https://hymnshare.org/tune/kBMq5osFZBy4/martyn",
+   "name": "Martyn",
+   "key": "F major"
+  },
+  "text": {
+   "id": "oRqD-7J1GEOG",
+   "url": "https://hymnshare.org/hymn/oRqD-7J1GEOG/jesus-lover-of-my-soul",
+   "title": "Jesus, Lover of My Soul"
+  }
+ },
+ "427|THIRD TUNE": {
+  "text": {
+   "id": "oRqD-7J1GEOG",
+   "url": "https://hymnshare.org/hymn/oRqD-7J1GEOG/jesus-lover-of-my-soul",
+   "title": "Jesus, Lover of My Soul"
+  }
+ },
+ "429|": {
+  "tune": {
+   "id": "iy15KR0ytCTy",
+   "url": "https://hymnshare.org/tune/iy15KR0ytCTy/azmon",
+   "name": "Azmon",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "Pa09G_N_V31H",
+   "url": "https://hymnshare.org/hymn/Pa09G_N_V31H/i-m-not-ashamed-to-own-my-lord",
+   "title": "I'm Not Ashamed to Own My Lord"
+  }
+ },
+ "431|FIRST TUNE": {
+  "tune": {
+   "id": "zqRawQQbU22I",
+   "url": "https://hymnshare.org/tune/zqRawQQbU22I/woodworth",
+   "name": "Woodworth",
+   "key": "D major"
+  },
+  "text": {
+   "id": "FUiehEWXQMUB",
+   "url": "https://hymnshare.org/hymn/FUiehEWXQMUB/just-as-i-am-without-one-plea",
+   "title": "Just as I Am, Without One Plea"
+  }
+ },
+ "436|": {
+  "tune": {
+   "id": "ppW4mmVP0DBT",
+   "url": "https://hymnshare.org/tune/ppW4mmVP0DBT/manoah",
+   "name": "Manoah",
+   "key": "G major"
+  }
+ },
+ "437|": {
+  "tune": {
+   "id": "U8wIvP5osw1G",
+   "url": "https://hymnshare.org/tune/U8wIvP5osw1G/hendon",
+   "name": "Hendon",
+   "key": "F major"
+  }
+ },
+ "439|": {
+  "tune": {
+   "id": "DtoVmiebFQc3",
+   "url": "https://hymnshare.org/tune/DtoVmiebFQc3/germany",
+   "name": "Germany",
+   "key": "B♭ major"
+  }
+ },
+ "440|": {
+  "tune": {
+   "id": "nyhX3NWK3jew",
+   "url": "https://hymnshare.org/tune/nyhX3NWK3jew/st-matthew",
+   "name": "St. Matthew",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "7qIOkMtOuuSz",
+   "url": "https://hymnshare.org/hymn/7qIOkMtOuuSz/fountain-of-never-ceasing-grace",
+   "title": "Fountain of Never Ceasing Grace"
+  }
+ },
+ "441|": {
+  "tune": {
+   "id": "P3Y4AA67tbvu",
+   "url": "https://hymnshare.org/tune/P3Y4AA67tbvu/darwall-s-148th",
+   "name": "Darwall's 148th",
+   "key": "D major"
+  }
+ },
+ "442|": {
+  "tune": {
+   "id": "6jEE7kXxq7gL",
+   "url": "https://hymnshare.org/tune/6jEE7kXxq7gL/st-stephen",
+   "name": "St. Stephen",
+   "key": "G major"
+  },
+  "text": {
+   "id": "fw9g1k16QhlJ",
+   "url": "https://hymnshare.org/hymn/fw9g1k16QhlJ/behold-the-amazing-gift-of-love",
+   "title": "Behold the Amazing Gift of Love"
+  }
+ },
+ "445|": {
+  "text": {
+   "id": "E2EkOkAjSlf7",
+   "url": "https://hymnshare.org/hymn/E2EkOkAjSlf7/the-godly-man",
+   "title": "The Godly Man"
+  }
+ },
+ "446|": {
+  "tune": {
+   "id": "gzvX7xui_0Oi",
+   "url": "https://hymnshare.org/tune/gzvX7xui_0Oi/irish",
+   "name": "Irish",
+   "key": "E major"
+  },
+  "text": {
+   "id": "203bJTeDhXHW",
+   "url": "https://hymnshare.org/hymn/203bJTeDhXHW/the-blessedness-of-the-godly",
+   "title": "The Blessedness of the Godly"
+  }
+ },
+ "448|": {
+  "text": {
+   "id": "-XWdEKRRrMQQ",
+   "url": "https://hymnshare.org/hymn/-XWdEKRRrMQQ/the-perfect-law-of-god",
+   "title": "The Perfect Law of God"
+  }
+ },
+ "449|": {
+  "text": {
+   "id": "NbHj-ZdRascg",
+   "url": "https://hymnshare.org/hymn/NbHj-ZdRascg/the-law-of-god-is-good-and-wise",
+   "title": "The Law of God Is Good and Wise"
+  }
+ },
+ "450|": {
+  "text": {
+   "id": "hJ_TBI8q8OYr",
+   "url": "https://hymnshare.org/hymn/hJ_TBI8q8OYr/the-value-of-holy-scripture",
+   "title": "The Value of Holy Scripture"
+  }
+ },
+ "451|": {
+  "text": {
+   "id": "2IVOgzyb5RRv",
+   "url": "https://hymnshare.org/hymn/2IVOgzyb5RRv/instruction-in-the-divine-law",
+   "title": "Instruction in the Divine Law"
+  }
+ },
+ "454|": {
+  "tune": {
+   "id": "eNq_7GOAridp",
+   "url": "https://hymnshare.org/tune/eNq_7GOAridp/olivet",
+   "name": "Olivet",
+   "key": "D major"
+  },
+  "text": {
+   "id": "tkUQmtDfes6-",
+   "url": "https://hymnshare.org/hymn/tkUQmtDfes6-/my-faith-looks-up-to-thee",
+   "title": "My Faith Looks Up to Thee"
+  }
+ },
+ "455|": {
+  "tune": {
+   "id": "15enOEmYQVlS",
+   "url": "https://hymnshare.org/tune/15enOEmYQVlS/beatitudo",
+   "name": "Beatitudo",
+   "key": "G major"
+  }
+ },
+ "457|": {
+  "tune": {
+   "id": "FBhjtSMnquZm",
+   "url": "https://hymnshare.org/tune/FBhjtSMnquZm/martyrdom",
+   "name": "Martyrdom",
+   "key": "G major"
+  }
+ },
+ "459|": {
+  "tune": {
+   "id": "T4B2i-aoRzpp",
+   "url": "https://hymnshare.org/tune/T4B2i-aoRzpp/hollingside",
+   "name": "Hollingside",
+   "key": "D major"
+  }
+ },
+ "460|FIRST TUNE": {
+  "text": {
+   "id": "ntiis6mOSFKh",
+   "url": "https://hymnshare.org/hymn/ntiis6mOSFKh/love-divine-all-loves-excelling",
+   "title": "Love Divine, All Loves Excelling"
+  }
+ },
+ "460|SECOND TUNE": {
+  "text": {
+   "id": "ntiis6mOSFKh",
+   "url": "https://hymnshare.org/hymn/ntiis6mOSFKh/love-divine-all-loves-excelling",
+   "title": "Love Divine, All Loves Excelling"
+  }
+ },
+ "462|": {
+  "text": {
+   "id": "FExQ8eCil9gC",
+   "url": "https://hymnshare.org/hymn/FExQ8eCil9gC/sin-and-forgiveness",
+   "title": "Sin and Forgiveness"
+  }
+ },
+ "463|": {
+  "tune": {
+   "id": "P7nWbUlt2V07",
+   "url": "https://hymnshare.org/tune/P7nWbUlt2V07/sandon",
+   "name": "Sandon",
+   "key": "F major"
+  },
+  "text": {
+   "id": "v8UWONx9YKGS",
+   "url": "https://hymnshare.org/hymn/v8UWONx9YKGS/from-out-the-depths-i-cry-o-lord",
+   "title": "From Out the Depths I Cry, O Lord"
+  }
+ },
+ "467|": {
+  "tune": {
+   "id": "uVfJPjvU-3wx",
+   "url": "https://hymnshare.org/tune/uVfJPjvU-3wx/langran",
+   "name": "Langran",
+   "key": "F major"
+  },
+  "text": {
+   "id": "zlaQVzXLQY1D",
+   "url": "https://hymnshare.org/hymn/zlaQVzXLQY1D/weary-of-earth-and-laden-with-my-sin",
+   "title": "Weary of Earth, and Laden with My Sin"
+  }
+ },
+ "469|": {
+  "text": {
+   "id": "A6PlMb2B1u02",
+   "url": "https://hymnshare.org/hymn/A6PlMb2B1u02/o-lord-how-are-my-foes-increased",
+   "title": "O Lord, How Are My Foes Increased?"
+  }
+ },
+ "470|": {
+  "text": {
+   "id": "A7P9mzVdvbXf",
+   "url": "https://hymnshare.org/hymn/A7P9mzVdvbXf/fear-not-o-little-flock",
+   "title": "Fear Not, O Little Flock"
+  }
+ },
+ "475|": {
+  "tune": {
+   "id": "Moss0KfKDAxr",
+   "url": "https://hymnshare.org/tune/Moss0KfKDAxr/penitence",
+   "name": "Penitence",
+   "key": "C major"
+  }
+ },
+ "477|": {
+  "tune": {
+   "id": "93DN83KeH1Ve",
+   "url": "https://hymnshare.org/tune/93DN83KeH1Ve/webb",
+   "name": "Webb",
+   "key": "B♭ major"
+  }
+ },
+ "478|": {
+  "tune": {
+   "id": "d2zFl2qguB13",
+   "url": "https://hymnshare.org/tune/d2zFl2qguB13/waltham-calkin",
+   "name": "Waltham",
+   "key": "E♭ major"
+  }
+ },
+ "481|": {
+  "text": {
+   "id": "eCLBtPNuoKHd",
+   "url": "https://hymnshare.org/hymn/eCLBtPNuoKHd/am-i-a-soldier-of-the-cross",
+   "title": "Am I a Soldier of the Cross"
+  }
+ },
+ "482|": {
+  "text": {
+   "id": "CDJlDWU4iv2I",
+   "url": "https://hymnshare.org/hymn/CDJlDWU4iv2I/soldiers-of-christ-arise",
+   "title": "Soldiers of Christ, Arise"
+  }
+ },
+ "487|": {
+  "tune": {
+   "id": "juImKGx1jaM4",
+   "url": "https://hymnshare.org/tune/juImKGx1jaM4/st-catherine",
+   "name": "St. Catherine",
+   "key": "G major"
+  },
+  "text": {
+   "id": "84xM4zRl6q7P",
+   "url": "https://hymnshare.org/hymn/84xM4zRl6q7P/faith-of-our-fathers",
+   "title": "Faith of Our Fathers"
+  }
+ },
+ "488|": {
+  "tune": {
+   "id": "VjH968pFNZzd",
+   "url": "https://hymnshare.org/tune/VjH968pFNZzd/lancashire",
+   "name": "Lancashire",
+   "key": "D major"
+  },
+  "text": {
+   "id": "UUqtzZGJBsAj",
+   "url": "https://hymnshare.org/hymn/UUqtzZGJBsAj/lead-on-o-king-eternal",
+   "title": "Lead On, O King Eternal"
+  }
+ },
+ "490|": {
+  "tune": {
+   "id": "Amgdt-bQmPcj",
+   "url": "https://hymnshare.org/tune/Amgdt-bQmPcj/st-gertrude",
+   "name": "St. Gertrude",
+   "key": "E♭ major"
+  }
+ },
+ "502|": {
+  "tune": {
+   "id": "o7HhKT0-cqRO",
+   "url": "https://hymnshare.org/tune/o7HhKT0-cqRO/marion",
+   "name": "Marion",
+   "key": "F major"
+  }
+ },
+ "504|": {
+  "tune": {
+   "id": "Nbgm3SGBPepc",
+   "url": "https://hymnshare.org/tune/Nbgm3SGBPepc/seelenbrautigam",
+   "name": "Seelenbräutigam",
+   "key": "G major"
+  }
+ },
+ "505|": {
+  "tune": {
+   "id": "HyCBEfegAJZ2",
+   "url": "https://hymnshare.org/tune/HyCBEfegAJZ2/all-the-way",
+   "name": "All the Way",
+   "key": "A♭ major"
+  }
+ },
+ "507|": {
+  "tune": {
+   "id": "-8Va_4dKWXZo",
+   "url": "https://hymnshare.org/tune/-8Va_4dKWXZo/quebec",
+   "name": "Quebec",
+   "key": "F major"
+  },
+  "text": {
+   "id": "4EsAr1mFV89n",
+   "url": "https://hymnshare.org/hymn/4EsAr1mFV89n/take-up-thy-cross-the-savior-said",
+   "title": "Take Up Thy Cross, the Savior Said"
+  }
+ },
+ "514|": {
+  "tune": {
+   "id": "kyRCkenKa8DP",
+   "url": "https://hymnshare.org/tune/kyRCkenKa8DP/old-124th",
+   "name": "Old 124th",
+   "key": "F major"
+  },
+  "text": {
+   "id": "-g2aLZoQmUgY",
+   "url": "https://hymnshare.org/hymn/-g2aLZoQmUgY/divine-deliverance",
+   "title": "Divine Deliverance"
+  }
+ },
+ "518|": {
+  "text": {
+   "id": "as-k49FJewFc",
+   "url": "https://hymnshare.org/hymn/as-k49FJewFc/come-ye-disconsolate",
+   "title": "Come, Ye Disconsolate"
+  }
+ },
+ "524|": {
+  "tune": {
+   "id": "7ZXAVkLe-h5d",
+   "url": "https://hymnshare.org/tune/7ZXAVkLe-h5d/st-magnus",
+   "name": "St. Magnus",
+   "key": "G major"
+  }
+ },
+ "526|": {
+  "tune": {
+   "id": "2DY642492XLj",
+   "url": "https://hymnshare.org/tune/2DY642492XLj/ellacombe",
+   "name": "Ellacombe",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "dfgGeTw4UtF3",
+   "url": "https://hymnshare.org/hymn/dfgGeTw4UtF3/commemoration-and-praise",
+   "title": "Commemoration and Praise"
+  }
+ },
+ "530|": {
+  "text": {
+   "id": "MEC-PVqA8ZG-",
+   "url": "https://hymnshare.org/hymn/MEC-PVqA8ZG-/another",
+   "title": "Another"
+  }
+ },
+ "531|": {
+  "tune": {
+   "id": "U8wIvP5osw1G",
+   "url": "https://hymnshare.org/tune/U8wIvP5osw1G/hendon",
+   "name": "Hendon",
+   "key": "F major"
+  },
+  "text": {
+   "id": "QLCXfUJ979Wd",
+   "url": "https://hymnshare.org/hymn/QLCXfUJ979Wd/ask-what-i-shall-give-thee",
+   "title": "Ask What I Shall Give Thee"
+  }
+ },
+ "533|": {
+  "text": {
+   "id": "VYt5vg6KNTCA",
+   "url": "https://hymnshare.org/hymn/VYt5vg6KNTCA/what-a-friend-we-have-in-jesus",
+   "title": "What a Friend We Have in Jesus"
+  }
+ },
+ "534|": {
+  "tune": {
+   "id": "BMJg8SV5Jaht",
+   "url": "https://hymnshare.org/tune/BMJg8SV5Jaht/sweet-hour",
+   "name": "Sweet Hour",
+   "key": "D major"
+  },
+  "text": {
+   "id": "liLfZf7Ed7aH",
+   "url": "https://hymnshare.org/hymn/liLfZf7Ed7aH/sweet-hour-of-prayer",
+   "title": "Sweet Hour of Prayer"
+  }
+ },
+ "538|": {
+  "tune": {
+   "id": "uIUDPIOJ682q",
+   "url": "https://hymnshare.org/tune/uIUDPIOJ682q/something-for-jesus",
+   "name": "Something for Jesus",
+   "key": "G major"
+  }
+ },
+ "541|": {
+  "tune": {
+   "id": "1EHckNFKTJ63",
+   "url": "https://hymnshare.org/tune/1EHckNFKTJ63/angel-s-story",
+   "name": "Angel's Story",
+   "key": "G major"
+  }
+ },
+ "542|": {
+  "tune": {
+   "id": "n1qqc-NR8OwM",
+   "url": "https://hymnshare.org/tune/n1qqc-NR8OwM/st-agnes",
+   "name": "St. Agnes",
+   "key": "G major"
+  }
+ },
+ "543|": {
+  "tune": {
+   "id": "JaQ6gLMRZ07g",
+   "url": "https://hymnshare.org/tune/JaQ6gLMRZ07g/belmont",
+   "name": "Belmont",
+   "key": "G major"
+  }
+ },
+ "544|": {
+  "text": {
+   "id": "94BEWzieg5jH",
+   "url": "https://hymnshare.org/hymn/94BEWzieg5jH/the-name-of-jesus",
+   "title": "The Name of Jesus"
+  }
+ },
+ "548|": {
+  "tune": {
+   "id": "5niNdGxTaoyE",
+   "url": "https://hymnshare.org/tune/5niNdGxTaoyE/more-love-to-thee",
+   "name": "More Love to Thee",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "GvNghzVJ6axd",
+   "url": "https://hymnshare.org/hymn/GvNghzVJ6axd/more-love-to-thee",
+   "title": "More Love to Thee"
+  }
+ },
+ "549|FIRST TUNE": {
+  "tune": {
+   "id": "-8Va_4dKWXZo",
+   "url": "https://hymnshare.org/tune/-8Va_4dKWXZo/quebec",
+   "name": "Quebec",
+   "key": "F major"
+  }
+ },
+ "550|": {
+  "text": {
+   "id": "8kI8H1ny5Lcj",
+   "url": "https://hymnshare.org/hymn/8kI8H1ny5Lcj/jesus-priceless-treasure",
+   "title": "Jesus, Priceless Treasure"
+  }
+ },
+ "552|": {
+  "tune": {
+   "id": "1EHckNFKTJ63",
+   "url": "https://hymnshare.org/tune/1EHckNFKTJ63/angel-s-story",
+   "name": "Angel's Story",
+   "key": "G major"
+  },
+  "text": {
+   "id": "Gk7CjCaQbW-I",
+   "url": "https://hymnshare.org/hymn/Gk7CjCaQbW-I/o-jesus-i-have-promised",
+   "title": "O Jesus, I Have Promised"
+  }
+ },
+ "557|": {
+  "tune": {
+   "id": "l1y5tcJdlP6d",
+   "url": "https://hymnshare.org/tune/l1y5tcJdlP6d/st-flavian",
+   "name": "St. Flavian",
+   "key": "F major"
+  },
+  "text": {
+   "id": "rLqT72plkXoK",
+   "url": "https://hymnshare.org/hymn/rLqT72plkXoK/life-with-god",
+   "title": "Life with God"
+  }
+ },
+ "561|": {
+  "tune": {
+   "id": "5PBX10ikzkKa",
+   "url": "https://hymnshare.org/tune/5PBX10ikzkKa/dennis",
+   "name": "Dennis",
+   "key": "G major"
+  }
+ },
+ "563|": {
+  "tune": {
+   "id": "n-MvTS4enkX-",
+   "url": "https://hymnshare.org/tune/n-MvTS4enkX-/meribah",
+   "name": "Meribah",
+   "key": "E♭ major"
+  }
+ },
+ "564|": {
+  "tune": {
+   "id": "qg7HAMtK10ea",
+   "url": "https://hymnshare.org/tune/qg7HAMtK10ea/holy-guide",
+   "name": "Holy Guide",
+   "key": "A major"
+  },
+  "text": {
+   "id": "wuu_iXTL3zBw",
+   "url": "https://hymnshare.org/hymn/wuu_iXTL3zBw/fear-and-faith",
+   "title": "Fear and Faith"
+  }
+ },
+ "571|": {
+  "text": {
+   "id": "G1DDHa4R2005",
+   "url": "https://hymnshare.org/hymn/G1DDHa4R2005/dependence-on-god",
+   "title": "Dependence on God"
+  }
+ },
+ "580|": {
+  "text": {
+   "id": "Zstx-Q--5bDb",
+   "url": "https://hymnshare.org/hymn/Zstx-Q--5bDb/it-is-well-with-my-soul",
+   "title": "It Is Well with My Soul"
+  }
+ },
+ "581|": {
+  "tune": {
+   "id": "XhPHxLIo_TeT",
+   "url": "https://hymnshare.org/tune/XhPHxLIo_TeT/leominster",
+   "name": "Leominster",
+   "key": "D major"
+  },
+  "text": {
+   "id": "ebZ3-FwHmSpq",
+   "url": "https://hymnshare.org/hymn/ebZ3-FwHmSpq/immortality-and-resurrection",
+   "title": "Immortality and Resurrection"
+  }
+ },
+ "582|": {
+  "text": {
+   "id": "621o25jIbtwg",
+   "url": "https://hymnshare.org/hymn/621o25jIbtwg/my-hope-is-built-on-nothing-less",
+   "title": "My Hope Is Built on Nothing Less"
+  }
+ },
+ "583|": {
+  "tune": {
+   "id": "IwRfE2dKtY81",
+   "url": "https://hymnshare.org/tune/IwRfE2dKtY81/seymour",
+   "name": "Seymour",
+   "key": "F major"
+  },
+  "text": {
+   "id": "Wfa-ld0Yriup",
+   "url": "https://hymnshare.org/hymn/Wfa-ld0Yriup/spiritual-aspirations",
+   "title": "Spiritual Aspirations"
+  }
+ },
+ "588|": {
+  "tune": {
+   "id": "HZ-99W_lelz7",
+   "url": "https://hymnshare.org/tune/HZ-99W_lelz7/st-thomas",
+   "name": "St. Thomas",
+   "key": "G major"
+  }
+ },
+ "592|": {
+  "text": {
+   "id": "J_kzqrdkxm-n",
+   "url": "https://hymnshare.org/hymn/J_kzqrdkxm-n/a-song-of-praise-for-christ",
+   "title": "A Song of Praise for Christ"
+  }
+ },
+ "593|": {
+  "text": {
+   "id": "dE7OHX2nHxt9",
+   "url": "https://hymnshare.org/hymn/dE7OHX2nHxt9/jesus-i-my-cross-have-taken",
+   "title": "Jesus, I My Cross Have Taken"
+  }
+ },
+ "596|": {
+  "tune": {
+   "id": "PzVChG5o-owy",
+   "url": "https://hymnshare.org/tune/PzVChG5o-owy/jesus-meine-zuversicht",
+   "name": "Jesus, Meine Zuversicht",
+   "key": "C major"
+  },
+  "text": {
+   "id": "NoyfyndIPYwj",
+   "url": "https://hymnshare.org/hymn/NoyfyndIPYwj/jesus-lives-and-so-shall-i",
+   "title": "Jesus Lives, and So Shall I"
+  }
+ },
+ "599|": {
+  "tune": {
+   "id": "XXflA1FwLdOt",
+   "url": "https://hymnshare.org/tune/XXflA1FwLdOt/rutherford",
+   "name": "Rutherford",
+   "key": "F major"
+  },
+  "text": {
+   "id": "3rDtv09wXP-c",
+   "url": "https://hymnshare.org/hymn/3rDtv09wXP-c/the-sands-of-time-are-sinking",
+   "title": "The Sands of Time Are Sinking"
+  }
+ },
+ "604|": {
+  "tune": {
+   "id": "LhphwvM-kdDY",
+   "url": "https://hymnshare.org/tune/LhphwvM-kdDY/ewing",
+   "name": "Ewing",
+   "key": "C major"
+  },
+  "text": {
+   "id": "XuSMEl2TG8ah",
+   "url": "https://hymnshare.org/hymn/XuSMEl2TG8ah/jerusalem-the-golden",
+   "title": "Jerusalem the Golden"
+  }
+ },
+ "605|": {
+  "tune": {
+   "id": "wqVvEXgWmwSl",
+   "url": "https://hymnshare.org/tune/wqVvEXgWmwSl/st-edmund-sullivan",
+   "name": "St. Edmund",
+   "key": "G major"
+  },
+  "text": {
+   "id": "pgnwsQDq_EqK",
+   "url": "https://hymnshare.org/hymn/pgnwsQDq_EqK/i-m-but-a-stranger-here",
+   "title": "I'm but a Stranger Here"
+  }
+ },
+ "609|": {
+  "tune": {
+   "id": "XhPHxLIo_TeT",
+   "url": "https://hymnshare.org/tune/XhPHxLIo_TeT/leominster",
+   "name": "Leominster",
+   "key": "D major"
+  }
+ },
+ "613|": {
+  "text": {
+   "id": "vACzgqMxY4T0",
+   "url": "https://hymnshare.org/hymn/vACzgqMxY4T0/time-how-swift",
+   "title": "Time How Swift"
+  }
+ },
+ "614|": {
+  "tune": {
+   "id": "_g8n1ByEY7ha",
+   "url": "https://hymnshare.org/tune/_g8n1ByEY7ha/wir-pflugen",
+   "name": "Wir Pflügen",
+   "key": "A major"
+  }
+ },
+ "615|": {
+  "tune": {
+   "id": "NpV-MXuesU2V",
+   "url": "https://hymnshare.org/tune/NpV-MXuesU2V/st-george-s-windsor",
+   "name": "St. George`s Windsor",
+   "key": "G major"
+  }
+ },
+ "619|": {
+  "tune": {
+   "id": "d_-yfuR6OINA",
+   "url": "https://hymnshare.org/tune/d_-yfuR6OINA/winchester-new",
+   "name": "Winchester New",
+   "key": "C major"
+  },
+  "text": {
+   "id": "PyxjPxf-qfZB",
+   "url": "https://hymnshare.org/hymn/PyxjPxf-qfZB/god-the-source-of-joy",
+   "title": "God the Source of Joy"
+  }
+ },
+ "621|": {
+  "tune": {
+   "id": "k_TcOfzRyBOV",
+   "url": "https://hymnshare.org/tune/k_TcOfzRyBOV/st-anne",
+   "name": "St. Anne",
+   "key": "C major"
+  }
+ },
+ "622|": {
+  "tune": {
+   "id": "-8Va_4dKWXZo",
+   "url": "https://hymnshare.org/tune/-8Va_4dKWXZo/quebec",
+   "name": "Quebec",
+   "key": "F major"
+  }
+ },
+ "625|": {
+  "tune": {
+   "id": "FqYyO6fRUsCR",
+   "url": "https://hymnshare.org/tune/FqYyO6fRUsCR/perfect-love",
+   "name": "Perfect Love",
+   "key": "D major"
+  },
+  "text": {
+   "id": "Tv_t_DyODNMk",
+   "url": "https://hymnshare.org/hymn/Tv_t_DyODNMk/o-perfect-love",
+   "title": "O Perfect Love"
+  }
+ },
+ "629|": {
+  "tune": {
+   "id": "17LQuuBa9q10",
+   "url": "https://hymnshare.org/tune/17LQuuBa9q10/melita",
+   "name": "Melita",
+   "key": "C major"
+  }
+ },
+ "633|": {
+  "tune": {
+   "id": "nuS43oKLA81v",
+   "url": "https://hymnshare.org/tune/nuS43oKLA81v/jesus-loves-me",
+   "name": "Jesus Loves Me",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "9Sx7x_WW7OS4",
+   "url": "https://hymnshare.org/hymn/9Sx7x_WW7OS4/jesus-loves-me",
+   "title": "Jesus Loves Me"
+  }
+ },
+ "639|": {
+  "tune": {
+   "id": "8VymwdoqZCpo",
+   "url": "https://hymnshare.org/tune/8VymwdoqZCpo/irby",
+   "name": "Irby",
+   "key": "G major"
+  },
+  "text": {
+   "id": "Bj8SGx6P0Fmv",
+   "url": "https://hymnshare.org/hymn/Bj8SGx6P0Fmv/who-was-conceived-by-the-holy-ghost-born-of-the-virgin-mary",
+   "title": "Who Was Conceived by the Holy Ghost, Born of the Virgin Mary"
+  }
+ },
+ "641|": {
+  "tune": {
+   "id": "gneUukKSA-21",
+   "url": "https://hymnshare.org/tune/gneUukKSA-21/mueller",
+   "name": "Mueller",
+   "key": "F major"
+  },
+  "text": {
+   "id": "XmAFwmY7PHvS",
+   "url": "https://hymnshare.org/hymn/XmAFwmY7PHvS/away-in-a-manger",
+   "title": "Away in a Manger"
+  }
+ },
+ "642|": {
+  "text": {
+   "id": "I5-psMXEGee_",
+   "url": "https://hymnshare.org/hymn/I5-psMXEGee_/jesus-tender-shepherd-hear-me",
+   "title": "Jesus, Tender Shepherd, Hear Me"
+  }
+ },
+ "644|": {
+  "text": {
+   "id": "ss2x2Dms9kgz",
+   "url": "https://hymnshare.org/hymn/ss2x2Dms9kgz/savior-like-a-shepherd-lead-us",
+   "title": "Savior, Like a Shepherd Lead Us"
+  }
+ },
+ "658|": {
+  "tune": {
+   "id": "CaEwPOZWOypd",
+   "url": "https://hymnshare.org/tune/CaEwPOZWOypd/yield-not",
+   "name": "Yield Not",
+   "key": "B♭ major"
+  },
+  "text": {
+   "id": "sldNioI_n8u-",
+   "url": "https://hymnshare.org/hymn/sldNioI_n8u-/yield-not-to-temptation",
+   "title": "Yield Not to Temptation"
+  }
+ },
+ "660|": {
+  "tune": {
+   "id": "uQX8dO1Q-Kmx",
+   "url": "https://hymnshare.org/tune/uQX8dO1Q-Kmx/daniel",
+   "name": "Daniel",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "FblIztrZItFJ",
+   "url": "https://hymnshare.org/hymn/FblIztrZItFJ/dare-to-be-a-daniel",
+   "title": "Dare to Be a Daniel"
+  }
+ },
+ "675|": {
+  "text": {
+   "id": "rhqT2DTTM70k",
+   "url": "https://hymnshare.org/hymn/rhqT2DTTM70k/he-hideth-my-soul",
+   "title": "He Hideth My Soul"
+  }
+ },
+ "678|": {
+  "tune": {
+   "id": "Amgdt-bQmPcj",
+   "url": "https://hymnshare.org/tune/Amgdt-bQmPcj/st-gertrude",
+   "name": "St. Gertrude",
+   "key": "E♭ major"
+  }
+ },
+ "681|": {
+  "tune": {
+   "id": "qAe-d3w7BLbd",
+   "url": "https://hymnshare.org/tune/qAe-d3w7BLbd/my-redeemer",
+   "name": "My Redeemer",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "LnYRCtCYrrnk",
+   "url": "https://hymnshare.org/hymn/LnYRCtCYrrnk/i-will-sing-of-my-redeemer",
+   "title": "I Will Sing of My Redeemer"
+  }
+ },
+ "694|": {
+  "text": {
+   "id": "DqGMC6lEAvEE",
+   "url": "https://hymnshare.org/hymn/DqGMC6lEAvEE/softly-and-tenderly-jesus-is-calling",
+   "title": "Softly and Tenderly Jesus Is Calling"
+  }
+ },
+ "700|": {
+  "tune": {
+   "id": "B439zL9toLXa",
+   "url": "https://hymnshare.org/tune/B439zL9toLXa/trust-and-obey",
+   "name": "Trust and Obey",
+   "key": "F major"
+  },
+  "text": {
+   "id": "m8nfEtnzmavc",
+   "url": "https://hymnshare.org/hymn/m8nfEtnzmavc/trust-and-obey",
+   "title": "Trust and Obey"
+  }
+ },
+ "704|": {
+  "tune": {
+   "id": "eNLRtCFYNsIa",
+   "url": "https://hymnshare.org/tune/eNLRtCFYNsIa/near-the-cross",
+   "name": "Near the Cross",
+   "key": "F major"
+  },
+  "text": {
+   "id": "6wrbZ4Oq2TfF",
+   "url": "https://hymnshare.org/hymn/6wrbZ4Oq2TfF/near-the-cross",
+   "title": "Near the Cross"
+  }
+ },
+ "706|": {
+  "text": {
+   "id": "WHfLkrwP8G8D",
+   "url": "https://hymnshare.org/hymn/WHfLkrwP8G8D/take-time-to-be-holy",
+   "title": "Take Time to Be Holy"
+  }
+ },
+ "707|": {
+  "tune": {
+   "id": "wnOJSijP22t-",
+   "url": "https://hymnshare.org/tune/wnOJSijP22t-/pass-me-not",
+   "name": "Pass Me Not",
+   "key": "A♭ major"
+  },
+  "text": {
+   "id": "iiCw042JLTz-",
+   "url": "https://hymnshare.org/hymn/iiCw042JLTz-/pass-me-not-o-gentle-savior",
+   "title": "Pass Me Not, O Gentle Savior"
+  }
+ },
+ "710|": {
+  "text": {
+   "id": "H2VNieQSQaCf",
+   "url": "https://hymnshare.org/hymn/H2VNieQSQaCf/i-need-thee-every-hour",
+   "title": "I Need Thee Every Hour"
+  }
+ },
+ "712|": {
+  "tune": {
+   "id": "9QyJRKeUEvAp",
+   "url": "https://hymnshare.org/tune/9QyJRKeUEvAp/i-know-whom-i-have-believed",
+   "name": "I Know Whom I Have Believed",
+   "key": "E♭ major"
+  },
+  "text": {
+   "id": "eeuEAQgo7jDn",
+   "url": "https://hymnshare.org/hymn/eeuEAQgo7jDn/i-know-whom-i-have-believed",
+   "title": "I Know Whom I Have Believed"
+  }
+ },
+ "713|": {
+  "text": {
+   "id": "u4IIG9I6BM-3",
+   "url": "https://hymnshare.org/hymn/u4IIG9I6BM-3/i-am-thine-o-lord",
+   "title": "I Am Thine, O Lord"
+  }
+ },
+ "716|": {
+  "tune": {
+   "id": "nOxFF1fdhWdJ",
+   "url": "https://hymnshare.org/tune/nOxFF1fdhWdJ/showers-of-blessing",
+   "name": "Showers of Blessing",
+   "key": "B♭ major"
+  }
+ },
+ "722|": {
+  "tune": {
+   "id": "585cN8WFZwIi",
+   "url": "https://hymnshare.org/tune/585cN8WFZwIi/words-of-life",
+   "name": "Words of Life",
+   "key": "G major"
+  },
+  "text": {
+   "id": "LKK32p4ByJlB",
+   "url": "https://hymnshare.org/hymn/LKK32p4ByJlB/wonderful-words-of-life",
+   "title": "Wonderful Words of Life"
+  }
+ },
+ "731|": {
+  "text": {
+   "id": "Dl0Gzk-sl8f6",
+   "url": "https://hymnshare.org/hymn/Dl0Gzk-sl8f6/and-can-it-be-that-i-should-gain",
+   "title": "And Can It Be That I Should Gain?"
+  }
+ },
+ "734|": {
+  "text": {
+   "id": "1qoiYsHgzOTg",
+   "url": "https://hymnshare.org/hymn/1qoiYsHgzOTg/confidence-in-divine-justice",
+   "title": "Confidence in Divine Justice"
+  }
+ },
+ "757|FIRST TUNE": {
+  "text": {
+   "id": "mNCWTsYo2M0r",
+   "url": "https://hymnshare.org/hymn/mNCWTsYo2M0r/the-righteous-judgment-of-god",
+   "title": "The Righteous Judgment of God"
+  }
+ },
+ "757|SECOND TUNE": {
+  "text": {
+   "id": "mNCWTsYo2M0r",
+   "url": "https://hymnshare.org/hymn/mNCWTsYo2M0r/the-righteous-judgment-of-god",
+   "title": "The Righteous Judgment of God"
+  }
+ },
+ "760|SECOND TUNE": {
+  "text": {
+   "id": "9T1RjmK2cXwy",
+   "url": "https://hymnshare.org/hymn/9T1RjmK2cXwy/assurance-of-blessing",
+   "title": "Assurance of Blessing"
+  }
+ },
+ "762|SECOND TUNE": {
+  "tune": {
+   "id": "XXflA1FwLdOt",
+   "url": "https://hymnshare.org/tune/XXflA1FwLdOt/rutherford",
+   "name": "Rutherford",
+   "key": "F major"
+  }
+ }
+}

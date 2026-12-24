@@ -1,0 +1,15 @@
+X:1
+T:ALSACE
+%%metre 8.8.8.8
+M:3/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C F G | A2 A | (A B) A | G3 | c B A | G2 A | E2 (F3/4 D/4) | C2 C | (G F) G | (^G A) C | (A G) A | (A B) B | (B c) d | (d G) A | (c3/2 B/) (A/ G/) | F3 |]
+[V:A] C C C | (C F) F | (F G) F | E3 | F E F | G2 C | C2 =B, | C2 C | (E F) C | C2 C | (F E) ^D | E2 E | E2 E | E2 F | F2 E | F3 |]
+[V:T] A, F, E, | (F, A,) C | C2 C | C3 | A, B, C | C2 A, | G,2 (D,3/4 F,/4) | E,2 C, | (B, A,) E, | F,2 C, | C2 C | C2 C | C2 C | C2 C | D2 (C/ B,/) | A,3 |]
+[V:B] F, A,, C, | F,2 F, | (F, E,) F, | C,3 | A, G, F, | E,2 ^F, | G,2 G,, | C,2 C, | C,2 C, | F,,2 C, | (C B,) ^F, | G,2 G, | (G, A,) B, | B,2 A, | G,2 C, | F,3 |]

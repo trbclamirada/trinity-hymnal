@@ -1,0 +1,16 @@
+X:1
+T:BEVAN
+%%metre 6.6.6.6.6.8
+M:4/4
+L:1/4
+Q:1/4=115
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | E F G A | B3 B | B B A G | F3 F | G A B (c/ d/) | e3 d | c B B =A | B3 B | c e d c | B A G E | A c B A | G2 F2 | E3 |]
+[V:A] B, | (B,/ C/) D E E | D3 E | F E E E | D3 D | E E E A | G3 F | E D G F | F3 G | E E F G | F D E E | E E E F | E2 D2 | E3 |]
+[V:T] G, | B, A, (G,/ F,/) E, | F,3 G, | F, G, C B, | B,3 B, | B, C B, A, | B,3 B, | (G,/ =A,/) B, (C/ D/) E | D3 (E/ D/) | C B, A, (G,/ A,/) | B, F, G, G, | A, A, B, C | B,2 A,2 | G,3 |]
+[V:B] E, | G, F, (E,/ D,/) C, | B,,3 E, | D, (E,/ D,/) (C,/ D,/) E, | B,,3 B,, | E, A, G, F, | E,3 B,, | C, D, E, F, | B,,3 E, | A, G, F, E, | D, B,, E, _D, | C, A,, G,, A,, | B,,2 B,,2 | E,3 |]

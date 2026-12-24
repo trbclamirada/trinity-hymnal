@@ -1,0 +1,15 @@
+X:1
+T:ST. PETER
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B | e d c B | B A G G | F E A G | F3 G | A G c B | B A G E | G F E D | E3 |]
+[V:A] E | G G E E | F D E E | (C/ D/) E D E | D3 E | E E E E | C D E C | E C B, B, | B,3 |]
+[V:T] G, | B, B, A, B, | B, B, B, B, | C B, A, B, | B,3 B, | A, B, C E, | F, F, E, G, | B, A, G, (F,/ A,/) | G,3 |]
+[V:B] E, | E, G, A, G, | D, B,, E, E, | A, G, F, E, | B,,3 (E,/ _D,/) | C, B,, A,, G,, | F,, B,, C, C, | G,, A,, B,, B,, | E,3 |]

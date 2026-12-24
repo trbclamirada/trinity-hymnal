@@ -1,0 +1,16 @@
+X:1
+T:SILVER STREET
+%%metre 6.6.8.6
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c G/ G/ E G | c3 e | d G (c/ A/) (G/ ^F/) | G3 G | c e c3/2 G/ | (A/ G/) (A/4 B/4 c/) B3/2 G/ | (A/ B/ c/) d/ e d | c4 |]
+[V:A] C G/ G/ C B, | E3 G | G G E D | D3 E | E G E3/2 E/ | F F/ G/ G3/2 G/ | (F/ F/ G/) A/ G (G/ F/) | E4 |]
+[V:T] C G,/ G,/ G, G, | A,3 C | D B, (A,/ C/) (B,/ A,/) | B,3 C | G, C G,3/2 C/ | C (F/ E/) D3/2 C/ | (C/ D/ C/) C/ C B, | C4 |]
+[V:B] C, G,/ G,/ C, B,, | A,,3 C, | B,, E, C, D, | G,,3 C, | C, C, C,3/2 C,/ | (F,/ E,/) (D,/ C,/) G,3/2 E,/ | (F,/ D,/ E,/) F,/ G, G,, | C,4 |]

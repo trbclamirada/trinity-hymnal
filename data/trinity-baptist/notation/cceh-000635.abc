@@ -1,0 +1,15 @@
+X:1
+T:HOSANNA
+%%metre 8.8.8.8.11
+M:4/4
+L:1/4
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | e d c c | B B A E | E E E (F/ G/) | A B B B | d c B A | c B A e | d c B A/- A/ | G F E E | E E E (F/ G/) | A B c d | e3 d | c3 |]
+[V:A] E | E G A E | D D C E | E E E E | E ^D E E | D E D D | C D C E | G A E3/2 ^D/ | E D E E | E E E E | E E A A | (E2 E- E) | E3 |]
+[V:T] C | C D E A, | F, G, A, C | D B, C B, | A, A, G, G, | F, (G,/ ^A,/) B, F, | E, (F,/ G,/) A, A, | B, C G, A, | B,3/2 A,/ G, (G,/ A,/) | B, C D D | C E E D | (C3 B,) | A,3 |]
+[V:B] A, | C B, A, C, | D, E, A,, A, | B, G, A, G, | F, B,, E, E, | B,, B,, B,, D, | A,, A,, A,, C, | B,, A,, G, F, | E, B,,/- B,,/ E, (E,/ F,/) | G, A, B, B, | A, G, F, F, | E,4 | A,,3 |]

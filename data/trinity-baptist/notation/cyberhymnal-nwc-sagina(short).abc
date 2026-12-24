@@ -1,0 +1,16 @@
+X:1
+T:SAGINA (SHORT)
+%%metre 8.8.8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=135
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G2 G3/2 A/ | B3 d | (c E) (F A) | G3 B, | (C A) (F D) | G2 (A G) | F2 E2 | D4 | D2 F G | (G2 F) D | G2 B2 | A3 D | (E G2) E | (D G2) A | B2 A2 | G4 | B2 A D | G2 (A B) | (c E) A G | (F3/2 E/ D) D | (B, D G) D | (E G c) E | (F A d) F | G4 |]
+[V:A] B,2 D3/2 D/ | D3 D | (E C) C2 | B,3 B, | C2 A,2 | D2 D2 | D2 ^C2 | D4 | D2 D D | D3 D | D2 D2 | D3 D | (C E2) C | D3 E | D2 C2 | B,4 | D2 D D | D2 D2 | E2 E2 | D3 A, | B,3 B, | C E2 E | D3 C | B,4 |]
+[V:T] D,2 G,3/2 F,/ | G,3 B, | A,2 (A, F,) | G,3 D, | E,2 (D, F,) | G,2 (C B,) | A,2 G,2 | F,4 | F,2 A, B, | (B,2 A,) F, | G,2 G,2 | F,3 G, | G,3 G, | G,3 G, | G,2 F,2 | G,4 | G,2 F, F, | G,2 (F, G,) | G,2 (E, A,) | (A,3/2 G,/ F,) F, | G,3 G, | G,3 A, | (A, F,2) A, | G,4 |]
+[V:B] G,,2 B,,3/2 D,/ | (G, D, B,,) G,, | C,2 D,2 | G,,3 G,, | C,2 (D, C,) | B,,2 (A,, G,,) | A,,2 A,,2 | D,4 | D,2 D, D, | D,3 C, | B,,2 G,,2 | D,3 B,, | C,3 C, | B,,3 C, | D,2 D,2 | G,,4 | G,,2 D, C, | B,,2 (A,, G,,) | C,2 ^C,2 | D,3 D, | G,,3 G,, | C,3 C, | D,3 D, | G,,4 |]

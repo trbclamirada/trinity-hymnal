@@ -1,0 +1,16 @@
+X:1
+T:ARDUDWY
+%%metre 8.7.8.7.8.7
+M:4/4
+L:1/4
+Q:1/4=115
+K:Cm
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G3/2 G/ G F | E F E C | B3/2 B/ B =A | G ^F G2 | c3/2 =B/ c (G/ =A/) | B c B G | G3/2 G/ G F | (E3/4 F/4) (G3/4 =A/4) B2 | G3/2 G/ G E | B3/2 B/ B G | e3/2 d/ c (G/ F/) | E D C2 |]
+[V:A] E3/2 D/ C =B, | C C C C | D3/2 D/ D E | D D D2 | G3/2 F/ E E | D F F E | E3/2 E/ E D | E E D2 | C3/2 =B,/ C C | E3/2 D/ E E | G3/2 F/ E (E/ D/) | C =B, C2 |]
+[V:T] G,3/2 F,/ E, D, | C, A, G, G, | G,3/2 A,/ G, ^F, | G, C B,2 | G,3/2 G,/ G, C | B, (B,/ =A,/) B, B, | B,3/2 B,/ B, A, | G, E, F,2 | G,3/2 F,/ E, G, | G,3/2 A,/ G, B, | C3/2 =B,/ (C/ G,/) (G,/ A,/) | G, F, E,2 |]
+[V:B] C,3/2 =B,,/ C, G,, | A,, F,, C, E, | G,3/2 F,/ E, C, | B,, =A,, G,,2 | E,3/2 D,/ (C,/ D,/) (E,/ F,/) | G, (F,/ E,/) D, E, | E,3/2 E,/ E, B,, | C, C, B,,2 | E,3/2 D,/ C, C, | G,3/2 F,/ E, E, | C,3/2 D,/ E, (E,/ F,/) | G, G,, C,2 |]

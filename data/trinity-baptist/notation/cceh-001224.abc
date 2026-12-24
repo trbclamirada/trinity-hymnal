@@ -1,0 +1,15 @@
+X:1
+T:CREDITON
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:B
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B A B F | G (F/ E/) D F | (G/ A/) B E D | C3 F | F (G/ A/) B d | c B A F | (G/ A/) B (d/ c/) (B/ A/) | B3 |]
+[V:A] D | F F D F | (E/ D/) C D B, | E B, C D | C3 C | F E D F | E (D/ E/) F F | B, F G E | D3 |]
+[V:T] B, | B, C B, B, | B, A, B, B, | B, F, (G,/ A,/) B, | A,3 A, | B, E, F, B, | G, B, C F, | B, B, G, C | B,3 |]
+[V:B] B,, | D, F, G, D, | E, F, B,, D, | E, D, C, B,, | F,3 F, | D, C, B,, B,, | E, G, F, F, | E, D, E, F, | B,,3 |]

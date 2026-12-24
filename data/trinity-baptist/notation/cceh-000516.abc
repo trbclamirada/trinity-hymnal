@@ -1,0 +1,15 @@
+X:1
+T:ALL SAINTS, NEW
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | D3/2 E/ F B | B3/2 A/ A B | c d e d | c3 c | d3/2 c/ B A | A3/2 G/ G G | F B A3/2 B/ | B3 B | B B A A | G3/2 G/ G G | F F F F | F3 E | D3/2 E/ F B | B3/2 A/ A B | d c B A | B3 |]
+[V:A] D | B,3/2 C/ D D | E3/2 E/ E F | G F E F | (F =E F) F | F3/2 F/ F ^F | ^F3/2 G/ G E | E D C3/2 D/ | D3 F | G G G ^F | G3/2 D/ E E | E D C B, | (A, C B,) A, | B,3/2 C/ D D | E3/2 E/ E F | F G F E | D3 |]
+[V:T] B, | F,3/2 F,/ B, D | C3/2 C/ C B, | B, B, B, B, | (C B, A,) A, | B,3/2 A,/ B, C | C3/2 B,/ B, B, | A, B, C3/2 B,/ | B,3 D | D D D =B, | =B,3/2 B,/ C C | C B, A, G, | (F, A, B,) F, | F,3/2 F,/ B, D | C3/2 C/ C B, | B, G, D C | B,3 |]
+[V:B] B,, | B,,3/2 B,,/ B,, B,, | C,3/2 C,/ C, D, | E, F, G, B, | (A, G, F,) F, | B,,3/2 C,/ D, D, | E,3/2 E,/ E, E, | F, F, F,3/2 B,,/ | B,,3 B, | G, G, D, D, | G,,3/2 G,,/ C, C, | F, F, F, F, | (F, E, D,) C, | B,,3/2 B,,/ B,, B,, | C,3/2 C,/ C, D, | B,, E, F, F, | B,,3 |]

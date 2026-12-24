@@ -1,0 +1,15 @@
+X:1
+T:HOLBORN HILL
+%%metre LM
+M:3/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A A A | B2 A | A2 G | F3 | F F F | G2 A | =B2 B | c3 | A A A | B2 A | A2 G | F3 | c c d | B2 A | G2 G | F3 |]
+[V:A] F F F | F2 F | E2 E | F3 | F D C | C2 F | F2 F | E3 | F F F | F2 F | (G F) E | D3 | C G ^F | (D E) F | (F E) E | F3 |]
+[V:T] C C C | D2 C | C2 B, | A,3 | A, B, A, | C2 C | F,2 F, | G,3 | A, C _E | D2 C | (^C D) A, | A,3 | G, G, A, | G,2 C | (D C) B, | A,3 |]
+[V:B] F, F, F, | F,2 F, | C,2 C, | F,3 | D, B,, F, | E,2 F, | D,2 D, | C,3 | F, F, F, | F,2 F, | (E, D,) ^C, | D,3 | E, _E, D, | G,,2 A,, | (B,, C,2) | F,3 |]

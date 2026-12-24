@@ -1,0 +1,16 @@
+X:1
+T:ZION
+%%metre 8.7.8.7.4.7
+M:3/4
+L:1/4
+Q:1/4=100
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A3/4 A/4 | A F d3/4 A/4 | B A d3/4 d/4 | e3/4 e/4 d c | d2 A3/4 A/4 | A F d3/4 A/4 | B A d3/4 d/4 | e3/4 e/4 d c | d2 F3/4 F/4 | F D F3/4 F/4 | E3/4 E/4 D C | D2 A3/4 A/4 | A F A3/4 A/4 | G3/4 G/4 F E | F2 |]
+[V:A] F3/4 F/4 | F D F3/4 F/4 | G F A3/4 A/4 | G3/4 G/4 F E | F2 F3/4 F/4 | F D F3/4 F/4 | G F A3/4 A/4 | G3/4 G/4 F E | F2 D3/4 D/4 | D D D3/4 D/4 | B,3/4 B,/4 A, A, | A,2 F3/4 F/4 | F D D3/4 D/4 | E3/4 E/4 D C | D2 |]
+[V:T] D3/4 D/4 | D A, A,3/4 D/4 | D D A,3/4 A,/4 | B,3/4 B,/4 A, A, | A,2 D3/4 D/4 | D A, A,3/4 D/4 | D D A,3/4 A,/4 | B,3/4 B,/4 A, A, | A,2 A,3/4 A,/4 | A, F, A,3/4 A,/4 | G,3/4 G,/4 F, E, | F,2 D3/4 D/4 | D A, D3/4 D/4 | B,3/4 B,/4 A, A, | A,2 |]
+[V:B] D,3/4 D,/4 | D, D, D,3/4 D,/4 | G, D, F,3/4 F,/4 | G,3/4 G,/4 A, A,, | D,2 D,3/4 D,/4 | D, D, D,3/4 D,/4 | G, D, F,3/4 F,/4 | G,3/4 G,/4 A, A,, | D,2 D,3/4 D,/4 | D, D, D,3/4 D,/4 | G,,3/4 G,,/4 A,, A,, | D,2 D,3/4 D,/4 | D, D, D,3/4 D,/4 | G,3/4 G,/4 A, A,, | D,2 |]

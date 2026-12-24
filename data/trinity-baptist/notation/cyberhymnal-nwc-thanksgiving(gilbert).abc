@@ -1,0 +1,16 @@
+X:1
+T:THANKSGIVING (GILBERT)
+%%metre 7.7.7.7 D
+M:4/4
+L:1/4
+Q:1/4=110
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c3/2 B/ c G | A (G/ F/) E2 | E ^F G A | B A G2 | c3/2 B/ c G | A (G/ F/) E2 | E ^F G A | B A G2 | G G e d | c (B/ A/) G2 | A A f e | d c B2 | c3/2 B/ c G | A (G/ F/) E2 | G G A c | c2 B2 | c4 |]
+[V:A] E3/2 F/ G E | F D C2 | E D D E | D (D/ C/) B,2 | E3/2 F/ G E | F D D2 | C D D G | G ^F G2 | E E G G | G F E2 | A G F A | A A G2 | E3/2 F/ G E | F D C2 | G E F E | G2 D2 | E4 |]
+[V:T] G,3/2 G,/ G, C | C B, C2 | G, A, G, G, | G, ^F, G,2 | G,3/2 D/ C C | C B, B,2 | C A, B, ^C | D (D/ C/) B,2 | C C C B, | C C C2 | C ^C D C | D D D2 | C3/2 G,/ G, C | C B, C2 | C C C C | D2 G,2 | G,4 |]
+[V:B] C,3/2 D,/ E, C, | F, G, C,2 | C, C, B,, C, | D, D, G,2 | C,3/2 D,/ E, C, | F, G, ^G,2 | A, C, B,, E, | D, D, G,2 | C, C, C, D, | E, F, C,2 | F, F, D, E, | F, ^F, G,2 | C,3/2 D,/ E, C, | F, G, A,2 | E, C, F, A, | G,2 G,,2 | C,4 |]

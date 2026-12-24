@@ -1,0 +1,16 @@
+X:1
+T:CHILDREN’S PRAISES
+%%metre CM refrain
+M:4/4
+L:1/4
+Q:1/4=112
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | G G F G | A A G A | B A B c | d3 d | e d c B | c B A G | A3/2 G/ F E | D E F D | G2 G z | A2 A z | B3/2 c/ d c | B2 A2 | G3 |]
+[V:A] D | D D D D | F F D F | G A G G | G3 G | G G (G/ F/) G | A D (E/ F/) G | D3/2 E/ D ^C | D2 D D | D2 D z | F2 F z | G3/2 G/ G A | G2 F2 | D3 |]
+[V:T] B, | B, B, A, B, | C C B, D | D D D D | D3 B, | C D D D | D D C B, | A,3/2 B,/ A, G, | F, G, A, C | B,2 B, z | D2 D z | D3/2 C/ B, E | D2 (D C) | B,3 |]
+[V:B] G, | G, G, G, G, | D, D, D, D, | G, F, G, A, | B,3 G, | C B, A, G, | F, F, D, E, | F,3/2 G,/ A, A,, | D,2 D, D, | G,,2 G, z | D,2 D, z | G,3/2 E,/ B,, C, | D,2 D,2 | G,,3 |]

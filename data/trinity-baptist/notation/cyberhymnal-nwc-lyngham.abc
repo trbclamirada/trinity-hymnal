@@ -1,0 +1,15 @@
+X:1
+T:LYNGHAM
+%%metre C.M. with repeat
+M:2/2
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G2 B3/2 c/ | d3/4 e/4 d/ c/ B c | B G A F | G3 B | c B A G | A3 A | B3/4 A/4 B/ c/ d e | d2 ^c2 | d4 | d2 d d | B3/2 A/ G B | c B A G | A3 z | z3 G | c c c c | B3 B | A A A/ B/ c3/4 A/4 | d F G d | e d c B | A2 F A | G4 |]
+[V:A] D2 D3/2 D/ | D3/4 e/4 d/ c/ B E | D G D F | D3 G | F G A E | E3 F | G3/4 A/4 B/ c/ d G | F2 E2 | F4 | G2 G G | G3/2 A/ G G | F G A E | F3 z | z3 G | E E E E | D3 D | D F F/ G/ A3/4 F/4 | G F G G | G d F G | G2 F A | D4 |]
+[V:T] B,2 G,3/2 A,/ | B,3/4 C/4 B,/ A,/ G, G, | G, B, C A, | B,3 D | D D D ^C | D3 D | D3/2 C/ B, B, | A,2 A,2 | A,4 | B,2 B, B, | D3/2 C/ B, D | D G, F, ^C | D3 D | G, A, B, G, | G,3 G, | G, D B, G, | F, A, D C | B, A, B, B, | C D D D | D3 C | B,4 |]
+[V:B] G,2 G,3/2 G,/ | G,3/4 C/4 B,/ A,/ G, C, | D, B, D, A, | G,3 G, | A, G, F, E, | D,3 D, | G,3/2 C/ B, E, | A,2 A,,2 | D,4 | G,2 G, G, | G,3/2 C/ B, G, | A, G, F, E, | D,3 D, | G, A, B, G, | C,3 C, | G, G, G, G, | D, A, D D, | G, A, G, G, | C B, A, G, | D,3 D, | G,,4 |]

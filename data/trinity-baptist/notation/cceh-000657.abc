@@ -1,0 +1,15 @@
+X:1
+T:MARGARET
+%%metre irregular
+M:4/4
+L:1/4
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D/ E/ | F F/ F/ G F/ E/ | D E F F/ ^G/ | A A/ A/ F D/ D/ | E3 E/ E/ | F F/ F/ ^G G/ G/ | A A/ A/ B B/ B/ | c A/ A/ B3/2 c/ | A3 A | A F/ G/ A d | d2 c B/ B/ | A D/ E/ F E/ E/ | D3 |]
+[V:A] D/ D/ | D D/ D/ B, C/ C/ | D B, C D/ D/ | C E/ E/ D D/ D/ | C3 C/ C/ | D F/ F/ F =F/ F/ | C D/ D/ D D/ D/ | C E/ E/ E D/- D/ | C3 C | D D/ C/ D F | G2 G E/ E/ | F D/ D/ D C/ C/ | D3 |]
+[V:T] F,/ G,/ | A, B,/ B,/ G, A,/ G,/ | F, B, ^A, B,/ B,/ | E, A,/ A,/ A, A,/ A,/ | A,3 A,/ A,/ | A, A,/ A,/ B, B,/ B,/ | A, A,/ A,/ A, ^G,/ G,/ | A, A,/ A,/ A, ^G, | A,3 G, | F, A,/ A,/ A, A, | A,2 A, C/ C/ | D ^G,/ G,/ A, A,/ =G,/ | F,3 |]
+[V:B] D,/ D,/ | D, B,,/ B,,/ E, A,,/ A,,/ | B,, G,, F,, B,,/ B,,/ | A,, C,/ C,/ D, F,/ F,/ | A,3 A,,/ A,,/ | D, D,/ D,/ C, C,/ C,/ | F, =F,/ F,/ E, E,/ E,/ | A,, C,/ C,/ E, E, | A,,3 A,, | D, D,/ E,/ F, D, | E,2 E, G,/ G,/ | F, B,,/ B,,/ A,, A,,/ A,,/ | D,3 |]

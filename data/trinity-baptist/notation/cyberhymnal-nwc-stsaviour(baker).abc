@@ -1,0 +1,16 @@
+X:1
+T:ST. SAVIOUR (BAKER)
+%%metre CM
+M:4/4
+L:1/4
+Q:1/4=110
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c | c B c A | G3/2 F/ E G | A c d d | d3 G | e3/2 d/ c A | G3/2 F/ E A | G c d B | c3 |]
+[V:A] E | G G G F | E D E E | F G G ^F | G3 F | E3/2 G/ G F | E3/2 D/ C ^D | E E F F | E3 |]
+[V:T] G, | E D C C | C B, C C | C C B, C | B,3 B, | C3/2 B,/ C C | C3/2 B,/ C C | C C B, D | C3 |]
+[V:B] C, | C, F, E, F, | G, G,, C, C, | F, E, D, D, | G,3 G, | C,3/2 D,/ E, F, | G,3/2 ^G,/ A, ^F, | G, G, G,, G,, | C,3 |]

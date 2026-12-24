@@ -1,0 +1,15 @@
+X:1
+T:ST. NICHOLAS (GREENE)
+%%metre 8.6.8.6
+M:3/4
+L:1/4
+K:Em
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | G2 B | e2 B | (c B) A | G2 F | E2 F | G2 A | B2 B | d2 B | A2 B | G2 A | F2 B | (e ^d) e | G2 F | E2 |]
+[V:A] E | E2 F | G2 E | E2 ^D | E2 ^D | E2 ^D | E2 E | ^D2 =D | D2 D | F2 G | E2 F | ^D2 D | (E F) G | E2 ^D | E2 |]
+[V:T] G, | B,2 B, | G,2 B, | (A, G,) F, | E,2 B, | B,2 A, | B,2 A, | F,2 G, | A,2 D | D2 D | C2 C | B,2 B, | (B, A,) G, | B,2 B, | G,2 |]
+[V:B] E, | E,2 D, | C,2 G,, | (A,, B,,) B,, | E,2 B,, | G,2 F, | E,2 C, | B,,2 G, | F,2 G, | D,2 B,, | C,2 A,, | B,,2 B, | (G, F,) E, | B,,2 B,, | E,2 |]

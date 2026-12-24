@@ -1,0 +1,16 @@
+X:1
+T:GOLDEN CHAIN
+%%metre 8.7.8.7.8.8.7
+M:4/4
+L:1/4
+Q:1/4=108
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | F3/2 F/ F F | A3/2 A/ A A | d B G B | A2 A F | E3/2 E/ D A | G3/2 G/ F B | A (^G/ F/) c (G/ A/) | ^G2 F A | A3/2 B/ A G | F G A A | B3/2 =c/ B A | G A B c | d D D G | E2 D |]
+[V:A] D | D3/2 D/ D D | F3/2 F/ F F | G D D D | D2 D D | C3/2 C/ D D | (D C D) F | F C ^E E | ^E2 F C | (C C D) E | F C D F | (F ^D E) F | E F G (F/ E/) | D =C B, B, | C2 D |]
+[V:T] A, | A,3/2 A,/ A, A, | =C3/2 C/ C C | B, G, D, G, | F,2 F, A, | A,3/2 A,/ A, A, | B, A, A, D | C A, ^G, B, | B,2 A, F, | G, G, F, E, | A, A, D =C | B, A, G, F, | B, A, G, (A,/ G,/) | F, A, G, G, | G,2 F, |]
+[V:B] D, | D,3/2 D,/ D, D, | D,3/2 D,/ D, D, | G,, G,, B,, G,, | D,2 D, F, | G,3/2 G,/ F, F, | E, A, D, B,, | C, C, C, C, | F,2 F, F, | E, A,, B,, C, | D, E, F, E, | ^D, B,, C, D, | E, E, E, A,, | B,, F, G, E, | A,,2 D, |]

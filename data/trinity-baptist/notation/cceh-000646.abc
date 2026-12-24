@@ -1,0 +1,16 @@
+X:1
+T:BEVERLEY
+%%metre 8.7.8.8.7.7.7.7.7
+M:4/4
+L:1/4
+Q:1/4=105
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G G c G | F E D C | G F E E | D C G2 | G G c G | c d e c | E E A E | A B c A | B c B G | A B G2 | G3/2 G/ A G | A B c2 | c3/2 c/ c c | c _B A2 | A A G c | e d c2 | B A G c | A B c2 |]
+[V:A] G G C C | B, C B, C | D D C C | D A, B,2 | G B, C G | G F E G | E E E E | E E E E | D C D B, | E C B,2 | B,3/2 D/ F C | F F E2 | E3/2 E/ F E | F E F2 | C C D G | G F E2 | G F E G | F F E2 |]
+[V:T] G, G, G, E, | F, G, F, E, | G, G, G, G, | G,3/2 ^F,/ G,2 | G, G, G, (G,/ A,/) | G, B, C C | E, ^G, A, G, | A, ^G, A, A, | ^G, A, =G, G, | G, ^F, G,2 | G,3/2 B,/ C G, | F, F, G,2 | C3/2 C/ C C | C C C2 | C A, B, C | C B, C2 | C C C E | D D C2 |]
+[V:B] G, F, E, E, | D, C, G,, A,, | B,, B,, C, C, | B,, A,,/- A,,/ G,,2 | G, F, E, (E,/ F,/) | E, D, C, E, | E, B,, C, (E,/ D,/) | C, B,, A,, C, | E, A,, B,, E, | C, D, G,,2 | G,3/2 G,/ F, E, | D, D, C,2 | C3/2 _B,/ A, B, | A, G, F,2 | F, F, F, (E,/ F,/) | G, ^G, A,2 | E, F, G, G, | G, G, C,2 |]

@@ -1,0 +1,16 @@
+X:1
+T:MIRIAM
+%%metre 7.6.7.6
+M:6/4
+L:1/4
+Q:1/4=145
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | G2 c d2 c | c3 B2 A | G2 G A2 F | E3- E2 G | G2 c d2 c | c3 B2 A | G2 G A2 B | c3- c2 E | E2 A c2 (B/ A/) | ^G3 A2 A | c2 A c2 d | e3- e2 G | G2 c d2 c | c3 B2 A | G2 G A2 B | c3- c2 |]
+[V:A] E | E2 E F2 E | F3 G2 F | E2 E D2 D | C3- C2 E | E2 E F2 E | F3 G2 F | E2 E F2 F | E3- E2 C | C2 E E2 E | E3 E2 E | E2 E F2 A | ^G3- G2 E | E2 E F2 E | F3 G2 F | E2 E F2 F | E3- E2 |]
+[V:T] C | C2 G, A,2 G, | A,3 C2 C | C2 C B,2 B, | G,3- G,2 C | C2 G, A,2 G, | A,3 C2 C | C2 C C2 D | C3- C2 C | C2 C E2 (D/ C/) | B,3 C2 C | C2 C A,2 A, | B,3- B,2 C | C2 G, A,2 G, | A,3 C2 C | C2 C C2 D | C3- C2 |]
+[V:B] C, | C,2 C, C,2 C, | F,3 F,2 F, | G,2 G, G,,2 G,, | C,3- C,2 C, | C,2 C, C,2 C, | F,3 F,2 F, | G,2 G, G,,2 G,, | C,3- C,2 C, | A,,2 A,, A,2 A, | E,3 A,,2 A,, | A,2 A, F,2 F, | E,3- E,2 C, | C,2 C, C,2 C, | F,3 F,2 F, | G,2 G, G,,2 G,, | C,3- C,2 |]

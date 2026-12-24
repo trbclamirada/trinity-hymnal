@@ -1,0 +1,16 @@
+X:1
+T:MISSIONARY CHANT
+%%metre 8.8.8.8
+M:3/2
+L:1/4
+Q:1/4=160
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c c c | c2 A2 B B | G4 G2 | A A A2 A2 | c4 B2 | c3 c c c | A3 A F F | E3 E E E | A A G2 B2 | A3 |]
+[V:A] E E E | E2 E2 F F | E4 =E2 | F F F2 F2 | A4 G2 | A3 E E E | F3 F D D | C3 E E E | E E E2 E2 | E3 |]
+[V:T] C C C | C2 C2 D D | B,4 C2 | C C C2 C2 | E4 E2 | E3 A, A, A, | A,3 A, A, A, | A,3 C C C | C C B,2 D2 | C3 |]
+[V:B] A, A, A, | A,2 A,2 D, D, | E,4 C,2 | F, F, F,2 F,2 | E,4 E,2 | A,,3 A,, A,, A,, | D,3 D, D, D, | A,,3 A, A, A, | E, E, E,2 E,2 | A,,3 |]

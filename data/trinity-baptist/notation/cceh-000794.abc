@@ -1,0 +1,15 @@
+X:1
+T:DALEHURST
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | G F B A | A3/2 G/ F F | G A B B | B3 G | A c d c | c3/2 B/ F G | A A B3/2 E/ | F2 |]
+[V:A] F | E F F F | E3/2 E/ F F | D ^F G G | G3 E | F _E E E | D3/2 D/ D _D | C F E3/2 C/ | C2 |]
+[V:T] C | B, A, D C | C3/2 B,/ A, A, | B, C D _D | C3 C | C A, A, A, | B,3/2 B,/ B, F, | F, A, G,3/2 B,/ | A,2 |]
+[V:B] F, | F, F, F, F, | C,3/2 C,/ D, D, | B, A, G, F, | E,3 C, | F, F, F, F, | B,,3/2 B,,/ B,, B,, | C, C, C,3/2 C,/ | F,,2 |]

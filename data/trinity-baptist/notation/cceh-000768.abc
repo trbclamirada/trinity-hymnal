@@ -1,0 +1,16 @@
+X:1
+T:PATER OMNIUM
+%%metre 8.8.8.8.8.8
+M:3/4
+L:1/4
+Q:1/4=125
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F G A | (c B) G | F2 G | A3 | B A d | c2 F | (F E) F | G3 | c d A | B2 B | (B c) G | A3 | A A =B | c2 =B | A2 ^G | A3 | G E C | A2 A | (G E) C | c3 | c B G | (F B) A | (G D) E | F3 |]
+[V:A] F E _E | D2 D | C2 E | F3 | F F E | F2 D | =B,2 B, | C3 | E ^F D | D2 D | C2 E | F3 | F D D | C2 F | E2 D | C3 | C C B, | A,2 C | C2 C | C3 | D D D | F2 F | D2 C | C3 |]
+[V:T] A, B, C | D2 B, | A,2 C | C3 | B, C G, | C2 A, | G,2 F, | E,3 | A, A, C | B,2 (B,/ A,/) | G,2 C | C3 | D A, ^G, | A,2 =B, | C2 =B, | A,3 | E, G, E, | F,2 F, | (E, G,) E, | F,3 | F, G, B, | (A, D) C | B,2 G, | A,3 |]
+[V:B] F, F, F, | B,,2 B,, | C,2 C, | F,3 | D, C, B,, | A,,2 D, | G,,2 G,, | C,3 | A,, D, ^F, | G,2 G, | E,2 C, | F,3 | D, F, E, | A,,2 D, | E,2 E, | A,,3 | C, C, C, | F,,2 F, | C,2 B,, | A,,3 | B,, B,, B,, | C,2 C, | C,2 C, | F,,3 |]

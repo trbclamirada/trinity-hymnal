@@ -1,0 +1,16 @@
+X:1
+T:CAMBRIDGE (HARRISON)
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | B (A/ G/) A (G/ F/) | G3 A | B d c B | A3 D | G (G/ F/) E E | A (A/ G/) F D | E c B A | G3 |]
+[V:A] B, | D D D D | D3 D | D D D D | D3 A, | B, D E D | ^C E D D | C E D C | B,3 |]
+[V:T] B, | G, (A,/ B,/) C (B,/ A,/) | B,3 F, | G, G, F, G, | F,3 F, | G, G, G, ^G, | A, A, A, G, | G, G, G, F, | G,3 |]
+[V:B] G, | G, G, D, D, | G,,3 D, | G, B,, A,, G,, | D,3 D, | G,, B,, C, E, | A,, ^C, D, B,, | C, A,, D, D, | G,,3 |]

@@ -1,0 +1,15 @@
+X:1
+T:ST. ANDREW OF CRETE
+%%metre 6.5.6.5
+M:4/4
+L:1/4
+K:Cm
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G G G G | G G3 | G G G G | G4 | c c B B | A2 G2 | G G E F | G4 | [K:C] G c d3/2 G/ | e2 c2 | e d c A | G4 | G G c c | f2 e2 | e (d/ c/) B3/2 B/ | c4 |]
+[V:A] E C E (D/ C/) | C =B,3 | =B, (B,/ C/) D (C/ B,/) | (C2 D2) | C (C/ D/) E G | (G F/ E/) D2 | E D C C | (C2 =B,2) | [K:C] C C G3/2 G/ | G2 E2 | G G G (F/ E/) | D4 | C E E (F/ G/) | A2 G2 | G (F/ E/) D3/2 F/ | E4 |]
+[V:T] C E, G, (F,/ E,/) | F, F,3 | G, G, G, G, | (E,2 G,2) | A, (E,/ F,/) G, (B,/ E/) | (E D/ C/) =B,2 | C G, A, F, | D,4 | [K:C] E, G, B,3/2 D/ | E2 G,2 | E B, C C | F4 | E (E/ D/) C (C/ B,/) | C2 C2 | C A, B,3/2 G,/ | G,4 |]
+[V:B] C, C, C, C, | D, D,3 | G,, (D,/ E,/) F, (E,/ D,/) | (C,2 B,,2) | A,, A,, E, E, | F,2 G,2 | C, B,, A,, A,, | G,,4 | [K:C] C, E, G,3/2 B,/ | C2 C,2 | C G, A, A, | B,4 | C (C/ B,/) A, (A,/ G,/) | F,2 C,2 | E, F, G,3/2 G,/ | C,4 |]

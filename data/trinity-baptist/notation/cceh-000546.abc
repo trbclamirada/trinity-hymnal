@@ -1,0 +1,15 @@
+X:1
+T:CITY BRIGHT
+%%metre 6.6.5.5.6
+M:2/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B d/ c/ | B A | G2 | A B/ d/ | c B | A2 || B B/ c/ | d B | A A/ B/ | c A | G F/ G/ | B A | G2 |]
+[V:A] D D/ E/ | D C | B,2 | D D/ G/ | G G | F2 || G G/ E/ | D G | E F/ ^G/ | A E | D D/ D/ | G F | G2 |]
+[V:T] G, G,/ G,/ | G, F, | G,2 | F, G,/ D/ | E D | D2 || D G,/ G,/ | A, D | C E/ D/ | C C | B, A,/ B,/ | D3/2 C/ | B,2 |]
+[V:B] G, B,,/ C,/ | D, D, | E,2 | D, G,/ B,,/ | C, G, | D,2 || G, E,/ E,/ | F, G, | A, E,/ E,/ | A,, C, | D, D,/ D,/ | D, D,/- D,/ | G,,2 |]

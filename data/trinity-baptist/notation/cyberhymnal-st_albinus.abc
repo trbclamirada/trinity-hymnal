@@ -1,0 +1,16 @@
+X:1
+T:ST ALBINUS
+%%metre 7. 8. 7. 8. with alleluia
+M:2/4
+L:1/4
+Q:1/4=115
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E C | (G3/2 E/) | A A | G2 | (e d) | (c B) | A c | c2 | G2 | c G | A E | (G F) | E2 | e B | c G | A c | d2 | c2 | c c | f2 | e4 |]
+[V:A] E C | G3/2 E/ | A A | G2 | G G | E E | C C/ D/ | E2 | E2 | E E | C C | C C/ B,/ | C2 | G G | E G | G F | F2 | E2 | E E | A2 | G4 |]
+[V:T] E, C, | G,3/2 E,/ | A, A, | G,2 | C B, | A, G, | A, A,/ B,/ | C2 | C2 | C C | A, A, | G, G, | G,2 | E D | C C | C C | B,2 | C2 | C C | C2 | C4 |]
+[V:B] E, C, | G,3/2 E,/ | A, A, | G,2 | C G, | A, E, | F, F, | C,2 | C,2 | A,, C, | F, A, | E, G, | C,2 | C G, | A, E, | F, A, | G,2 | C,2 | C A, | F,2 | C,4 |]

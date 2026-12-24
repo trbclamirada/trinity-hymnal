@@ -1,0 +1,15 @@
+X:1
+T:REGENT SQUARE
+%%metre 8.7.8.7.8.7
+M:4/4
+L:1/4
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G E | c G e3/2 d/ | c G A A | G c G F | E2 G E | c G e3/2 d/ | c B c B | A (B/ c/) B A | G2 d3/2 d/ | B G e3/2 d/ | c A f e | d c c B | c2 |]
+[V:A] E C | G E G3/2 G/ | G G C C | C C D B, | C2 E C | G G/ F/ E3/2 F/ | E E E E | E E G ^F | G2 G3/2 G/ | G G G3/2 E/ | F F A G | F E/ F/ G3/2 F/ | E2 |]
+[V:T] C G, | G, C C3/2 B,/ | C C A, C | G, A, G, G, | G,2 C C | G, G, C3/2 B,/ | A, ^G, A, G, | E D/ C/ D C | B,2 B,3/2 B,/ | D B, C3/2 _B,/ | A, C D G, | A,/ B,/ C D D | C2 |]
+[V:B] C, C, | E, C, G,3/2 F,/ | E, E, F, F, | E, A,, B,, G,, | C,2 C G, | E, E,/ D,/ C,3/2 D,/ | E, E, A, E, | C, A,, D, D, | G,,2 G,3/2 G,/ | G, G, C,3/2 C,/ | F, F, D, E, | F,/ G,/ A, G, G,, | C,2 |]

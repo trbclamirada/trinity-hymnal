@@ -1,0 +1,16 @@
+X:1
+T:ST. FRANCES
+%%metre CM
+M:4/4
+L:1/4
+Q:1/4=108
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | A G F E | B A G G | F B c c | B3 B | e G A c | B A G G | A F E D | E3 |]
+[V:A] B, | E E D E | F F E E | F D G (F/ E/) | D3 F | E _D C E | D D E _D | C C B, B, | B,3 |]
+[V:T] G, | C B, A, G, | B, B, B, B, | B, F, G, =A, | B,3 A, | G, B, A, A, | F, B, B, B, | A, A, G, F, | G,3 |]
+[V:B] E, | E, E, B,, C, | D, D, E, E, | D, B,, E, F, | B,,3 D, | E, E, A,, A,, | B,, B,, E, E, | A,, A,, B,, B,, | E,3 |]

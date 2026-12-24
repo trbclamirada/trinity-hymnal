@@ -1,0 +1,15 @@
+X:1
+T:CRUCIFER (SMART)
+%%metre 8.7.8.7
+M:4/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A d | c A F3/2 G/ | F E D C | F A c (B/ A/) | G2 A d | c A F3/2 G/ | F E D C | F B A G | F2 G c | c =B A A | A G G e | d A c =B | c2 e c | f c B3/2 c/ | B A d c | B A G G | F2 |]
+[V:A] F F | F E F D/- D/ | C C G, G, | C F F (G/ F/) | E2 C F | G E D =B,/- B,/ | C C G, G, | C F F E | F2 E G | G G F F | F E G G | F D E F | E2 G E | F F F G/- G/ | F F F ^F | G F F E | F2 |]
+[V:T] C B, | C C A, B, | A, G, E, E, | F, C C D | (G, C) A, A, | G, C A, G, | G, G, E, E, | F, F, C (C/ B,/) | A,2 C C | D D C D | C C C B, | A, A, G, D | C2 C C | C A, D C | C C B, A, | B, C D (C/ B,/) | A,2 |]
+[V:B] F, B,, | A,, C, D, B,, | C, C, B,, B,, | A,, F,, A,, B,, | C,2 F, D, | E, C, D, G,, | C, C, B,, B,, | A,, D, C, C, | F,2 C, E, | G, G,, A,, =B,, | C, C, E, C, | F, F, G, G, | C,2 C B, | A, F, D, E, | F, F, B,, D, | G,, A,, B,, C, | F,2 |]

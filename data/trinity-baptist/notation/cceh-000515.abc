@@ -1,0 +1,15 @@
+X:1
+T:ALFORD
+%%metre 7.6.8.6
+M:4/4
+L:1/4
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c | d3/2 d/ A B | c A2 c | e c A B | A3 c | B3/2 B/ e B | =d c B A | G3/2 E/ A =D | E3 E | B3/2 B/ A B | c c2 c | d B c (B/ A/) | B3 E | F E A A | B3/2 c/ d B | A3/2 E/ c B | A3 |]
+[V:A] E | D3/2 D/ D D | C E2 A | A A F G | A3 E | F3/2 =D/ E E | F E G F | E3/2 B,/ =D B, | B,3 E | D3/2 D/ C F | F =E2 _E | D D C =D | (=D2 E) E | F E A C | F3/2 E/ D F | E3/2 E/ A G | A3 |]
+[V:T] A, | F,3/2 F,/ F, _F, | E, C2 A, | C E C D | C3 C | =D3/2 B,/ B, B, | =B, C D C | B,3/2 G,/ F, A, | G,3 E, | G,3/2 G,/ A, (F,/ G,/) | A, G,2 =A, | B, G, A, A, | (A, F, G,) E, | F, E, A, A, | F,3/2 =A,/ B, F, | C3/2 D/ E D | C3 |]
+[V:B] A,, | A,,3/2 A,,/ A,, A,, | A,, A,2 F, | E, E, F, E, | A,3 A, | A,3/2 A,/ G, G, | A, A, =E, F, | B,,3/2 B,,/ B,, B,, | E,3 E, | E,3/2 E,/ F, D, | C, C,2 F, | B,, E, A,, F, | B,,2 E, E, | F, E, A, (F,/ E,/) | D,3/2 C,/ B,, D, | E,3/2 E,/ E, E, | A,,3 |]

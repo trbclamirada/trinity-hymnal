@@ -1,0 +1,16 @@
+X:1
+T:LOBT GOTT, IHR CHRISTEN
+%%metre 8.6.8.6.6
+M:4/4
+L:1/4
+Q:1/4=115
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | B B B B | c (B/ A/) G G | A B c c | B3 B | B B B/ B/ G | B (A/ G/) F B | G (F/ E/) F F | E2 G2 | B (A/ G/) F F | E3 |]
+[V:A] E | E E D E | E D E E | F E G F | D3 E | F E D/ D/ E | F E D D | E E E D | E2 E2 | D E E D | B,3 |]
+[V:T] G, | G, G, F, G, | A, (F,/ B,/) B, C | C B, B, =A, | B,3 G, | F, G, F,/ F,/ C | B, B, B, B, | E, B, C B, | G,2 E,2 | F, E, C B, | G,3 |]
+[V:B] E, | E, E, B,, E, | A,, B,, E, C, | F, G, E, F, | B,,3 E, | D, E, B,,/ B,,/ C, | D, E, B,, G,, | C, G,, A,, B,, | E,2 C,2 | B,, C, A,, B,, | E,3 |]

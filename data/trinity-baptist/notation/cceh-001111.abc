@@ -1,0 +1,15 @@
+X:1
+T:IRENE
+%%metre 7.7.7.5
+M:4/4
+L:1/4
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E E F E | A A G2 | B B c d | G A B2 | c c e d | c B A2 | F A A G | A4 |]
+[V:A] C E D D | C =D E2 | E F E D | E E E2 | E E E G | A G (A E) | E (D/ C/) D D | C4 |]
+[V:T] A, A, A, G, | A, B, B,2 | G, F, =A, B, | D C B,2 | A, C B, E | E D (C A,) | A, B, B, B, | A,4 |]
+[V:B] A,, C, D, E, | F, F, E,2 | E, D, C, B,, | E, F, G,2 | A, A, G, E, | A, E, (F, C,) | D, B,, E, E, | A,,4 |]

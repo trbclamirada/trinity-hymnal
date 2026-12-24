@@ -1,0 +1,16 @@
+X:1
+T:THANET
+%%metre 8.3.3.6
+M:4/4
+L:1/4
+Q:1/4=105
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B A G3/2 G/ | c B B A | B ^c d2 | B ^c d2 | c3/2 d/ B (A/ G/) | (G F) G2 |]
+[V:A] D F G3/2 G/ | F G G F | G G F2 | G G F2 | G (A G) E | D2 D2 |]
+[V:T] B, C D3/2 D/ | D D D D | D E D2 | D E A,2 | E D D C | (B, A,) B,2 |]
+[V:B] G, A, B,3/2 B,/ | A, G, D, D, | G, E, (B, A,) | G, E, D,2 | E, F, G, C, | D,2 G,,2 |]

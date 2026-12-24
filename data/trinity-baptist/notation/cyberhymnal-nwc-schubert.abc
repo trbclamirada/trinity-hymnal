@@ -1,0 +1,16 @@
+X:1
+T:SCHUBERT
+%%metre 7.6.7.6 D
+M:4/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | B B ^A A | B2 G G | A A c c | B3 D | B B ^A A | B2 G G | A A B3/2 z/ | G3 D | A A ^G G | A2 D D | A A B B | c3 D | B B ^A A | B2 G G | A A B3/2 z/ | G3 |]
+[V:A] D | G G G G | G2 D E | E E D D | D3 D | G G G G | G2 D E | E E D z/ A/ | B,3 D | F F ^E E | F2 D D | F F =F F | F3 D | G G G G | G2 D E | E E D z/ A/ | B,3 |]
+[V:T] B, | D D ^C C | D2 B, B, | C (A,/ G,/) F, F, | G,3 B, | D D ^C C | D2 B, B, | C A, F, F, | G,3 D, | C C B, B, | C2 F, D, | C C ^G, G, | A,3 D, | D D ^C C | D2 B, B, | C A, F, F, | G,3 |]
+[V:B] G, | G, G, G, G, | G,2 G, E, | C, C, D, D, | G,,3 G, | G, G, G, G, | G,2 G, E, | C, C, D, D, | G,,3 D, | D, D, D, D, | D,2 D, D, | D, D, D, D, | D,3 D, | G, G, G, G, | G,2 G, E, | C, C, D, D, | G,,3 |]

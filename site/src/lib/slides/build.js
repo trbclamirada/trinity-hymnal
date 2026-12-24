@@ -1,0 +1,129 @@
+// A hymn as slides: a title, then each verse as words or as engraved music. Runs in the browser. One design,
+// 1280 x 720 px, draws the thumbnails, the show, the presenter's previews and the PowerPoint.
+// A deck is what src/lib/deck.js gives for a hymn; a look is { font, bg, name, verse, count }.
+import { toHtml } from 'hast-util-to-html'
+export const W = 1280, H = 720, WIDE = 1120
+const BODY = 600, LEAD = 1.35, MAX = 60, WHOLE = 44, MIN = 34
+export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '101216', ink: 'F2F3F6' } }
+const cqw = (px) => `${(px / W) * 100}cqw`
+export const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e }
+
+// --- Words: the largest size at which every slide fits, wrapping long lines
+const pen = document.createElement('canvas').getContext('2d')
+/** The reader's font: `css` for the page, `file` for PowerPoint. None chosen: the site's serif, and Georgia, which every Windows and Mac machine has. */
+export const fontOf = (name) => (name ? { css: `"${name.replace(/["\\;{}<>]/g, '')}", Georgia, serif`, file: name } : { css: getComputedStyle(document.documentElement).getPropertyValue('--serif'), file: 'Georgia' })
+const fonts = (name) => (name ? [fontOf(name).css] : ['Georgia', fontOf('').css])
+/** Whether a font is on this computer: it measures unlike at least one of two fallbacks. */
+export const installed = (name) => { const w = (f) => { pen.font = `40px ${f}`; return pen.measureText('mmmMWgqil1&@').width }; return ['monospace', 'serif'].some((f) => w(`"${name.replace(/"/g, '')}", ${f}`) !== w(f)) }
+const width = (s, size, font) => { pen.font = `${size}px ${font}`; return pen.measureText(s).width * 1.04 }
+function rows(line, size, font) {
+  let n = 1, x = 0
+  const sp = width(' ', size, font)
+  for (const w of line.split(/\s+/)) { const d = width(w, size, font); if (x && x + sp + d > WIDE) { n++; x = d } else x += (x ? sp : 0) + d }
+  return n
+}
+const whole = (lines, size, font) => fonts(font).every((f) => lines.every((l) => rows(l, size, f) === 1))
+const fits = (lines, size, font) => fonts(font).every((f) => lines.reduce((n, l) => n + rows(l, size, f), 0) * size * LEAD <= BODY)
+function halve(line) {
+  const mid = line.length / 2, at = [...line.matchAll(/[.;:!?,]?\s+/g)].map((m) => [Math.abs(m.index - mid) - (m[0].trim() ? 25 : 0), m.index + m[0].length]).sort((a, b) => a[0] - b[0])[0]
+  return at ? [line.slice(0, at[1]).trim(), line.slice(at[1]).trim()] : null
+}
+function chunks(lines, font) {
+  const n = lines.length, k = n <= 6 ? 1 : Math.ceil(n / 5), per = Math.ceil(n / k)
+  return Array.from({ length: k }, (_, i) => lines.slice(i * per, (i + 1) * per)).filter((x) => x.length).flatMap((x) => shrink(x, font))
+}
+function shrink(lines, font) {
+  if (fits(lines, MIN, font)) return [lines]
+  if (lines.length > 1) { const m = Math.ceil(lines.length / 2); return [lines.slice(0, m), lines.slice(m)].flatMap((x) => shrink(x, font)) }
+  const h = halve(lines[0]); return h ? h.flatMap((l) => shrink([l], font)) : [lines]
+}
+
+// --- Music: one verse at a time, two systems a slide, with bigger words than on the page
+let engraver
+const engraved = new Map()
+const HEAD = /^(?:[TCSZO]:|%%(?:metre|composer|harmonizer|words|source|translator|tune)\b).*\n/gm
+// The engraver measures words in Liberation Serif whatever font it draws (pulpweaver4-music#87), so another font's words are drawn at the size that takes the same width
+const SAMPLE = 'The Lord my God shall reign for evermore, and all his works shall praise his name'
+function wordsLike(name) {
+  const w = (f) => { pen.font = `40px ${f}`; return pen.measureText(SAMPLE).width }
+  return Math.min(1.1, (0.95 * w('"Liberation Serif"')) / w(fontOf(name).css)) // a little less, since single words vary
+}
+async function engrave(set, verse, amen, font) {
+  const k = JSON.stringify([set.abc, set.transpose, set.stanzas[verse], verse, amen, font])
+  if (!engraved.has(k)) {
+    engraver ??= import('pulpweaver4-music')
+    const { engraveAbc, underlayAbc } = await engraver
+    // Fitted alone a verse usually sits better, but some fit only by the phrases all the verses share (pulpweaver4-music#85)
+    const refrain = set.refrain?.length ? set.refrain.join('\n') : undefined
+    let fit = underlayAbc(set.abc, { stanzas: [set.stanzas[verse].join('\n')], refrain }), missed = fit.warnings.map((w) => w.replace('stanza 1', `verse ${verse + 1}`))
+    if (missed.length && set.stanzas.length > 1 && !(refrain && verse)) {
+      const all = underlayAbc(set.abc, { stanzas: set.stanzas.map((x) => x.join('\n')), refrain })
+      const line = all.underlay?.split('\n').filter((x) => x.startsWith('w:'))[verse]
+      if (line && !all.warnings.some((w) => w.startsWith(`stanza ${verse + 1},`))) { fit = underlayAbc(set.abc, { underlay: line }); missed = [] }
+    }
+    // With the words set, the headers go: they would print as a credit under every verse (pulpweaver4-music#86)
+    const e = await engraveAbc(fit.abc.replace(HEAD, ''), {
+      staffWidth: 860, transpose: set.transpose, amen: amen ? 'add' : 'none', omitStanzaNumbers: true, showChords: false, lyricSize: 2.6, systemPadding: 0.4,
+      ...(font && { fontFamily: fontOf(font).css.replaceAll('"', "'") }),
+    })
+    const like = font ? wordsLike(font) : 1
+    const sized = (svg) => (like === 1 ? svg : svg.replace(/<text\b[^>]*\bclass="[^"]*\blyric\b[^>]*>/g, (t) => t.replace(/font-size="([\d.]+)"/, (_, n) => `font-size="${(n * like).toFixed(2)}"`)))
+    engraved.set(k, { systems: e.systems.map((s) => ({ width: s.width, height: s.height, svg: sized(toHtml(s.svg)) })), warnings: missed })
+  }
+  return engraved.get(k)
+}
+
+/** `o` is { mode: 'words' | 'music', tune, verses, font }. A slide has `v`, the verse it belongs to. */
+export async function build(deck, o) {
+  const set = deck.settings[o.tune], slides = [], warnings = new Set()
+  const last = o.verses.at(-1), label = (v) => (set.stanzas.length > 1 ? `Verse ${v + 1}` : '')
+  slides.push({ kind: 'title', credits: [set.tune, ...set.credits, ...deck.copyright, ...(o.mode === 'music' ? [set.source] : [])].filter(Boolean) })
+  for (const v of o.verses) {
+    if (o.mode === 'music') {
+      const { systems, warnings: w } = await engrave(set, v, set.amen && v === last, o.font)
+      w.forEach((x) => warnings.add(x))
+      const alt = [...set.stanzas[v], ...(set.refrain || [])].join(' / ')
+      for (let i = 0; i < systems.length; i += 2) slides.push({ kind: 'music', v, systems: systems.slice(i, i + 2), label: label(v), alt })
+    } else {
+      for (const lines of chunks(set.stanzas[v], o.font)) slides.push({ kind: 'words', v, lines: [...lines], label: label(v) })
+      if (set.refrain?.length) for (const lines of chunks(set.refrain, o.font)) slides.push({ kind: 'words', v, lines: [...lines], label: 'Refrain', italic: true })
+      if (set.amen && v === last) slides.at(-1).lines.push('Amen.')
+    }
+  }
+  const words = slides.filter((s) => s.kind === 'words'), music = slides.filter((s) => s.kind === 'music')
+  let size = MAX; while (size > MIN && !words.every((s) => fits(s.lines, size, o.font) && (size <= WHOLE || whole(s.lines, size, o.font)))) size -= 2
+  for (const s of words) { s.size = size; while (s.size > 20 && !fits(s.lines, s.size, o.font)) s.size -= 2 }
+  const GAP = 14
+  const scale = Math.min(...music.map((s) => Math.min((W - 60) / Math.max(...s.systems.map((y) => y.width)), (H - 70 - GAP) / s.systems.reduce((n, y) => n + y.height, 0))))
+  for (const s of music) {
+    const tall = s.systems.reduce((n, y) => n + y.height * scale, 0) + GAP * (s.systems.length - 1)
+    let y = 15 + (H - 70 - tall) / 2
+    s.boxes = s.systems.map((m) => { const b = { svg: m.svg, x: (W - m.width * scale) / 2, y, w: m.width * scale, h: m.height * scale }; y += b.h + GAP; return b })
+  }
+  return { slides, warnings: [...warnings] }
+}
+
+const names = (deck) => [deck.number, deck.name].filter(Boolean).join('  ')
+/** The two ends of a slide's bottom line, as the look asks for them. The title slide already has the name. */
+export const foot = (deck, slides, i, look) => ({ left: look.name && i ? names(deck) : '', right: [look.verse && slides[i].label, look.count && `${i + 1} / ${slides.length}`].filter(Boolean).join('  ·  ') })
+export function draw(deck, slides, i, look) {
+  const s = slides[i], box = el('div')
+  if (s.kind === 'title') {
+    const no = el('p', { textContent: deck.number ?? '' }), name = el('p', { textContent: deck.name })
+    no.style.fontSize = cqw(72); name.style.fontSize = cqw(titleSize(deck, look.font)); box.append(no, name)
+    s.credits.forEach((c, n) => { const p = el('p', { textContent: c }); p.style.cssText = `font-size:${cqw(20)};opacity:.75;${n ? '' : `margin-top:${cqw(36)}`}`; box.append(p) })
+  } else if (s.kind === 'words') {
+    for (const l of s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${cqw(s.size)};${s.italic ? 'font-style:italic' : ''}`; box.append(p) }
+  } else for (const b of s.boxes) {
+    const d = el('div', { innerHTML: b.svg })
+    d.style.cssText = `position:absolute;left:${cqw(b.x)};top:${cqw(b.y)};width:${cqw(b.w)}`
+    d.firstElementChild.style.width = '100%'; box.append(d)
+  }
+  const out = el('div', { className: `slide ${look.bg}` }, box)
+  if (look.font) out.style.fontFamily = fontOf(look.font).css
+  const f = foot(deck, slides, i, look)
+  if (f.left || f.right) out.append(el('span', { className: 'foot' }, el('span', { textContent: f.left }), el('span', { textContent: f.right })))
+  return out
+}
+export const titleSize = (deck, font) => { let n = 64; while (n > 30 && fonts(font).some((f) => rows(deck.name, n, f) > 2)) n -= 2; return n }
+

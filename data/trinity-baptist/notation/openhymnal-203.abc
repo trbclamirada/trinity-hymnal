@@ -1,0 +1,14 @@
+X:1
+T:PRAISE MY SOUL
+M:2/4
+L:1/4
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S]  B B | B B | e d | c2 | B2 | A G | c B | G A | F2 | G G | G G | c B | B =A | B c | d e | G =A | B2 | e d | c B | e d | c B | c B | A F | E D | E2 |]
+[V:A] E E | D D | E B | (B A) | G2 | E E | E D | E F | D2 | D F | E D | C C | E E | D E | F E | E E | D2 | E3/2 E/ | E D | E F/G/ | A A | G F | E C | B, B, | B,2 |]
+[V:T] G, G, | A, A, | B, B, | (C D) | E2 | A, B, | A, F, | E, C | (B, A,) | G, D, | E, F, | G, C | C C | B, =A, | B, B, | C C | B,2 | B,3/2 B,/ | A, A, | G, F,/E,/ | F, B, | E D | C A, | G, F,/A,/ | G,2 |]
+[V:B] E, E, | F, F, | G, G, | A,2 | E,2 | C, E, | A,, B,, | C, F,, | B,,2 | =B,, _B,, | C, D, | E, =E, | F, ^F, | G, F, | B, G, | E, F, | B,,2 | G,3/2 G,,/ | A,, B,, | C,3/2 C,/ | D, D, | E, F,/G,/ | A, A,, | B,, B,, | E,2 |]

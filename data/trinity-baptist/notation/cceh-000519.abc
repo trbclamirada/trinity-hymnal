@@ -1,0 +1,15 @@
+X:1
+T:ARIEL
+%%metre 8.8.6.8.8.6
+M:3/4
+L:1/4
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | (A F) F | (F D) D | (D C) (D/ F/) | (F E) E | F3/4 G/4 A/ A/ B/ c/ | d2 (c/ e/) | e/ d/ c B | A2 (F/ G/) | A3/4 d/4 d A | B3/4 B/4 A (F/ G/) | A3/4 d/4 d A | B3/4 B/4 A (F/ E/) | D3/2 D/ D/ D/ | E3/2 E/ E/ E/ | F2 E | D2 |]
+[V:A] F | (F D) D | (D A,) A, | A,2 (A,/ D/) | (D C) C | D3/4 E/4 F/ D/ D/ G/ | F2 E | E/ E/ E D | C2 (D/ E/) | F3/4 F/4 F F | G3/4 G/4 F (D/ E/) | F3/4 F/4 F F | G3/4 G/4 F (D/ C/) | D3/2 B,/ B,/ B,/ | C3/2 C/ C/ C/ | D2 C | D2 |]
+[V:T] D | (D A,) A, | (A, F,) A, | G,2 (F,/ A,/) | A,2 A, | A,3/4 A,/4 A,/ D/ D/ A,/ | A,2 (A,/ C/) | C/ B,/ A, ^G, | A,2 A, | A,3/4 A,/4 A, D | D3/4 D/4 D A, | A,3/4 A,/4 A, D | D3/4 D/4 D (A,/ G,/) | F,3/2 F,/ F,/ F,/ | A,3/2 A,/ A,/ A,/ | A, A, G, | F,2 |]
+[V:B] D, | D,2 D, | D,2 F, | E,2 D, | A,,2 A,, | D,3/4 D,/4 D,/ F,/ G,/ E,/ | D,2 A,, | E,/ E,/ E, E, | A,,2 D, | D,3/4 D,/4 D, D, | G,3/4 G,/4 D, D, | D,3/4 D,/4 D, D, | G,3/4 G,/4 D, (D,/ A,,/) | B,,3/2 B,,/ B,,/ B,,/ | A,,3/2 A,,/ A,,/ A,,/ | (D,/ F,/ A,) A,, | D,2 |]

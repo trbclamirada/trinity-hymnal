@@ -1,0 +1,16 @@
+X:1
+T:SABBATH
+%%metre 7.7.7.7.7.7
+M:3/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G3/4 A/4 | B3/2 B/ c/ B/ | A2 F3/4 G/4 | A3/2 c/ B/ A/ | G2 G3/4 A/4 | B3/2 B/ c/ B/ | A2 d3/4 c/4 | B/ G/ F E | D2 d3/4 c/4 | B3/2 d/ c/ B/ | A2 B3/4 c/4 | d3/2 G/ c/ B/ | A2 d3/4 c/4 | B3/2 d/ c/ B/ | A2 B3/4 c/4 | (d/4 G/4) (A/4 c/4) B A | G2 |]
+[V:A] G3/4 G/4 | G3/2 G/ A/ G/ | F2 D3/4 D/4 | D3/2 F/ G/ D/ | D2 G3/4 G/4 | G3/2 G/ A/ G/ | F2 A3/4 A/4 | G/ E/ D ^C | D2 B3/4 A/4 | G3/2 G/ F/ G/ | F2 G3/4 G/4 | G3/2 G/ A/ G/ | F2 D3/4 D/4 | D3/2 G/ F/ G/ | F2 G3/4 G/4 | G/ G/ G F | G2 |]
+[V:T] B,3/4 C/4 | D3/2 D/ D/ D/ | D2 A,3/4 B,/4 | C3/2 A,/ D/ C/ | B,2 B,3/4 C/4 | D3/2 D/ D/ D/ | D2 D3/4 D/4 | D/ B,/ A, (A,/ G,/) | F,2 D3/4 D/4 | D3/2 D/ D/ D/ | D2 G,3/4 A,/4 | B,3/2 B,/ D/ D/ | D2 B,3/4 A,/4 | G,3/2 D/ D/ D/ | D2 G,3/4 A,/4 | B,/ E/ D C | B,2 |]
+[V:B] G,3/4 G,/4 | G,3/2 G,/ F,/ G,/ | D,2 D,3/4 D,/4 | D,3/2 D,/ D,/ D,/ | G,2 G,3/4 G,/4 | G,3/2 G,/ F,/ G,/ | D,2 F,3/4 F,/4 | G,/ G,/ A, A,, | D,2 D,3/4 F,/4 | G,3/2 B,/ A,/ G,/ | D,2 D,3/4 D,/4 | D,3/2 E,/ F,/ G,/ | D,2 D,3/4 F,/4 | G,3/2 B,/ A,/ G,/ | D,2 G,3/4 G,/4 | G,/ C,/ D, D, | G,,2 |]

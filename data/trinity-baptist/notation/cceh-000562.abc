@@ -1,0 +1,16 @@
+X:1
+T:CREATION
+%%metre 8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=155
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B3 B | c3 c | (d B) (G c) | (B2 A) (F/ G/) | (A B) (c d) | e3 d | (d c) (c B) | (B2 A) F | B3 B | c3 c | (d B) (G c) | (B2 A) (F/ G/) | (A B) (c d) | e3 d | (d c) (B A) | B3 F | F3 F | B3 B | c3 c | d3 c | (d e f) d | (c d e) c | (d e f) d | c3 F | F3 F | B3 B | c3 c | d3 c | (d e f) d | (c d e) c | B2 A2 | B3 |]
+[V:A] F | D3 F | F3 F | F2 G2 | F3 F | F2 F2 | F2 F- F | G2 G2 | F3 F | D3 F | F3 F | F2 G2 | F3 F | F2 F2 | F2 F- F | G2 (F E) | D3 F | F3 F | F3 D | F3 F | F3 F | F3 F | F3 F | F3 F | F3 F | F3 F | F3 D | F3 F | F3 F | F3 F | (G F E) G | F2 E2 | D3 |]
+[V:T] F, | F,3 B, | A,3 A, | B,2 (B, E) | (D2 C) (A,/ B,/) | (C B,) (A, B,) | C2 B,2 | G,2 (G, C) | C3 F, | F,3 B, | A,3 A, | B,2 (B, E) | (D2 C) (A,/ B,/) | (C B,) (A, B,) | C2 B,2 | (B, C) (D C) | B,3 F, | F,3 F, | B,3 B, | A,3 A, | B,3 A, | (B, C D) B, | (A, B, C) A, | (B, C D) B, | A,3 A, | A,3 C | B,3 B, | (A, B, C A,) | B,3 A, | B,3 B, | (B, =B, C) C | D2 C2 | B,3 |]
+[V:B] F, | B,,3 D, | F,3 F, | (B, D,) (E, C,) | F,3 F, | (E, D,) (C, B,,) | A,,2 B,,2 | E,2 =E,2 | F,3 F, | B,,3 D, | F,3 F, | (B, D,) (E, C,) | F,3 F, | (E, D,) (C, B,,) | A,,2 B,,2 | E,2 F,2 | B,,3 F, | F,3 F, | D,3 D, | F,3 F, | B,3 F, | F,3 F, | F,3 F, | F,3 F, | F,3 F, | (F, G, F,) E, | (D, C, D,) B,, | (F, G, A, F,) | (B, F, D,) F, | (B,, C, D,) B,, | (G, D, C,) E, | F,2 F,2 | B,,3 |]

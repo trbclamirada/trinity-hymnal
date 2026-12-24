@@ -1,0 +1,16 @@
+X:1
+T:JERUSALEM (PURDAY)
+%%metre CMD
+M:4/4
+L:1/4
+Q:1/4=115
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c | c3/2 B/ A c | B3/2 A/ G B | A F D G | (F2 E) c | c3/2 B/ A c | B3/2 A/ G B | A G F E | (G2 F) C | G3/2 F/ E C | B3/2 A/ G3/2 G/ | A A =B B | c3 c | c3/2 B/ A c | B3/2 A/ G B | A G F E | (G2 F) |]
+[V:A] A | A3/2 G/ F A | G3/2 F/ E G | F C D D | C3 C | C3/2 E/ F F | E3/2 F/ G E | F D C C | (E2 F) C | E3/2 F/ C C | C3/2 C/ C3/2 E/ | F F F F | E3 F | F3/2 F/ F F | E3/2 F/ E E | F D C C | C3 |]
+[V:T] C | C3/2 C/ C C | C3/2 C/ C C | C A, B, B, | (A,2 G,) G, | A,3/2 B,/ C A, | B,3/2 C/ D B, | C B, A, G, | (B,2 A,) C | C3/2 C/ B, (B,/ A,/) | G,3/2 F,/ E,3/2 C/ | C D D D | C3 A, | A,3/2 D/ C A, | B,3/2 C/ C C | C B, A, G, | (B,2 A,) |]
+[V:B] F, | F,3/2 F,/ F, F, | E,3/2 F,/ C, E, | F, F, B,, B,, | C,3 E, | F,3/2 G,/ A, F, | G,3/2 A,/ B, G, | F, B,, C, C, | (C,2 F,) C | B,3/2 A,/ G, (G,/ F,/) | E,3/2 F,/ C,3/2 C,/ | F, D, G, G, | C,3 F, | F,3/2 F,/ F, F, | G,3/2 A,/ B, G, | F, B,, C, C, | (C,2 F,) |]

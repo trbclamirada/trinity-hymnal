@@ -1,0 +1,15 @@
+X:1
+T:SOUND THE BATTLE CRY*
+%%metre 10.8.10.9+10.9.10.9
+M:4/4
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F F D3/4 E/4 F | G e d3/4 c/4 B | c d c3/4 A/4 F | G (G/ A/) F2 | F F D3/4 E/4 F | G e d3/4 c/4 B | d f B3/4 A/4 B/ c/ | d c B2 | d B d B | c3/4 =B/4 c3/4 e/4 d _B | d A B G | c3/4 B/4 A3/4 G/4 (F G/4 A/4 B/4 c/4) | d B d B | c3/4 =B/4 c3/4 e/4 d _B | d f B3/4 A/4 B/ c/ | d c B2 |]
+[V:A] D D B,3/4 C/4 D | E G F3/4 E/4 D | F F F3/4 F/4 F | =E E F2 | D D B,3/4 C/4 D | E G F3/4 E/4 D | F F D3/4 C/4 D/ E/ | F E D2 | F D F D | E3/4 D/4 E3/4 G/4 F D | ^F F G G | =E3/4 G/4 F3/4 E/4 F2 | F D F D | E3/4 D/4 E3/4 G/4 F D | F F D3/4 C/4 D/ E/ | F E D2 |]
+[V:T] B, B, F,3/4 F,/4 B, | B, B, B,3/4 B,/4 B, | A, B, A,3/4 C/4 A, | B, (B,/ C/) A,2 | B, B, B,3/4 B,/4 B, | B, B, B,3/4 B,/4 B, | B, B, B,3/4 C/4 B,/ B,/ | B, A, B,2 | B, B, B, B, | A,3/4 A,/4 A,3/4 A,/4 B, B, | A, D D B, | G,3/4 C/4 C3/4 B,/4 A,2 | B, B, B, B, | A,3/4 A,/4 A,3/4 A,/4 B, F, | B, B, B,3/4 C/4 B,/ B,/ | B, A, B,2 |]
+[V:B] B,, B,, B,,3/4 B,,/4 B,, | E, E, B,,3/4 B,,/4 B,, | F, F, F,3/4 F,/4 F, | C, C, F,2 | B,, B,, B,,3/4 B,,/4 B,, | E, E, B,,3/4 B,,/4 B,, | B,, D, G,3/4 G,/4 G,/ G,/ | F, F, B,,2 | B, B, B, B, | F,3/4 F,/4 F,3/4 F,/4 B, B, | D, D, G, G, | C,3/4 C,/4 C,3/4 C,/4 F,2 | B, B, B, B, | F,3/4 F,/4 F,3/4 F,/4 B, B,, | B,, D, G,3/4 G,/4 G,/ G,/ | F, F, B,,2 |]

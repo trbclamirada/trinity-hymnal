@@ -1,0 +1,16 @@
+X:1
+T:SWEETEST NAME
+%%metre 8.7.8.7 D
+M:3/4
+L:1/4
+Q:1/4=106
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C | F/ F/ A F | D/ D/ F D | C/ F/ A F | A G C | F/ F/ A F | D/ D/ F D | C/ F/ A F | G F c | d/ d/ d d | c/ A/ c c | d/ d/ c A | A G C | F/ F/ A F | D/ D/ F D | C/ F/ A F | G F |]
+[V:A] C | A,/ A,/ C C | B,/ B,/ D B, | C/ C/ C F | F E C | A,/ A,/ C C | B,/ B,/ D B, | C/ B,/ C A, | B, A, F | F/ F/ F F | F/ F/ F F | F/ F/ F F | F E C | A,/ A,/ C C | B,/ B,/ D B, | C/ C/ C A, | B, A, |]
+[V:T] C, | F,/ F,/ F, F, | F,/ F,/ F, F, | F,/ F,/ F, A, | C C C, | F,/ F,/ F, F, | F,/ F,/ F, F, | F,/ F,/ F, F, | E, F, A, | B,/ B,/ B, B, | A,/ C/ A, A, | B,/ B,/ A, C | C C C, | F,/ F,/ F, F, | F,/ F,/ F, F, | F,/ F,/ F, F, | E, F, |]
+[V:B] C, | F,,/ F,,/ F,, A,, | B,,/ B,,/ B,, B,, | A,,/ A,,/ F,, F,, | C, C, C, | F,,/ F,,/ F,, A,, | B,,/ B,,/ B,, B,, | A,,/ D,/ C, C, | C, F,, F, | B,,/ B,,/ B,, B,, | F,/ F,/ F, F, | B,,/ D,/ F, F, | C, C, C, | F,,/ F,,/ F,, A,, | B,,/ B,,/ B,, B,, | A,,/ A,,/ F,, D, | C, F,, |]

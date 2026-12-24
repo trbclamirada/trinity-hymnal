@@ -1,0 +1,15 @@
+X:1
+T:JEWETT
+%%metre 6.6.6.6
+M:4/4
+L:1/4
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B2 G (E/ G/) | F3/2 (A/4 G/4) F2 | G2 E (G/ B/) | B3/2 A/ G2 | e2 c (A/ c/) | B3/2 B/ G (E/ G/) | (B/ A/) F (A/ G/) E | (F2 B2) | B2 G (E/ G/) | F3/2 (A/4 G/4) F2 | G2 E (G/ B/) | B3/2 =B/ c2 | e2 c (A/ c/) | B3/2 B/ G (E/ G/) | B3/4 E/4 G2 F | E4 |]
+[V:A] G2 E E | D3/2 D/ D2 | E2 E (E/ G/) | G3/2 F/ E2 | A2 (A/ E/) (E/ A/) | G3/2 G/ E E | (G/ F/) D (F/ E/) E | D4 | G2 E E | D3/2 D/ D2 | E2 B, (E/ G/) | G3/2 G/ A2 | E2 (A/ E/) (E/ A/) | G3/2 G/ E E | G3/4 E/4 E2 D | E4 |]
+[V:T] B,2 (E/ B,/) (G,/ B,/) | B,3/2 B,/ B,2 | B,2 G, B, | B,3/2 D/ E2 | C2 (E/ A,/) (C/ E/) | E3/2 E/ B, (G,/ B,/) | B, B, B, (G,/ =A,/) | B,4 | B,2 (E/ B,/) (G,/ B,/) | B,3/2 B,/ B,2 | B,2 (G,/ B,/) (B,/ _D/) | _D3/2 D/ C2 | C2 (E/ A,/) (C/ E/) | E3/2 E/ B, (G,/ B,/) | E3/4 G,/4 B,2 A, | G,4 |]
+[V:B] E,2 E, E, | B,,3/2 B,,/ B,,2 | E,2 E, E, | B,,3/2 B,,/ E,2 | E,2 E, E, | E,3/2 E,/ E, E, | B,, B,, E, (E,/ C,/) | B,,4 | E,2 E, E, | B,,3/2 B,,/ B,,2 | E,2 E, E, | E,3/2 E,/ A,2 | A,2 A,, A,, | E,3/2 E,/ E, E, | B,,3/4 B,,/4 B,,2 B,, | E,4 |]

@@ -1,0 +1,16 @@
+X:1
+T:ST. THOMAS (WILLIAMS)
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | G G B (A/ G/) | A3 (B/ c/) | d (c/ B/) c B | A3 d | B G A D | G B d d | e (d/ c/) B A | G3 |]
+[V:A] B, | D D G (F/ E/) | F3 G | G G (E/ F/) G | F3 D | D D D D | D E F G | G A B F | D3 |]
+[V:T] G, | G, B, D D | D3 D | D D C D | D3 A, | G, G, F, A, | B, G, A, B, | C E D C | B,3 |]
+[V:B] G,, | B,, G,, G, D, | D,3 (G,/ A,/) | B, G, A, G, | D,3 F, | G, B,, D, F, | G, E, D, G, | C, A,, D, D, | G,,3 |]

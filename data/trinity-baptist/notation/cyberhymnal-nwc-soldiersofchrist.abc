@@ -1,0 +1,16 @@
+X:1
+T:SOLDIERS OF CHRIST
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=108
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A A3/4 A/4 d A | B3 z | B B3/4 B/4 e B | c3 z | A A3/4 A/4 d c | c B B2 | B B3/4 B/4 c A | d4 |]
+[V:A] F F3/4 F/4 D F | (G2 A2) | ^G G3/4 G/4 E G | A3 z | A G3/4 G/4 F A | A G (G A) | G G3/4 G/4 G G | F4 |]
+[V:T] A, A,3/4 A,/4 A, D | (D2 ^D2) | E E3/4 E/4 B, E | E3 z | D C3/4 C/4 D D | D D (D ^D) | E E3/4 E/4 E C | A,4 |]
+[V:B] D, D,3/4 D,/4 F, D, | (G,2 F,2) | E, E,3/4 E,/4 ^G, E, | (A,2 G,2) | F, E,3/4 E,/4 D, F, | G, G, (G, F,) | E, E,3/4 E,/4 A, A, | D,4 |]

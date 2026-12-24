@@ -1,0 +1,16 @@
+X:1
+T:ST. ASAPH (BAMBRIDGE)
+%%metre 8.7.8.7 D
+M:4/4
+L:1/4
+Q:1/4=110
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F F F3/2 G/ | A A A d | d B A B | A F E2 | F F F3/2 G/ | A A A d | c B e d | c z/ D/ A2 | A B c d | c3/2 c/ c ^G | A B c d | c B A2 | F F F3/2 G/ | A A A d | d B A B | F E D2 |]
+[V:A] D D D3/2 C/ | D E F F | G G D D | E D C2 | D D D3/2 C/ | D E F D | E E E F | E3/2 z/ C2 | F F F F | ^E3/2 F/ ^G E | F F F F | ^E E C2 | D D D3/2 C/ | D E F F | G G D D | D C D2 |]
+[V:T] A, A, A,3/2 A,/ | A, C D A, | B, D D F, | A, A, A,2 | A, A, A,3/2 A,/ | A, C D B, | A, ^G, A, A, | A, ^G, A,2 | C D C B, | (^G, z/ ^D,/) C C | C B, A, B, | ^G, G, F,2 | A, A, A,3/2 A,/ | A, C D A, | B, D D (F,/ G,/) | A,3/2 z/ F,2 |]
+[V:B] D, A,, D,3/2 E,/ | F, G, F, D, | G, G, F, B,, | C, D, A,,2 | D, A,, D,3/2 E,/ | F, G, F, B,, | E, D, C, D, | E, E, A,,2 | F, D, A,, B,, | C,3/2 z/ ^E, C, | F, D, C, B,, | C, C, F,2 | D, A,, D,3/2 E,/ | F, G, F, D, | G, G, F, B,, | A,, z/ G,/ D,2 |]

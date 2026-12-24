@@ -1,0 +1,15 @@
+X:1
+T:SPOHR (GERALD)
+%%metre 8.6.8.6
+M:3/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | B2 B | d2 G | B2 A | G2 B | (e d) B | c2 d | B3- | B2 B | A2 ^G | A2 B | c2 e | d2 c | B2 c | A2 A | G3- | G2 |]
+[V:A] D | G2 G | B2 G | G2 F | D2 G | G2 G | G2 F | G3- | G2 G | F2 E | F2 ^G | A2 A | A2 A | G2 G | G2 F | D3- | D2 |]
+[V:T] B, | D2 E | D2 E | D2 C | B,2 D | (C D) E | E2 D | D3- | D2 D | D2 B, | A,2 D | C2 ^C | D2 D | D2 E | C2 C | B,3- | B,2 |]
+[V:B] G, | G,2 E, | B,,2 C, | D,2 D, | G,2 G, | (C B,) E, | A,2 D, | G,3- | G,2 G, | D,2 D, | (D, C,) B,, | (A,, A,) G, | F,2 F, | G,2 C, | D,2 D, | G,,3- | G,,2 |]

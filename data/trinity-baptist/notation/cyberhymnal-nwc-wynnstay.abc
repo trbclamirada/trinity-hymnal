@@ -1,0 +1,16 @@
+X:1
+T:WYNNSTAY
+%%metre 8.4.8.4.8.8.8.4
+M:4/4
+L:1/4
+Q:1/4=115
+K:E
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E G B3/2 B/ | c B B G | E2 F3/2 F/ | G4 | E G B3/2 B/ | c B B G | e2 ^A3/2 A/ | B4 | G B e3/2 d/ | c B B G | B e c3/2 B/ | A G G F | E G B3/2 B/ | c B B G | E2 G F | E4 |]
+[V:A] B, E E3/2 E/ | E D E B, | C2 D3/2 D/ | E4 | B, E E3/2 E/ | E D E E | G2 F3/2 F/ | F4 | E F E3/2 E/ | E D E E | E E E3/2 E/ | D E E D | B, E E3/2 E/ | E D E B, | C2 E D | E4 |]
+[V:T] G, B, G,3/2 G,/ | A, F, G, E, | G,2 B,3/2 B,/ | B,4 | G, B, G,3/2 G,/ | A, F, G, B, | C2 C3/2 C/ | D4 | B, B, G,3/2 G,/ | A, F, G, B, | G, B, A,3/2 B,/ | B, B, B, B, | G, B, G,3/2 G,/ | A, F, G, E, | G,2 B, A, | G,4 |]
+[V:B] E, E, E,3/2 E,/ | A,, B,, E, E, | C,2 B,,3/2 B,,/ | E,4 | E, E, E,3/2 E,/ | A,, B,, E, E, | C,2 F,3/2 F,/ | B,,4 | E, D, C,3/2 B,,/ | A,, B,, E, E, | E, G, A,3/2 G,/ | F, E, B,, B,, | E, E, E,3/2 E,/ | A,, B,, E, E, | C,2 B,, B,, | E,4 |]

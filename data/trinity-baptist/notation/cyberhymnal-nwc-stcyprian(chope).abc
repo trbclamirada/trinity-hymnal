@@ -1,0 +1,16 @@
+X:1
+T:ST. CYPRIAN (CHOPE)
+%%metre 6.6.6.6
+M:4/4
+L:1/4
+Q:1/4=115
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F F G A | B2 F2 | d B G c | B2 A2 | F F E D | G2 F2 | B e d B | c2 B2 |]
+[V:A] D F E E | D2 D2 | F F E G | F2 F2 | F F E D | E2 F2 | D G F F | E2 D2 |]
+[V:T] B, B, B, C | F,2 B,2 | B, B, B, E | D2 C2 | B, B, B, B, | B,2 B,2 | B, B, B, B, | A,2 B,2 |]
+[V:B] B,, D, E, C, | B,,2 B,,2 | B,, D, E, C, | F,2 F,2 | D, D, G, F, | E,2 D,2 | G, E, B, D, | F,2 B,,2 |]

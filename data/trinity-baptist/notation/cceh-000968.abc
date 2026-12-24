@@ -1,0 +1,16 @@
+X:1
+T:SWEET STORY
+%%metre 11. 8. 12. 9.
+M:4/4
+L:1/4
+Q:1/4=100
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] (D/ E/) | F F/ F/ (F/ E/) F/ G/ | B A/ A/ A (G/ F/) | E C/ D/ (E/ c/) B/ ^G/ | A3 F/ G/ | (A/ d/) c/ B/ A F/ G/ | (A/ d/) c/ B/ A A/ A/ | B A/ F/ (A/ G/) F/ E/ | D3 |]
+[V:A] D | D D/ D/ C D/ E/ | (B,/ C/) D/ C/ D (E/ D/) | C A,/ B,/ (C/ E/) E/ E/ | E3 D/ D/ | D D/ D/ D D/ D/ | D D/ D/ (D/ F/) E/ D/ | D D/ D/ (F/ E/) D/ C/ | D3 |]
+[V:T] (F,/ G,/) | (A,/ D/) C/ B,/ (A,/ G,/) A,/ A,/ | G, F,/ G,/ A, A, | A, E,/ E,/ A, ^G,/ B,/ | C3 A,/ G,/ | (F,/ B,/) A,/ G,/ F, D,/ B,/ | A, G,/ G,/ (F,/ A,/) G,/ F,/ | G, F,/ F,/ B, A,/ G,/ | F,3 |]
+[V:B] D, | D, D,/ D,/ D, F,/ E,/ | D, D,/ E,/ F, (C,/ D,/) | A,, A,,/ A,,/ A,, E,/ E,/ | A,,3 D,/ D,/ | D, D,/ D,/ (D,/ C,/) B,,/ B,,/ | F,, G,,/ B,,/ D, D,/ D,/ | G,, A,,/ B,,/ G,, A,,/ A,,/ | D,3 |]

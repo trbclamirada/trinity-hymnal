@@ -1,0 +1,16 @@
+X:1
+T:ALL SAINTS OLD
+%%metre 8.7.8.7.7.7
+M:4/4
+L:1/4
+Q:1/4=108
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c G A A | G3/2 z/ E C | G (A/ B/) c B | A A G2 | c G A A | G3/2 z/ E C | G (A/ B/) c B | A A G2 | d d d (c/ d/) | e (d/ c/) d2 | c G (A/ B/) c | d d c2 |]
+[V:A] E G F F | D z/ F/ C C | D D C D | E (D/ C/) B,2 | C E F F | D z/ F/ C C | D D C D | E (D/ C/) B,2 | G A G G | G G G2 | E G F E | A (G/ F/) E2 |]
+[V:T] G, C C D | G, G, G, E, | G, (^F,/ G,/) G, G, | G, ^F, G,2 | G, C C D | G, G, G, E, | G, (^F,/ G,/) G, G, | G, ^F, G,2 | B, (D/ C/) B, (C/ B,/) | C (B,/ C/) B,2 | C C C C | C B, C2 |]
+[V:B] C, E, F, (D,/ C,/) | B,, G,, C, C, | B,, (D,/ G,/) E, D, | C, D, G,2 | E, C, F, (D,/ C,/) | B,, G,, C, C, | B,, (D,/ G,/) E, D, | C, D, G,,2 | G, ^F, (G,/ =F,/) (E,/ D,/) | C, (G,/ E,/) G,2 | A, E, F, A, | F, G, C,2 |]

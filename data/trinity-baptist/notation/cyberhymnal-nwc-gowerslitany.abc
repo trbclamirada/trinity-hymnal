@@ -1,0 +1,16 @@
+X:1
+T:GOWER’S LITANY
+%%metre 7.7.7.6
+M:4/4
+L:1/4
+Q:1/4=110
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F F E F | A3/2 E/ E2 | G G F G | B3/2 A/ A2 | A A d c | B F (A G) | F3/2 D/ F D | E2 D2 |]
+[V:A] D D C D | C3/2 C/ C2 | C C =C ^C | D3/2 D/ (D E) | F C D E | ^D F (F E) | D3/2 B,/ C B, | C2 D2 |]
+[V:T] A, A, A, A, | A,3/2 A,/ A,2 | A, A, A, A, | ^G,3/2 A,/ (A, =G,) | F, G, A, ^A, | B, B, (=C B,) | A,3/2 F,/ A, F, | G,2 F,2 |]
+[V:B] D, F, G, F, | A,,3/2 A,,/ E,2 | E, E, ^D, E, | ^E,3/2 F,/ (F, =E,) | D, E, F, F, | B,, ^D, E,2 | A,,3/2 B,,/ F,, B,, | A,,2 D,2 |]

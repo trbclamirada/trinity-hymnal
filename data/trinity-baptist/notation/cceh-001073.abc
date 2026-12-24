@@ -1,0 +1,16 @@
+X:1
+T:SANCTUARY
+%%metre 8.7.8.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D G B3/2 A/ | G E D D | D D D B | A G A2 | A B c c | G A B B | B B B d | ^c ^A B2 | d c B G | B A G E | G G G c | d (c/ d/) e2 | e d c3/2 B/ | A G F G | G G G B | A F G2 |]
+[V:A] D B, B,3/2 B,/ | C C C B, | (A,/ B,/) C B, B, | ^C C D2 | F =F E E | E _E D (D/ ^D/) | E ^E F D | E E F2 | F F G D | ^D D E B, | B, B, E E | =F F E2 | E =F E3/2 E/ | E E (D/ C/) B, | E _E D B, | C C B,2 |]
+[V:T] B, G, D,3/2 ^D,/ | E, F, G, G, | (F,/ G,/) A, G, G, | G, A,/- A,/ F,2 | F, ^G, A, A, | E, F, G, G, | B, B, D B, | ^A, ^C D2 | C C D B, | A, A, B, G, | =F, F, G, G, | B, (A,/ B,/) C2 | G, ^G, A,3/2 B,/ | C B, A, G, | A, ^A, B, G, | F, A, G,2 |]
+[V:B] G, D, G,,3/2 G,,/ | G,, G,, G,, B,, | D, D, G, G, | E,3/2 _E,/ D,2 | D, D, A,, (A,,/ B,,/) | C, C, G,, G,, | G, G, F, F, | F, F, B,2 | A, A, G, G, | F, F, E, E, | D, D, C, C, | G,, G,, C,2 | C, C, C,3/2 C,/ | C, ^C, D, E, | C, ^C, D, D, | D, D, G,,2 |]

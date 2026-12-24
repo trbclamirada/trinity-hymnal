@@ -1,0 +1,15 @@
+X:1
+T:MEDITATION (GOWER)
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:E
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | G G G G | G3/2 E/ E E | A A G F | B3 B | B B c G | B A G F | G E E D | E3 |]
+[V:A] E | E E E E | E3/2 B,/ B, B, | C E D D | E3 D | E E =F F | G F C C | B, B, C B, | B,3 |]
+[V:T] B, | B, B, B, B, | B,3/2 G,/ G, G, | F, C B, B, | B,3 A, | G, G, G, C | C C B, A, | E, G, A, A, | G,3 |]
+[V:B] E, | E, E, E, E, | B,,3/2 B,,/ B,, B,, | B,, B,, B, A, | G,3 F, | E, =D, C, C, | F, F,, G,, A,, | B,, B,, B,, B,, | E,3 |]

@@ -1,0 +1,16 @@
+X:1
+T:TIDINGS
+%%metre 11.10.11.10+9.11
+M:4/4
+L:1/4
+Q:1/4=140
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B2 D E | F3 F | F B d c | c2 B2 | B2 A G | F3 F | A G F E | D4 | D2 E3/2 E/ | F3 F | ^F G B A | A2 G2 | G2 A B | c2 F2 | A G F =E | F4 | A2 G F | B2 F2 | A2 G F | d4 | d2 e d | (d c) B G | F B c3/2 B/ | B4 |]
+[V:A] D2 B, B, | B,3 E | D F F E | E2 D2 | G2 F E | D3 F | E D C C | B,4 | B,2 C3/2 C/ | D3 D | D D ^F F | ^F2 G2 | =E2 F E | F2 F2 | D D C C | C4 | E2 E E | D2 F2 | E2 E E | D4 | F2 F F | E2 E E | D D E3/2 D/ | D4 |]
+[V:T] F,2 F, F, | F,3 A, | B, B, B, A, | A,2 B,2 | B,2 B, B, | B,3 B, | C B, A, A, | F,4 | B,2 A,3/2 G,/ | F,3 B, | A, B, D C | C2 B,2 | B,2 C C | C2 A,2 | C B, A, G, | A,4 | C2 B, A, | B,2 B,2 | C2 B, A, | B,4 | =B,2 B, B, | C2 G, B, | B, B, A,3/2 F,/ | F,4 |]
+[V:B] B,,2 B,, C, | D,3 C, | B,, D, F, F, | F,2 G,2 | E,2 E, E, | B,,3 D, | F, F, F,, F,, | B,,4 | B,,2 B,,3/2 B,,/ | B,,3 B,, | D, D, D, D, | D,2 G,,2 | C,2 C, B,, | A,,2 D,2 | B,, B,, C, C, | F,,4 | F,2 F, F, | B,,2 D,2 | F,2 F, F, | (B,,2 _A,2) | G,2 G, G, | C,2 E, E, | F, F, F,3/2 B,,/ | B,,4 |]

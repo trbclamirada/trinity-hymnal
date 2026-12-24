@@ -1,0 +1,16 @@
+X:1
+T:TELL ME THE OLD, OLD STORY
+%%metre 7. 6. 7. 6. D. with refrain
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E E3/4 F/4 G G | A2 G G | c c c (E3/4 ^F/4) | G3 G | c c (c/ B/) (A/ G/) | (A B) c A | G (F/ E/) D (G/ F/) | E4 | (D3/4 C/4) D3/4 E/4 F F | (E3/4 F/4) G2 G | (^F/ G/) (A/ B/) c F | G3 G | c c (c/ B/) (A/ G/) | (A B) c A | G (F/ E/) D (G/ F/) | E4 || E E3/4 F/4 G G | A2 G2 | B B3/4 c/4 d d | d2 c2 | e e3/4 d/4 c c | c2 A A | G c (B/ c/) d | c4 |]
+[V:A] C C3/4 D/4 E E | F2 E E | E E E (E3/4 ^D/4) | (E2 D) F | E E (E/ G/) (F/ E/) | (F G) A F | E (D/ C/) B, (E/ D/) | C4 | (B,3/4 A,/4) B,3/4 C/4 D D | (C3/4 D/4) E2 E | D D ^F D | D3 F | E E (E/ G/) (F/ E/) | (F G) A F | E (D/ C/) B, (E/ D/) | C4 || C C3/4 D/4 E E | F2 E2 | F F3/4 E/4 F F | F2 E2 | G G3/4 F/4 E G | F2 F F | E E (D/ E/) F | E4 |]
+[V:T] G, G,3/4 G,/4 C C | C2 C C | A, A, A, C | (C2 B,) G, | G, G, G, C | C2 C C | C G, G, G, | G,4 | G, G,3/4 G,/4 G, G, | G, C2 C | (A,/ B,/) (C/ B,/) A, C | B,3 G, | G, G, G, C | C2 C C | C G, G, G, | G,4 || G, G,3/4 G,/4 C C | C2 C2 | D D3/4 C/4 B, B, | B,2 C2 | C C3/4 G,/4 G, _B, | A,2 C C | C G, G, G, | G,4 |]
+[V:B] C, C,3/4 C,/4 C, C, | C,2 C, C, | A, A, A, A, | G,3 G, | C, C, C, C, | F,2 F, F, | G, G, G,, G,, | C,4 | G,, G,,3/4 G,,/4 G,, G,, | C, C,2 C, | D, D, D, D, | G,,3 G, | C, C, C, C, | F,2 F, F, | G, G, G,, G,, | C,4 || C, C,3/4 C,/4 C, C, | F,2 C,2 | G, G,3/4 G,/4 G, G, | G,2 C,2 | C, C,3/4 C,/4 C, C, | F,2 F, F, | G, G, G, G,, | C,4 |]

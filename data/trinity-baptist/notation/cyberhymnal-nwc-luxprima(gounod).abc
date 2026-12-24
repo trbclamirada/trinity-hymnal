@@ -1,0 +1,16 @@
+X:1
+T:LUX PRIMA (GOUNOD)
+%%metre 8.7.8.7.7.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G G G (B/ A/) | G F G D | B B B (d/ c/) | B A B2 | d G c c | (B/ A/) B/ c/ B A | A B c (B/ A/) | G A B2 | B c d (c/ B/) | A B c2 | e d c (B/ A/) | B A G2 |]
+[V:A] D D E E | D D D D | D ^D E (B/ A/) | G F G2 | G G G F | (G/ F/) G/ A/ G F | F G E F | D F G2 | G G G G | G G G2 | ^G G A =G | G F G2 |]
+[V:T] B, B, B, (D/ C/) | B, A, B, B, | B, A, G, E | D D D2 | D D E D | D D D D | C B, A, C | B, D D2 | D E =F (E/ D/) | C D C2 | B, B, C (D/ E/) | D C B,2 |]
+[V:B] G, F, E, C, | D, D, G, G, | G, F, E, C, | D, D, G,2 | B, B, A, A, | G, G, D, D, | D, D, D, D, | D, D, G,2 | G, G, G, G, | G, =F, E,2 | E, E, A,, (B,,/ C,/) | D, D, G,,2 |]

@@ -1,0 +1,16 @@
+X:1
+T:TELL ME THE STORY OF JESUS
+%%metre 8.7.8.7.D. (with refrain)
+M:4/4
+L:1/4
+Q:1/4=105
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G G3/4 F/4 E G3/4 A/4 | B2 G2 | B F3/4 G/4 A G3/4 F/4 | G4 | G G3/4 G/4 A B3/4 c/4 | B2 G2 | B F3/4 G/4 A G3/4 F/4 | E4 | c c3/4 c/4 e d3/4 c/4 | c2 B2 | B c3/4 B/4 A B3/4 A/4 | G4 | c c3/4 c/4 e d3/4 c/4 | c2 B2 | B F3/4 d/4 (d/ c/) B3/4 =A/4 | (B2 A2) || G G3/4 F/4 E G3/4 A/4 | B2 G2 | B F3/4 G/4 A G3/4 F/4 | G4 | G G3/4 G/4 A B3/4 c/4 | B2 G2 | B F3/4 G/4 A G3/4 F/4 | E4 |]
+[V:A] E E3/4 E/4 E E3/4 F/4 | G2 E2 | F D3/4 E/4 F E3/4 D/4 | E4 | E E3/4 E/4 E E3/4 E/4 | E2 E2 | F D3/4 E/4 F E3/4 D/4 | E4 | E E3/4 E/4 E E3/4 A/4 | A2 G2 | F A3/4 G/4 F D3/4 F/4 | E4 | E E3/4 E/4 E E3/4 A/4 | A2 G2 | F D3/4 F/4 (F/ E/) D3/4 E/4 | (D2 F2) || E E3/4 E/4 E E3/4 F/4 | G2 E2 | F D3/4 E/4 F E3/4 D/4 | E4 | E E3/4 E/4 E E3/4 E/4 | E2 E2 | F D3/4 E/4 F E3/4 D/4 | E4 |]
+[V:T] B, B,3/4 A,/4 G, B,3/4 B,/4 | E2 B,2 | D B,3/4 B,/4 B, B,3/4 B,/4 | B,4 | B, B,3/4 B,/4 A, G,3/4 A,/4 | G,2 B,2 | D B,3/4 B,/4 B, B,3/4 A,/4 | G,4 | A, A,3/4 A,/4 C C3/4 E/4 | E2 E2 | D D3/4 B,/4 B, B,3/4 B,/4 | B,4 | A, A,3/4 A,/4 C C3/4 E/4 | E2 E2 | D B,3/4 B,/4 (B,/ =A,/) B,3/4 C/4 | B,4 || B, B,3/4 A,/4 G, B,3/4 B,/4 | E2 B,2 | D B,3/4 B,/4 B, B,3/4 B,/4 | B,4 | B, B,3/4 B,/4 A, G,3/4 A,/4 | G,2 B,2 | D B,3/4 B,/4 B, B,3/4 A,/4 | G,4 |]
+[V:B] E, E,3/4 E,/4 E, E,3/4 E,/4 | E,2 E,2 | B,, B,,3/4 B,,/4 B,, B,,3/4 B,,/4 | E,4 | E, _D,3/4 D,/4 C, B,,3/4 A,,/4 | E,2 E,2 | B,, B,,3/4 B,,/4 B,, B,,3/4 B,,/4 | E,4 | A, A,3/4 A,/4 A, A,3/4 A,/4 | E,2 E,2 | B,, B,,3/4 B,,/4 B,, B,,3/4 B,,/4 | E,4 | A, A,3/4 A,/4 A, A,3/4 A,/4 | E,2 E,2 | F, F,3/4 F,/4 F, F,3/4 F,/4 | B,,4 || E, E,3/4 E,/4 E, E,3/4 E,/4 | E,2 E,2 | B,, B,,3/4 B,,/4 B,, B,,3/4 B,,/4 | E,4 | E, _D,3/4 D,/4 C, B,,3/4 A,,/4 | E,2 E,2 | B,, B,,3/4 B,,/4 B,, B,,3/4 B,,/4 | E,4 |]

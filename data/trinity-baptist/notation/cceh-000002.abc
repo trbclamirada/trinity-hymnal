@@ -1,0 +1,15 @@
+X:1
+T:TRINITY (DE GIARDINI)
+%%metre 6.6.4.6.6.6.4
+M:3/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c A F | (G F) E | F3 | F G A | (B/ c/ B) A | G3 | c A F | C3 | G A B | A3/2 G/ F | G A B | A3/2 G/ F | F A c | c3/2 d/ c | B A G | F3 |]
+[V:A] F F C | (D C) C | C3 | C C F | E G F | E3 | c A F | C3 | E F G | F3/2 E/ F | E F G | F3/2 E/ F | F A c | F3/2 F/ F | G F E | C3 |]
+[V:T] A, C C | (B, A,) G, | A,3 | A, C C | C2 C | C3 | C A, F, | C,3 | C C C | C3/2 B,/ A, | C C C | C3/2 B,/ A, | F, A, C | A,3/2 B,/ A, | D C B, | A,3 |]
+[V:B] F, F, A,, | (B,, C,) C, | F,,3 | F, E, F, | (G, E,) F, | C,3 | C A, F, | C,3 | C, C, C, | F,3/2 F,/ F, | C, C, C, | F,3/2 F,/ F, | F, A, C | F,3/2 F,/ F, | B,, C, C, | F,,3 |]

@@ -1,0 +1,16 @@
+X:1
+T:CHRIST LAG IN TODES BANDEN
+%%metre 8. 7. 8. 7. 7. 8. 7. 4.
+M:4/4
+L:1/4
+Q:1/4=108
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A2 G A | c d c B | A z/ A/ F G | A (G/ F/) E D | A2 G A | c d c B | A z/ A/ F G | A (G/ F/) E D | D F G D | D G A z/ A/ | d c d e | c B A z/ A/ | c A c G | F E D2 | A (G/ F/) E D |]
+[V:A] E2 E C | E G E2 | ^C z/ F/ D E | F D ^C D | E2 E C | E G E2 | ^C z/ F/ D E | F D ^C D | D D D (_B,/ C/) | B, D ^C z/ E/ | F E G E- | E E ^C z/ C/ | E D C E | D ^C D2 | F D ^C D |]
+[V:T] C2 B, A, | G, B, A, ^G, | A, z/ C/ _B, B, | C (_B,/ A,/) A, ^F, | C2 B, A, | G, B, A, ^G, | A, z/ C/ _B, B, | C (_B,/ A,/) A, ^F, | A, _B, C G, | A, D, E, z/ C/ | A, A, B, G, | A, ^G, A, z/ F,/ | G, F, E, C | A, A, ^F,2 | C (_B,/ A,/) A, ^F, |]
+[V:B] A,,2 E, F, | C, G,, A,, E, | A,, z/ F,/ _B,, G,, | F,, G,, A,, D, | A,,2 E, F, | C, G,, A,, E, | A,, z/ F,/ _B,, G,, | F,, G,, A,, D, | D, _B,, G,, G, | D, _B,, A,, z/ A,/ | D, A, G, C, | z/ D,/ E, A,, z/ F,/ | C, D, A,, C, | (F,,/ G,,/) A,, D,2 | F,, G,, A,, D, |]

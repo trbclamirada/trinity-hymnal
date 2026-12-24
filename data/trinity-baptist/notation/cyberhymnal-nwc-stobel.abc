@@ -1,0 +1,16 @@
+X:1
+T:STOBEL
+%%metre 6.6.4.6.6.6.4
+M:4/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D2 E F | G A B2 | d2 G d | c B A2 | d2 F E | D3 z | D2 G =F | E D E2 | E2 A G | F E F2 | A2 d c | B A B2 | G2 G F | G4 |]
+[V:A] B,2 C C | B, D D2 | D2 B, D | E D D2 | D2 D ^C | D3 z | B,2 B, D | C B, C2 | ^C2 C E | D ^C D2 | D2 D D | D E ^D2 | B,2 E D | D4 |]
+[V:T] G,2 G, A, | G, F, G,2 | F,2 G, G, | G, G, F,2 | G,2 A, G, | F,3 z | G,2 G, G, | G, G, G,2 | A,2 A, A, | A, A, A,2 | F,2 G, F, | G, E, F,2 | G,2 C A, | B,4 |]
+[V:B] G,,2 C, A,, | E, D, G,2 | D,2 E, B,, | C, G,, D,2 | B,,2 A,, A,, | D,3 z | G,,2 G,, B,, | C, G, C,2 | A,,2 A,, ^C, | D, A, D,2 | D,2 B,, D, | G,, C, B,,2 | E,2 C, D, | G,,4 |]

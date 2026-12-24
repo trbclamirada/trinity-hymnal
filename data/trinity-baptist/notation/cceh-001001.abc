@@ -1,0 +1,15 @@
+X:1
+T:VOX DILECTI
+%%metre 8.6.8.6
+M:4/4
+L:1/4
+K:Gm
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | D G G A | B3/2 B/ A A | G G G G | ^F3 D | D G G A | B3/2 c/ A d | c B A G | D3 D | [K:G] D B A G | G E (D D) | G A/ B/ c (B/ A/) | A3 A | d3/2 c/ B B | e3/2 d/ c A | G B d3/2 F/ | G3 |]
+[V:A] D | B, D D C | D3/2 D/ C E | D D C E | D3 D | D D E E | D3/2 D/ D D | G D E =E | D3 (D/ C/) | [K:G] B, D C B, | E C (B, A,) | B, C/ D/ (E/ F/) G | F3 D | D3/2 D/ D E | E3/2 E/ E (E/ F/) | G G F3/2 D/ | D3 |]
+[V:T] D, | G, B, B, A, | F,3/2 F,/ A, C | B, B, G, C | A,3 A, | B, B, B, C | B, G, A, A, | G, G, A, (A,/ G,/) | ^F,3 =B,/ A,/ | [K:G] G,3/2 D,/ (E,/ F,/) G, | G, G, (G, A,) | G, G,/ F,/ (G,/ A,/) (B,/ C/) | D3 (F,/ G,/) | A,3/2 A,/ G, (^G,/ A,/) | B,3/2 B,/ A, C | B, D C3/2 C/ | B,3 |]
+[V:B] D, | G,, G,, G,, F,, | B,,3/2 B,,/ F,, F, | G, G, E, C, | D,3 ^F, | G, G, E, C, | G,, G, F, F, | E, D, C, ^C, | D,3 D, | [K:G] G, G,,/- G,,/ G,, G,, | C, E, (G, F,) | E, E,/ D,/ C, G, | D,3 (D,/ E,/) | F,3/2 F,/ G, (E,/ F,/) | ^G,3/2 G,/ A, C, | D, D, D,3/2 D,/ | G,,3 |]

@@ -1,0 +1,16 @@
+X:1
+T:FOR YOU AND FOR ME
+%%metre 11.7.11.7+4.7.11.7
+M:6/8
+L:1/4
+Q:1/4=90
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c3/4 B/4 A/ A/ G/ A/ | B/ A/ F/ F/ E | A/ A/ A/ c3/4 B/4 A/ | B3 | c3/4 B/4 A/ A/ G/ A/ | B/ A/ F/ F/ E | A/ A/ d/ c3/4 A/4 B/ | A2- A/ E/ | B- B3/2 c/ | (A B/ c3/2) | B/ B/ B/ c/4 c3/4 =d/ | (e =d/ _d3/2) | c3/4 B/4 A/ A/ G/ A/ | B/ A/ F/ F/ E | A/4 A3/4 d/ c/4 A3/4 B/ | A3 |]
+[V:A] E3/4 D/4 C/ E/ D/ C/ | D/ D/ D/ D/ C | E/ E/ E/ =D3/4 D/4 D/ | E3 | E3/4 D/4 C/ E/ D/ C/ | D/ D/ D/ D/ C | E/ E/ F/ E3/4 C/4 D/ | C2- C/ E/ | B- G/ G c/ | (A G/ A3/2) | G/ G/ B/ =A/4 A3/4 _A/ | (G A/ B3/2) | E3/4 D/4 C/ E/ D/ C/ | D/ D/ D/ D/ C | E/4 E3/4 F/ E/4 C3/4 D/ | C3 |]
+[V:T] A,3/4 A,/4 A,/ A,/ E,/ E,/ | F,/ F,/ A,/ A,/ A, | C/ C/ C/ A,3/4 A,/4 B,/ | G,3 | A,3/4 A,/4 A,/ A,/ E,/ E,/ | F,/ F,/ A,/ A,/ A, | A,/ A,/ A,/ A,3/4 A,/4 G,/ | A,2- A,/ z/ | z D/ D E/ | (C E/- E3/2) | E/ E/ E/ E/4 E3/4 B,/ | (B, B,/ E3/2) | A,3/4 A,/4 A,/ A,/ E,/ E,/ | F,/ F,/ A,/ A,/ A, | A,/4 A,3/4 A,/ A,/4 A,3/4 G,/ | A,3 |]
+[V:B] A,,3/4 A,,/4 A,,/ C,/ B,,/ A,,/ | D,/ D,/ D,/ A,,/ A,, | A,/ A,/ A,/ F,3/4 F,/4 F,/ | E,3 | A,,3/4 A,,/4 A,,/ C,/ B,,/ A,,/ | D,/ D,/ D,/ A,,/ A,, | C,/ C,/ D,/ E,3/4 E,/4 E,/ | A,,2- A,,/ z/ | z E,/ E, E/ | (C E,/ A,3/2) | B,/ B,/ G,/ F,/4 F,3/4 B,/ | (E, F,/ G,3/2) | A,,3/4 A,,/4 A,,/ C,/ B,,/ A,,/ | D,/ D,/ D,/ A,,/ A,, | C,/4 C,3/4 D,/ E,/4 E,3/4 E,/ | A,,3 |]
