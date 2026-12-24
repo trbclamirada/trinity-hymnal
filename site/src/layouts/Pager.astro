@@ -6,13 +6,14 @@ const { groups, short } = Astro.props
 ---
 <div class="split">
   <nav class:list={['jump', { short }]} aria-label="Sections">
-    <button type="button" class="all" aria-pressed="false" hidden>Show all</button>
+    <button type="button" class="all" hidden>Show one</button>
     {groups.map((g, i) => <>{g.under && g.under !== groups[i - 1]?.under && <b>{g.under}</b>}<a href={`#${g.id}`} data-under={g.under || undefined}>{g.head}</a></>)}
   </nav>
   <div class="pages">
     <div class="turn" hidden>
       <a rel="prev"><span aria-hidden="true">←</span> <span class="word">Previous</span></a>
       <input type="text" aria-label="Section" placeholder="All sections" autocomplete="off" spellcheck="false" inputmode={short ? 'none' : undefined} />
+      <button type="button" class="every" aria-label="Show one section">One</button>
       <a rel="next"><span class="word">Next</span> <span aria-hidden="true">→</span></a>
     </div>
     <slot />
@@ -21,7 +22,7 @@ const { groups, short } = Astro.props
 <script is:inline>
   {
     const nav = document.querySelector('.split > .jump'), secs = [...document.querySelectorAll('.pages > section')], links = [...nav.querySelectorAll('a')], all = nav.querySelector('.all')
-    const split = nav.parentElement, bar = split.querySelector('.turn'), box = bar.querySelector('input'), prev = bar.querySelector('[rel=prev]'), next = bar.querySelector('[rel=next]')
+    const split = nav.parentElement, bar = split.querySelector('.turn'), box = bar.querySelector('input'), back = bar.querySelector('.every'), prev = bar.querySelector('[rel=prev]'), next = bar.querySelector('[rel=next]')
     const key = 'only:' + location.pathname
     let every = true, cur, held = -1
     // Previous or next: a link to that section, or a dead one at either end
@@ -36,7 +37,8 @@ const { groups, short } = Astro.props
       box.value = box.dataset.now = every ? '' : links[i]?.textContent || ''
       for (const s of secs) s.hidden = !every && s !== sec
       for (const a of links) if (!every && a.hash === '#' + sec.id) { a.setAttribute('aria-current', 'true'); const n = nav.getBoundingClientRect(), r = a.getBoundingClientRect(); if (r.top < n.top || r.bottom > n.bottom) nav.scrollTop += r.top - n.top - n.height / 3; if (r.left < n.left || r.right > n.right) nav.scrollLeft += r.left - n.left - 16 } else a.removeAttribute('aria-current')
-      all.setAttribute('aria-pressed', every)
+      split.dataset.every = every
+      all.textContent = every ? 'Show one' : 'Show all'; back.textContent = every ? 'One' : 'All'; back.setAttribute('aria-label', every ? 'Show one section' : 'Show all sections')
       try { sessionStorage[key] = every ? '' : sec.id } catch {}
     }
     const target = () => document.getElementById(decodeURIComponent(location.hash.slice(1)))
@@ -52,7 +54,13 @@ const { groups, short } = Astro.props
     }
     if (secs.length > 1) {
       all.hidden = bar.hidden = false; split.classList.add('ready')
-      all.addEventListener('click', () => { every = !every; held = -1; show(cur); if (every) spy(); else top() })
+      // The section being read stays where it is on the screen when the others come in round it
+      all.addEventListener('click', () => {
+        const was = cur.getBoundingClientRect().top
+        every = !every; show(cur)
+        if (every) { scrollBy(0, cur.getBoundingClientRect().top - was); held = scrollY } else top()
+      })
+      back.addEventListener('click', () => all.click())
       addEventListener('hashchange', () => follow(true))
       for (const a of links) a.addEventListener('click', () => { if (a.hash === location.hash) follow(true) })
       let last; try { last = sessionStorage[key] } catch {}
@@ -69,7 +77,7 @@ const { groups, short } = Astro.props
   import { combobox } from '../lib/dropdown.js'
   const nav = document.querySelector('.split.ready > .jump'), box = document.querySelector<HTMLInputElement>('.turn input')!
   if (nav) {
-    const all = nav.querySelector<HTMLButtonElement>('.all')!, every = () => all.getAttribute('aria-pressed') === 'true'
+    const all = nav.querySelector<HTMLButtonElement>('.all')!, split = nav.parentElement!, every = () => split.dataset.every === 'true'
     const plain = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase()
     let group = ''
     const secs = [...nav.querySelectorAll<HTMLElement>('b, a')].flatMap((x) => {
@@ -86,6 +94,12 @@ const { groups, short } = Astro.props
       if (!words.length) return [{ label: 'All sections', group: '', on: every(), pick: () => { if (!every()) all.click(); box.blur() } }, ...out]
       return out.length ? out : [{ label: 'No section matches', group: '', on: false, stay: true, pick: () => {} }]
     }, () => { box.value = box.dataset.now! }, true)
+    // Opened on a phone, the bar goes to the top of the screen, for the longest list; again once the keyboard is up, which moves the page
+    const pin = () => { const y = split.getBoundingClientRect().top + scrollY; if (document.activeElement === box && scrollY < y) scrollTo(0, y) }
+    box.parentElement!.addEventListener('click', () => {
+      if (!matchMedia('(max-width: 60rem), (pointer: coarse)').matches) return
+      pin(); window.visualViewport?.addEventListener('resize', pin, { once: true })
+    })
     // On a touch screen the box empties for typing, with the section as its hint: selected text there gets handles that cover the list
     if (matchMedia('(pointer: coarse)').matches) {
       const hint = box.placeholder

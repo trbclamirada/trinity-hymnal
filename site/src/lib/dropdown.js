@@ -16,7 +16,7 @@ function menu(box, field, rows, first, glued) {
   function place() {
     const r = box.getBoundingClientRect(), v = window.visualViewport, end = v ? v.offsetTop + v.height : innerHeight, below = end - r.bottom - 12, // above a phone's keyboard
       above = r.top - 12, up = below < 200 && above > below
-    if (glued) { list.style.maxHeight = `${Math.max(160, Math.min(360, below))}px`; return }
+    if (glued) { list.style.maxHeight = `${Math.max(160, below)}px`; return }
     Object.assign(list.style, { minWidth: `${r.width}px`, maxHeight: `${Math.min(360, up ? above : below)}px`, left: `${Math.max(8, Math.min(r.left, innerWidth - list.offsetWidth - 8))}px`, top: up ? 'auto' : `${r.bottom + 4}px`, bottom: up ? `${innerHeight - r.top + 4}px` : 'auto' })
   }
   function fill() {
