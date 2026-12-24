@@ -1,6 +1,6 @@
 // A hymn as slides: a title, then each verse as words or as engraved music. Runs in the browser. One design,
 // 1280 x 720 px, draws the thumbnails, the show, the presenter's previews and the PowerPoint.
-// A deck is what src/lib/deck.js gives for a hymn; a look is { font, bg, name, verse, count }.
+// A deck is what src/lib/deck.js gives for a hymn; a look is { font, bg, name, verse, count, italic }; `italic` is for refrains, on slides of words.
 export const W = 1280, H = 720, WIDE = 1120
 const BODY = 600, LEAD = 1.35, MAX = 60, WHOLE = 44, MIN = 34
 export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '000000', ink: 'F2F3F6' } }
@@ -67,6 +67,9 @@ function inWorker(job) {
   if (!worker) return here(job)
   return new Promise((done, fail) => { jobs.set(++last, { job, done, fail }); worker.postMessage({ id: last, job }) })
 }
+/** The Amen after verse `v`, as the engraver's option: 'add' one, or 'none'. Words that end with an Amen of their own ("Hallelujah! Amen.") keep that one, as 'written', and get no second. */
+const OWN = /(?:^|[.,;:!?]\s*)amen[^\p{L}]*$/iu
+const amenAfter = (set, v, wanted) => (OWN.test((set.refrain?.length ? set.refrain : set.stanzas[v]).at(-1)) ? 'written' : wanted && set.amen ? 'add' : 'none')
 /** A verse engraved, once: what is asked for while it is under way waits for the same one. */
 function engrave(set, verse, amen, font) {
   const k = JSON.stringify([set.abc, set.transpose, set.stanzas[verse], verse, amen, font])
@@ -83,13 +86,13 @@ function engrave(set, verse, amen, font) {
   return engraved.get(k)
 }
 /** Engraves a tune's verses before they are asked for, as `build` will want them. One at a time, so that anything the reader asks for waits for one verse at most. Stops when `go()` is false. */
-export async function warm(set, font, go) {
+export async function warm(set, font, amen, go) {
   const n = set.stanzas.length
-  for (let v = 0; v < n; v++) { while (asked && go()) await new Promise((r) => setTimeout(r, 200)); if (!go()) return; await engrave(set, v, !!set.amen && v === n - 1, font) }
+  for (let v = 0; v < n; v++) { while (asked && go()) await new Promise((r) => setTimeout(r, 200)); if (!go()) return; await engrave(set, v, amenAfter(set, v, amen && v === n - 1), font) }
 }
 let asked = 0 // builds with music under way
 
-/** `o` is { mode: 'words' | 'music', tune, verses, font }. A slide has `v`, the verse it belongs to. */
+/** `o` is { mode: 'words' | 'music', tune, verses, font, amen }; `amen` is whether to end with one. A slide has `v`, the verse it belongs to. */
 export async function build(deck, o) {
   if (o.mode !== 'music') return make(deck, o)
   asked++; try { return await make(deck, o) } finally { asked-- }
@@ -100,14 +103,14 @@ async function make(deck, o) {
   slides.push({ kind: 'title', credits: [set.tune, ...set.credits, ...deck.copyright, ...(o.mode === 'music' ? [set.source] : [])].filter(Boolean) })
   for (const v of o.verses) {
     if (o.mode === 'music') {
-      const { systems, warnings: w } = await engrave(set, v, !!set.amen && v === last, o.font)
+      const { systems, warnings: w } = await engrave(set, v, amenAfter(set, v, o.amen && v === last), o.font)
       w.forEach((x) => warnings.add(x))
       const alt = [...set.stanzas[v], ...(set.refrain || [])].join(' / ')
       for (let i = 0; i < systems.length; i += 2) slides.push({ kind: 'music', v, systems: systems.slice(i, i + 2), label: label(v), alt })
     } else {
       for (const lines of chunks(set.stanzas[v], o.font)) slides.push({ kind: 'words', v, lines: [...lines], label: label(v) })
-      if (set.refrain?.length) for (const lines of chunks(set.refrain, o.font)) slides.push({ kind: 'words', v, lines: [...lines], label: 'Refrain', italic: true })
-      if (set.amen && v === last) slides.at(-1).lines.push('Amen.')
+      if (set.refrain?.length) for (const lines of chunks(set.refrain, o.font)) slides.push({ kind: 'words', v, lines: [...lines], label: 'Refrain', refrain: true })
+      if (amenAfter(set, v, o.amen && v === last) === 'add') slides.at(-1).lines.push('Amen.')
     }
   }
   const words = slides.filter((s) => s.kind === 'words'), music = slides.filter((s) => s.kind === 'music')
@@ -134,7 +137,7 @@ export function draw(deck, slides, i, look, px) {
     no.style.fontSize = cqw(72); name.style.fontSize = cqw(titleSize(deck, look.font)); box.append(no, name)
     s.credits.forEach((c, n) => { const p = el('p', { textContent: c }); p.style.cssText = `font-size:${cqw(20)};opacity:.75;${n ? '' : `margin-top:${cqw(36)}`}`; box.append(p) })
   } else if (s.kind === 'words') {
-    for (const l of s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${px ? `${px}px` : cqw(s.size)};${s.italic ? 'font-style:italic' : ''}`; box.append(p) }
+    for (const l of s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${px ? `${px}px` : cqw(s.size)};${s.refrain && look.italic ? 'font-style:italic' : ''}`; box.append(p) }
   } else for (const b of s.boxes) {
     const d = el('div', { innerHTML: b.svg })
     d.style.cssText = `position:absolute;left:${cqw(b.x)};top:${cqw(b.y)};width:${cqw(b.w)}`

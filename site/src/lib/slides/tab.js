@@ -10,7 +10,7 @@ export function setupSlides() {
   const data = document.querySelector('#deck'); if (!data) return
   const deck = JSON.parse(data.textContent), panel = document.querySelector('#p-slides'), form = panel.querySelector('form'), f = form.elements
   const $ = (q) => panel.querySelector(q), thumbs = $('.thumbs'), msg = $('#deckmsg'), note = $('#decknote'), verses = $('#verses'), uses = ['#present', '#window', '#enqueue', '#pptx'].map($), save = $('#pptx')
-  let run = 0, slides = null, ready = false
+  let run = 0, slides = null, ready = false, amen // amen: whether the slides were made with one
   known(deck)
   const tune = () => +(f.tune?.value ?? 0), set = () => deck.settings[tune()]
   const chosen = () => [...verses.querySelectorAll('input:checked')].map((x) => +x.value)
@@ -24,10 +24,11 @@ export function setupSlides() {
     verses.hidden = set().stanzas.length < 2
     set().stanzas.forEach((_, i) => verses.append(el('label', {}, el('input', { type: 'checkbox', value: String(i), checked: !off.has(String(i)) }), String(i + 1))))
   }
-  function fill() { const s = settings(); f.bg.value = s.bg; f.font.value = s.font; for (const k of ['name', 'verse', 'count']) f[k].checked = s[k] }
+  function fill() { const s = settings(); f.bg.value = s.bg; f.font.value = s.font; for (const k of ['name', 'verse', 'count', 'amen', 'italic']) f[k].checked = s[k] }
   async function refresh() {
     const me = ++run, mode = f.mode.value, s = set(), look = settings()
-    slides = null; for (const b of uses) b.disabled = true
+    f.italic.disabled = mode === 'music' || !s.refrain?.length; f.italic.parentElement.classList.toggle('off', f.italic.disabled)
+    slides = null; amen = look.amen; for (const b of uses) b.disabled = true
     const about = [!s.abc && 'Only the words: no openly licensed notation was found for this tune.', mode === 'music' && s.unsure && 'This tune is an unsure match for the book’s. Compare it with the page before using it.', look.font && !installed(look.font) && `“${look.font}” is not on this computer, so another font shows here. The PowerPoint will still ask for it.`]
     const tell = (...x) => { note.textContent = [...about, ...x].filter(Boolean).join(' ') }
     tell()
@@ -35,14 +36,14 @@ export function setupSlides() {
     msg.textContent = mode === 'music' ? 'Engraving…' : ''
     try {
       await document.fonts.ready
-      const b = await build(deck, { mode, tune: tune(), verses: chosen(), font: look.font }); if (me !== run) return
+      const b = await build(deck, { mode, tune: tune(), verses: chosen(), font: look.font, amen }); if (me !== run) return
       slides = b.slides
       if (b.warnings.length) tell(`Words that did not fit the notes: ${b.warnings.slice(0, 3).join('; ')}${b.warnings.length > 3 ? '…' : ''}`)
       paint(); msg.textContent = `${slides.length} slides`; for (const x of uses) x.disabled = false
     } catch (e) { if (me === run) { console.error(e); thumbs.replaceChildren(); msg.textContent = `Could not make these slides: ${e.message}` } }
   }
   const paint = () => slides && thumbs.replaceChildren(...slides.map((s, i) => { const b = el('button', { type: 'button', onclick: () => start(i, 'here') }, draw(deck, slides, i, settings())); b.setAttribute('aria-label', `Present from slide ${i + 1}${s.label ? `, ${s.label}` : ''}`); return b }))
-  const start = (i, how) => { const from = document.activeElement; show(entry(), i, how, () => { fill(); paint(); queued(); from?.focus?.() }) }
+  const start = (i, how) => { const from = document.activeElement; show(entry(), i, how, () => { fill(); if (settings().amen === amen) paint(); else refresh(); queued(); from?.focus?.() }) }
   function queued() {
     const q = queue(), box = $('#queued'); box.hidden = !q.length
     box.replaceChildren(el('b', { textContent: 'Queue' }), ...q.map((x, i) => el('span', {}, el('a', { href: `/${x.id}/#slides`, textContent: x.title }), el('button', { type: 'button', textContent: '×', title: `Take ${x.title} out of the queue`, onclick: () => setQueue(q.filter((_, j) => j !== i)) }))), el('button', { type: 'button', textContent: 'Clear', onclick: () => setQueue([]) }))
@@ -51,8 +52,9 @@ export function setupSlides() {
   form.addEventListener('change', (e) => {
     const n = e.target.name
     if (n === 'bg') { setting({ bg: f.bg.value }); return paint() }
-    if (n === 'name' || n === 'verse' || n === 'count') { setting({ [n]: e.target.checked }); return paint() }
+    if (n === 'name' || n === 'verse' || n === 'count' || n === 'italic') { setting({ [n]: e.target.checked }); return paint() }
     if (n === 'font') return
+    if (n === 'amen') setting({ amen: f.amen.checked })
     if (n === 'mode') setting({ mode: f.mode.value })
     if (n === 'tune') options()
     refresh()
@@ -90,7 +92,7 @@ export function setupSlides() {
       const b = [...document.querySelectorAll('.asslides[data-mode=music]')].find((x) => x.offsetParent), s = b && deck.settings[+b.dataset.tune]
       if (!s?.abc || document.hidden) return
       const go = () => !!b.offsetParent && !document.hidden // left for another tab, it stops, and goes on when back
-      try { for (const font of new Set(['', settings().mode === 'music' ? settings().font : ''])) await warm(s, font, go) } catch (e) { console.warn('slides ahead of time:', e) } // '' is Quick Slides'
+      try { for (const font of new Set(['', settings().mode === 'music' ? settings().font : ''])) await warm(s, font, settings().amen, go) } catch (e) { console.warn('slides ahead of time:', e) } // '' is Quick Slides'
     }, 800)
   }
   addEventListener('view', ahead); document.addEventListener('visibilitychange', ahead); ahead()

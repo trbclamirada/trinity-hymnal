@@ -64,6 +64,7 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
         <fieldset id="verses"><legend>Verses</legend></fieldset>
         <fieldset><legend>Background</legend><label><input type="radio" name="bg" value="light" />Light</label><label><input type="radio" name="bg" value="dark" />Dark</label></fieldset>
         <fieldset><legend>On each slide</legend><label><input type="checkbox" name="name" />Hymn name</label><label><input type="checkbox" name="verse" />Verse</label><label><input type="checkbox" name="count" />Slide number</label></fieldset>
+        <fieldset><legend>Words</legend><label><input type="checkbox" name="amen" />Amen at the end</label><label><input type="checkbox" name="italic" />Refrains in italics</label></fieldset>
         <label>Font <input name="font" placeholder="Standard" autocomplete="off" spellcheck="false" /></label>
       </form>
       <div class="opts"><button type="button" class="primary" id="present">Present here</button><button type="button" class="primary" id="window">Present in a second window</button><button type="button" id="enqueue">Add to queue</button><button type="button" id="pptx">Download PowerPoint</button><span class="small" id="deckmsg" role="status"></span></div>

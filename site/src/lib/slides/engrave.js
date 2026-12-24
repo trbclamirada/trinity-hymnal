@@ -4,7 +4,7 @@ import { toHtml } from 'hast-util-to-html'
 import { lineBreaks } from '../engraving.js'
 const HEAD = /^(?:[TCSZO]:|%%(?:metre|composer|harmonizer|words|source|translator|tune)\b).*\n/gm
 
-/** `fontFamily` is CSS, or undefined for the engraver's own. */
+/** `amen` is the engraver's option. `fontFamily` is CSS, or undefined for the engraver's own. */
 export async function engraveVerse({ set, verse, amen, fontFamily }) {
   const { engraveAbc, underlayAbc } = M
   // Fitted alone a verse usually sits better, but some fit only by the phrases all the verses share (pulpweaver4-music#85)
@@ -18,7 +18,7 @@ export async function engraveVerse({ set, verse, amen, fontFamily }) {
   }
   // With the words set, the headers go: they would print as a credit under every verse (pulpweaver4-music#86)
   const abc = fit.abc.replace(HEAD, ''), o = {
-    staffWidth: 860, transpose: set.transpose, amen: amen ? 'add' : 'none', omitStanzaNumbers: true, showChords: false, lyricSize: 2.6, systemPadding: 0.4,
+    staffWidth: 860, transpose: set.transpose, amen, omitStanzaNumbers: true, showChords: false, lyricSize: 2.6, systemPadding: 0.4,
     ...(fontFamily && { fontFamily }),
   }
   const e = await engraveAbc(abc, { ...o, forcedBreaks: await lineBreaks(M, abc, [lines], o) })

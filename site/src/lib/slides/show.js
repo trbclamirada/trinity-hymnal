@@ -33,7 +33,7 @@ export function show(first, start, how, done, apart) {
         x.deck = await deckOf(x.id)
         x.tune = x.deck.settings[x.tune] ? x.tune : 0
         const n = x.deck.settings[x.tune].stanzas.length, verses = x.verses?.filter((v) => v < n)
-        const b = await build(x.deck, { mode: modeOf(x), tune: x.tune, verses: verses?.length ? verses : [...Array(n).keys()], font: look.font })
+        const b = await build(x.deck, { mode: modeOf(x), tune: x.tune, verses: verses?.length ? verses : [...Array(n).keys()], font: look.font, amen: look.amen })
         x.slides = b.slides; x.warnings = b.warnings; x.error = ''; x.thumbs = new Map()
       } catch (e) { console.error(e); x.error = e.message; x.slides = [] }
       return x
@@ -85,6 +85,10 @@ export function show(first, start, how, done, apart) {
     paint()
   }
   function flip(k) { look = { ...look, [k]: !look[k] }; setting({ [k]: look[k] }); redraw() }
+  function flipAmen() { // the slides are made again; those still being made, once they are
+    look = { ...look, amen: !look.amen }; setting({ amen: look.amen }); paint()
+    for (const x of list) x.making?.then(() => remake(x))
+  }
   function flipBg() { look = { ...look, bg: look.bg === 'dark' ? 'light' : 'dark' }; setting({ bg: look.bg }); redraw() }
   const redraw = () => { for (const x of list) x.thumbs = new Map(); paint() }
   function flipMusic() {
@@ -113,7 +117,7 @@ export function show(first, start, how, done, apart) {
   const withKey = (b, key) => { b.setAttribute('aria-keyshortcuts', key); b.append(' ', el('kbd', { textContent: key })); return b }
   const switches = [
     ['music', 'Music', flipMusic, 'M'], ['name', 'Hymn name', () => flip('name'), 'N'], ['verse', 'Verse', () => flip('verse'), 'V'],
-    ['count', 'Slide number', () => flip('count'), 'C'], ['bg', 'Dark', flipBg, 'D'], ['black', 'Blank screen', () => { black = !black; paint() }, 'B'],
+    ['count', 'Slide number', () => flip('count'), 'C'], ['amen', 'Amen', flipAmen, 'A'], ['italic', 'Italic refrain', () => flip('italic'), 'I'], ['bg', 'Dark', flipBg, 'D'], ['black', 'Blank screen', () => { black = !black; paint() }, 'B'],
   ].map(([k, t, f, key]) => { return { k, b: withKey(button(t, f, { title: `${t} (${key})` }), key) } })
   const bar = el('div', { className: 'switches' }, ...switches.map((s) => s.b))
   const say = el('p', { className: 'say small' }); say.setAttribute('role', 'status')
@@ -150,7 +154,7 @@ export function show(first, start, how, done, apart) {
     for (const st of [!inWindow && stage, win?.stage].filter(Boolean)) { st.className = `stage ${look.bg}${black ? ' black' : ''}`; st.replaceChildren(slideOf(cur, at, touch && st === stage)) }
     if (!inWindow) html.dataset.show = black ? 'dark' : look.bg // what shows around the dialog, beside a notch
     const on = { ...look, music: modeOf(cur) === 'music', bg: look.bg === 'dark', black }
-    for (const { k, b } of switches) { b.setAttribute('aria-pressed', !!on[k]); if (k === 'music') b.disabled = !!cur.deck && !set?.abc }
+    for (const { k, b } of switches) { b.setAttribute('aria-pressed', !!on[k]); if (k === 'music') b.disabled = !!cur.deck && !set?.abc; if (k === 'italic') b.disabled = !!cur.deck && (on.music || !set?.refrain?.length) }
     say.textContent = [lost, note].filter(Boolean).join(' ')
     if (!inWindow) { dlg.className = `show ${look.bg}`; return }
     ui.reopen.hidden = !!win
@@ -188,6 +192,7 @@ export function show(first, start, how, done, apart) {
     ['Find a hymn…', () => ask('hymns'), 'O'], ['Jump to a hymn from this session…', () => ask('jump'), 'J'],
     ['Next slide', () => step(1), 'L'], ['Previous slide', () => step(-1), 'H'], ['First slide', first$, 'gg'], ['Last slide', last$, 'G'], [modeOf(cur) === 'music' ? 'Hide the music for this hymn' : 'Show the music for this hymn', flipMusic, 'M'],
     [look.name ? 'Hide the hymn name' : 'Show the hymn name', () => flip('name'), 'N'], [look.verse ? 'Hide the verse' : 'Show the verse', () => flip('verse'), 'V'], [look.count ? 'Hide the slide number' : 'Show the slide number', () => flip('count'), 'C'],
+    [look.amen ? 'Leave out the Amen' : 'End with an Amen', flipAmen, 'A'], [look.italic ? 'Refrains upright' : 'Refrains in italics', () => flip('italic'), 'I'],
     [look.bg === 'dark' ? 'Light background' : 'Dark background', flipBg, 'D'], [black ? 'Show the slide again' : 'Blank the screen', () => { black = !black; paint() }, 'B'],
     ...(inWindow ? [[win ? 'Bring the slide window forward' : 'Open the slide window', () => popup()]] : []), ['Full screen', () => fullscreen(true), 'F'], ['Exit the presentation', end],
   ]
@@ -244,7 +249,7 @@ export function show(first, start, how, done, apart) {
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key
     const act = {
       ArrowRight: () => step(1), ArrowDown: () => step(1), PageDown: () => step(1), ' ': () => step(1), Enter: () => step(1), ArrowLeft: () => step(-1), ArrowUp: () => step(-1), PageUp: () => step(-1), Backspace: () => step(-1),
-      Home: first$, End: last$, l: () => step(1), h: () => step(-1), o: () => { window.focus(); ask('hymns') }, '/': () => { window.focus(); ask('hymns') }, j: () => { window.focus(); ask('jump') }, ':': () => { window.focus(); ask('commands') }, m: flipMusic, n: () => flip('name'), v: () => flip('verse'), c: () => flip('count'), d: flipBg, b: () => { black = !black; paint() }, '.': () => { black = !black; paint() },
+      Home: first$, End: last$, l: () => step(1), h: () => step(-1), o: () => { window.focus(); ask('hymns') }, '/': () => { window.focus(); ask('hymns') }, j: () => { window.focus(); ask('jump') }, ':': () => { window.focus(); ask('commands') }, m: flipMusic, n: () => flip('name'), v: () => flip('verse'), c: () => flip('count'), a: flipAmen, i: () => flip('italic'), d: flipBg, b: () => { black = !black; paint() }, '.': () => { black = !black; paint() },
       f: () => fullscreen(true), Escape: () => { if (!inWindow) end() },
     }[k] || (/^[1-9]$/.test(k) && (() => verse(+k)))
     if (act) { stop(); act() }

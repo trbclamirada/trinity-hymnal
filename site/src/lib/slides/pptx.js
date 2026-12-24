@@ -27,7 +27,7 @@ export async function powerpoint(deck, slides, look, mode) {
       { text: deck.name, options: { fontSize: pt(titleSize(deck, look.font)), breakLine: true } }, { text: ' ', options: { fontSize: pt(20), breakLine: true } },
       ...s.credits.map((t) => ({ text: t, options: { fontSize: pt(20), breakLine: true } })),
     ], { ...base, x: inch(80), y: inch(40), w: inch(WIDE), h: inch(640), align: 'center', valign: 'middle' })
-    else if (s.kind === 'words') sl.addText(s.lines.map((t) => ({ text: t, options: { breakLine: true } })), { ...base, x: inch(80), y: inch(30), w: inch(WIDE), h: inch(620), align: 'center', valign: 'middle', fontSize: pt(s.size), italic: !!s.italic, lineSpacingMultiple: 1.1 })
+    else if (s.kind === 'words') sl.addText(s.lines.map((t) => ({ text: t, options: { breakLine: true } })), { ...base, x: inch(80), y: inch(30), w: inch(WIDE), h: inch(620), align: 'center', valign: 'middle', fontSize: pt(s.size), italic: !!(s.refrain && look.italic), lineSpacingMultiple: 1.1 })
     else for (const [n, b] of s.boxes.entries()) sl.addImage({ data: await picture(b, c.ink), x: inch(b.x), y: inch(b.y), w: inch(b.w), h: inch(b.h), altText: n ? 'Music, continued' : `Music with the words: ${s.alt}` })
     const f = foot(deck, slides, i, look)
     if (f.left) sl.addText(f.left, { ...base, x: inch(38), y: inch(676), w: inch(850), h: inch(28), fontSize: pt(19), transparency: 35 })

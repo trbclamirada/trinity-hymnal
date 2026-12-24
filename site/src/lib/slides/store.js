@@ -1,7 +1,7 @@
 // What the reader chose for slides, and the queue of hymns to sing, kept in this browser
 const read = (k, d) => { try { return JSON.parse(localStorage[k]) ?? d } catch { return d } }
 const write = (k, v) => { try { localStorage[k] = JSON.stringify(v) } catch {} }
-const NONE = { mode: 'words', font: '', bg: '', name: true, verse: true, count: true }
+const NONE = { mode: 'words', font: '', bg: '', name: true, verse: true, count: true, amen: true, italic: false }
 /** The settings; no `bg` chosen means the site's theme. */
 export const settings = () => { const s = { ...NONE, ...read('slides', {}) }; return { ...s, bg: s.bg || document.documentElement.dataset.theme || 'light' } }
 export const setting = (change) => write('slides', { ...read('slides', {}), ...change })
