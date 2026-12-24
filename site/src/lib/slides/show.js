@@ -1,7 +1,7 @@
 // Presenting. `here`: the slides fill this screen. `window`: they fill a second window, for a projector, and this screen
 // becomes the controller: the slide showing, the next one, a grid around it, the queue and the switches.
 // Either way hymns can be found, shown and queued without leaving.
-import { build, draw, el } from './build.js'
+import { build, draw, fill, el } from './build.js'
 import { settings, setting as save, queue, setQueue, session, remember } from './store.js'
 import { dropdown, vimMove } from '../dropdown.js'
 import { loadRows, find, item as match } from '../search.js'
@@ -18,8 +18,10 @@ export function show(first, start, how, done, apart) {
   let list = known < 0 ? [first, ...saved] : saved.map((x, i) => (i === known ? first : x))
   list = list.map((x) => ({ ...x }))
   if (!apart) remember(list)
-  let look = { ...settings(), ...apart }, cur = list[Math.max(0, known)], at = start, black = false, over = false, note = apart ? 'Engraving…' : '', lost = '', turn = 0
-  const began = Date.now(), inWindow = how === 'window'
+  let look = { ...settings(), ...apart }, cur = list[Math.max(0, known)], at = start, black = false, over = false, note = apart?.mode === 'music' ? 'Engraving…' : '', lost = '', turn = 0
+  const began = Date.now(), inWindow = how === 'window', touch = matchMedia('(pointer: coarse)').matches
+  // An iPhone has no full screen for pages. There the page behind can scroll, which makes the browser shrink its bars
+  const barred = touch && !inWindow && !document.fullscreenEnabled && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches, html = document.documentElement, top = scrollY
 
   // --- Each hymn's slides, made as they are needed
   const modeOf = (x) => (x.deck?.settings[x.tune]?.abc ? x.mode || look.mode : 'words')
@@ -126,12 +128,12 @@ export function show(first, start, how, done, apart) {
       el('section', { className: 'right' }, el('h2', { textContent: 'Next' }), ui.next, ui.grid),
     )
   } else {
-    ui.bar = el('div', { className: 'bar' }, button('←', () => step(-1), { title: 'Back (H or ←)' }), button('→', () => step(1), { title: 'Next (L or →)' }), bar, ...finders(), button('Full screen', () => fullscreen(), { title: 'Full screen (F)' }), button('Close', end))
+    ui.bar = el('div', { className: 'bar' }, button('←', () => step(-1), { title: 'Back (H or ←)', className: 'turns' }), button('→', () => step(1), { title: 'Next (L or →)', className: 'turns' }), bar, el('div', { className: 'finds' }, ...finders(), button('Full screen', () => fullscreen(true), { title: 'Full screen (F)', hidden: !document.fullscreenEnabled && !barred })), button('Close', end, { className: 'end' }))
     root.append(stage, ui.bar, say)
   }
 
   const choosing = () => !!root.querySelector('.meta [aria-expanded=true]') // an open list isn't redrawn under the reader
-  function slideOf(x, i) { return x?.slides?.[i] ? draw(x.deck, x.slides, i, look) : el('div', { className: `slide empty ${look.bg}` }) }
+  function slideOf(x, i, full) { return x?.slides?.[i] ? draw(x.deck, x.slides, i, look, full && fill(x.slides, stage.clientWidth - 24, stage.clientHeight - 56, look.font)) : el('div', { className: `slide empty ${look.bg}` }) }
   function thumb(p) { // drawn once, then moved
     if (!p) return el('div', { className: 'slide empty' })
     if (!p.x.thumbs.has(p.i)) p.x.thumbs.set(p.i, slideOf(p.x, p.i))
@@ -140,7 +142,8 @@ export function show(first, start, how, done, apart) {
   function paint() {
     if (over) return
     const set = cur.deck?.settings[cur.tune], s = cur.slides?.[at]
-    for (const st of [!inWindow && stage, win?.stage].filter(Boolean)) { st.className = `stage ${look.bg}${black ? ' black' : ''}`; st.replaceChildren(slideOf(cur, at)) }
+    for (const st of [!inWindow && stage, win?.stage].filter(Boolean)) { st.className = `stage ${look.bg}${black ? ' black' : ''}`; st.replaceChildren(slideOf(cur, at, touch && st === stage)) }
+    if (!inWindow) html.dataset.show = black ? 'dark' : look.bg // what shows around the dialog, beside a notch
     const on = { ...look, music: modeOf(cur) === 'music', bg: look.bg === 'dark', black }
     for (const { k, b } of switches) { b.setAttribute('aria-pressed', !!on[k]); if (k === 'music') b.disabled = !!cur.deck && !set?.abc }
     say.textContent = [lost, note].filter(Boolean).join(' ')
@@ -181,7 +184,7 @@ export function show(first, start, how, done, apart) {
     ['Next slide', () => step(1), 'L'], ['Previous slide', () => step(-1), 'H'], [modeOf(cur) === 'music' ? 'Hide the music for this hymn' : 'Show the music for this hymn', flipMusic, 'M'],
     [look.name ? 'Hide the hymn name' : 'Show the hymn name', () => flip('name'), 'N'], [look.verse ? 'Hide the verse' : 'Show the verse', () => flip('verse'), 'V'], [look.count ? 'Hide the slide number' : 'Show the slide number', () => flip('count'), 'C'],
     [look.bg === 'dark' ? 'Light background' : 'Dark background', flipBg, 'D'], [black ? 'Show the slide again' : 'Blank the screen', () => { black = !black; paint() }, 'B'],
-    ...(inWindow ? [[win ? 'Bring the slide window forward' : 'Open the slide window', () => popup()]] : []), ['Full screen', () => fullscreen(), 'F'], ['End the presentation', end],
+    ...(inWindow ? [[win ? 'Bring the slide window forward' : 'Open the slide window', () => popup()]] : []), ['Full screen', () => fullscreen(true), 'F'], ['End the presentation', end],
   ]
   function sessionHymns() { // the queue in its order, then the others, the last shown first
     const seen = new Map(session().map((x) => [x.id, x])), queued = new Set(list.map((x) => x.id))
@@ -233,14 +236,15 @@ export function show(first, start, how, done, apart) {
     const act = {
       ArrowRight: () => step(1), ArrowDown: () => step(1), PageDown: () => step(1), ' ': () => step(1), Enter: () => step(1), ArrowLeft: () => step(-1), ArrowUp: () => step(-1), PageUp: () => step(-1), Backspace: () => step(-1),
       Home: () => open(cur, 0), End: () => open(cur, -1), l: () => step(1), h: () => step(-1), o: () => { window.focus(); ask('hymns') }, '/': () => { window.focus(); ask('hymns') }, j: () => { window.focus(); ask('jump') }, ':': () => { window.focus(); ask('commands') }, m: flipMusic, n: () => flip('name'), v: () => flip('verse'), c: () => flip('count'), d: flipBg, b: () => { black = !black; paint() }, '.': () => { black = !black; paint() },
-      f: () => fullscreen(), Escape: () => { if (!inWindow) end() },
+      f: () => fullscreen(true), Escape: () => { if (!inWindow) end() },
     }[k] || (/^[1-9]$/.test(k) && (() => verse(+k)))
     if (act) { stop(); act() }
   }
 
   // --- The screens
   let win = null, lock, idle, was = false
-  function fullscreen() {
+  function fullscreen(asked) {
+    if (barred) { if (asked) { note = 'Swipe up on the slide to shrink the browser’s bars. To be rid of them, use Share, then Add to Home Screen, and open the hymnal from there.'; paint() } return }
     const e = inWindow ? win?.stage : root, d = e?.ownerDocument; if (!e) return
     if (d.fullscreenElement) return d.exitFullscreen()
     e.requestFullscreen?.().then(() => { was = true; d.defaultView.navigator.keyboard?.lock?.(['Escape']).catch(() => {}) }).catch(() => {}) // without it (iPhone), the show still fills the window
@@ -265,7 +269,8 @@ export function show(first, start, how, done, apart) {
     w.addEventListener('pagehide', () => { if (win === mine) { win = null; if (!over) { lost = 'The slide window was closed.'; paint() } } })
     lost = ''; paint(); setTimeout(() => { if (d.fullscreenElement || (w.innerHeight >= w.screen.height)) tip.hidden = true }, 800)
   }
-  const wake = () => { root.classList.remove('idle'); clearTimeout(idle); idle = setTimeout(() => root.classList.add('idle'), 2500) }
+  // Under a finger the bar stays away until a swipe, then long enough to reach for it
+  const wake = () => { root.classList.remove('idle'); clearTimeout(idle); idle = setTimeout(() => root.classList.add('idle'), touch ? 4000 : 2500) }
   const awake = async () => { try { if (document.visibilityState === 'visible') lock = await navigator.wakeLock?.request('screen') } catch {} }
   const bye = () => win?.w.close()
   const tick = setInterval(() => { if (ui.clock) ui.clock.textContent = `${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}  ·  ${time(Date.now() - began)}` }, 500)
@@ -273,15 +278,18 @@ export function show(first, start, how, done, apart) {
     if (over) return; over = true
     removeEventListener('keydown', keys, true); removeEventListener('pagehide', bye); document.removeEventListener('fullscreenchange', left); document.removeEventListener('visibilitychange', awake)
     clearTimeout(idle); clearInterval(tick); lock?.release().catch(() => {}); bye(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {})
-    dlg.close(); dlg.remove(); done()
+    removeEventListener('resize', paint); dlg.close(); dlg.remove(); if (!inWindow) { delete html.dataset.show; delete html.dataset.barred }
+    done(); if (barred) scrollTo(0, top)
   }
-  let x0 = null
+  let x0 = null, y0 = null // where one finger came down
   stage.addEventListener('click', (e) => step(e.clientX < innerWidth / 3 ? -1 : 1))
-  stage.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX }, { passive: true })
-  stage.addEventListener('touchend', (e) => { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) { e.preventDefault(); step(dx < 0 ? 1 : -1) } })
-  root.addEventListener('pointermove', wake); dlg.addEventListener('cancel', (e) => { e.preventDefault(); if (!ask$.hidden) shut(); else if (!inWindow) end() })
+  stage.addEventListener('touchstart', (e) => { [x0, y0] = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : [null, null] }, { passive: true })
+  stage.addEventListener('touchmove', (e) => { if (x0 === null) return; const dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0; if (e.cancelable && !(barred && Math.abs(dy) > Math.abs(dx))) e.preventDefault(); if (Math.hypot(dx, dy) > 15) wake() }, { passive: false }) // or the browser takes a tap soon after for the end of a scroll
+  stage.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(e.changedTouches[0].clientY - y0)) { e.preventDefault(); step(dx < 0 ? 1 : -1) } })
+  root.addEventListener('pointermove', (e) => { if (e.pointerType !== 'touch') wake() }); ui.bar?.addEventListener('pointerdown', wake); dlg.addEventListener('cancel', (e) => { e.preventDefault(); if (!ask$.hidden) shut(); else if (!inWindow) end() })
   addEventListener('keydown', keys, true); addEventListener('pagehide', bye); document.addEventListener('fullscreenchange', left); document.addEventListener('visibilitychange', awake)
-  document.body.append(dlg); dlg.showModal(); dlg.focus(); wake(); awake(); paint()
+  if (touch && !inWindow) addEventListener('resize', paint); if (barred) html.dataset.barred = ''
+  document.body.append(dlg); dlg.showModal(); dlg.focus(); if (touch) root.classList.add('idle'); else wake(); awake(); paint()
   if (inWindow) popup(); else fullscreen()
   open(cur, start).then(makeAll)
 }

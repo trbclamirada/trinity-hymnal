@@ -73,10 +73,11 @@ export function setupSlides() {
   }, (cancel) => { const t = f.font.value.trim(); if (!cancel && (!t || installed(t))) setFont(t); else f.font.value = settings().font }) // half a name isn't taken
   if (window.queryLocalFonts) navigator.permissions?.query({ name: 'local-fonts' }).then((x) => { if (x.state === 'granted') f.font.addEventListener('focus', () => { if (!local) listFonts() }, { once: true }) }).catch(() => {})
   $('#present').addEventListener('click', () => start(0, 'here')); $('#window').addEventListener('click', () => start(0, 'window'))
-  // The Music tab's button: that tune with its notes, every verse, in the site's theme. Of the settings only what each slide shows is used
-  for (const b of document.querySelectorAll('.score .asslides')) {
+  // Quick Slides, on the Words and Music tabs: every verse from the first (slide 0 is the title), in the site's theme. Of the settings only what each slide shows is used
+  for (const b of document.querySelectorAll('.asslides')) {
     b.disabled = false
-    b.addEventListener('click', () => show({ ...entry(), tune: +b.dataset.tune, verses: null, mode: 'music' }, 0, 'here', () => b.focus(), { mode: 'music', font: '', bg: document.documentElement.dataset.theme || 'light' }))
+    const { mode, tune } = b.dataset
+    b.addEventListener('click', () => show({ ...entry(), tune: +tune, verses: null, mode }, 1, 'here', () => b.focus(), { mode, font: '', bg: document.documentElement.dataset.theme || 'light' }))
   }
   $('#enqueue').addEventListener('click', () => { const q = queue(), x = entry(), i = q.findIndex((y) => y.id === x.id); setQueue(i < 0 ? [...q, x] : q.map((y, j) => (j === i ? x : y))); msg.textContent = i < 0 ? 'Added to the queue.' : 'Updated in the queue.' })
   save.addEventListener('click', async () => {

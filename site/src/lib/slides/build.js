@@ -16,14 +16,22 @@ const fonts = (name) => (name ? [fontOf(name).css] : ['Georgia', fontOf('').css]
 /** Whether a font is on this computer: it measures unlike at least one of two fallbacks. */
 export const installed = (name) => { const w = (f) => { pen.font = `40px ${f}`; return pen.measureText('mmmMWgqil1&@').width }; return ['monospace', 'serif'].some((f) => w(`"${name.replace(/"/g, '')}", ${f}`) !== w(f)) }
 const width = (s, size, font) => { pen.font = `${size}px ${font}`; return pen.measureText(s).width * 1.04 }
-function rows(line, size, font) {
+function rows(line, size, font, wide = WIDE) {
   let n = 1, x = 0
   const sp = width(' ', size, font)
-  for (const w of line.split(/\s+/)) { const d = width(w, size, font); if (x && x + sp + d > WIDE) { n++; x = d } else x += (x ? sp : 0) + d }
+  for (const w of line.split(/\s+/)) { const d = width(w, size, font); if (x && x + sp + d > wide) { n++; x = d } else x += (x ? sp : 0) + d }
   return n
 }
 const whole = (lines, size, font) => fonts(font).every((f) => lines.every((l) => rows(l, size, f) === 1))
 const fits = (lines, size, font) => fonts(font).every((f) => lines.reduce((n, l) => n + rows(l, size, f), 0) * size * LEAD <= BODY)
+/** For a phone: the largest px size at which every slide of words fits `w` x `h`, lines unbroken; if that is under 18, up to 22 with them broken. */
+export function fill(slides, w, h, font) {
+  const all = slides.filter((s) => s.kind === 'words'), f = fontOf(font).css
+  const ok = (size, whole) => all.every((s) => { const n = s.lines.map((l) => rows(l, size, f, w)); return s.lines.every((l, i) => (whole ? n[i] === 1 && width(l, size, f) <= w : true)) && n.reduce((a, b) => a + b, 0) * size * LEAD <= h })
+  const best = (from, whole) => { let size = from; while (size > 10 && !ok(size, whole)) size--; return size }
+  const one = best(96, true)
+  return one >= 18 ? one : Math.max(one, best(22, false))
+}
 function halve(line) {
   const mid = line.length / 2, at = [...line.matchAll(/[.;:!?,]?\s+/g)].map((m) => [Math.abs(m.index - mid) - (m[0].trim() ? 25 : 0), m.index + m[0].length]).sort((a, b) => a[0] - b[0])[0]
   return at ? [line.slice(0, at[1]).trim(), line.slice(at[1]).trim()] : null
@@ -106,20 +114,21 @@ export async function build(deck, o) {
 const names = (deck) => [deck.number, deck.name].filter(Boolean).join('  ')
 /** The two ends of a slide's bottom line, as the look asks for them. The title slide already has the name. */
 export const foot = (deck, slides, i, look) => ({ left: look.name && i ? names(deck) : '', right: [look.verse && slides[i].label, look.count && `${i + 1} / ${slides.length}`].filter(Boolean).join('  ·  ') })
-export function draw(deck, slides, i, look) {
+/** With `px`, a slide of words is not 16:9 but as large as its box, in that size (`fill`). */
+export function draw(deck, slides, i, look, px) {
   const s = slides[i], box = el('div')
   if (s.kind === 'title') {
     const no = el('p', { textContent: deck.number ?? '' }), name = el('p', { textContent: deck.name })
     no.style.fontSize = cqw(72); name.style.fontSize = cqw(titleSize(deck, look.font)); box.append(no, name)
     s.credits.forEach((c, n) => { const p = el('p', { textContent: c }); p.style.cssText = `font-size:${cqw(20)};opacity:.75;${n ? '' : `margin-top:${cqw(36)}`}`; box.append(p) })
   } else if (s.kind === 'words') {
-    for (const l of s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${cqw(s.size)};${s.italic ? 'font-style:italic' : ''}`; box.append(p) }
+    for (const l of s.lines) { const p = el('p', { textContent: l }); p.style.cssText = `font-size:${px ? `${px}px` : cqw(s.size)};${s.italic ? 'font-style:italic' : ''}`; box.append(p) }
   } else for (const b of s.boxes) {
     const d = el('div', { innerHTML: b.svg })
     d.style.cssText = `position:absolute;left:${cqw(b.x)};top:${cqw(b.y)};width:${cqw(b.w)}`
     d.firstElementChild.style.width = '100%'; box.append(d)
   }
-  const out = el('div', { className: `slide ${look.bg}` }, box)
+  const out = el('div', { className: `slide ${look.bg}${px && s.kind === 'words' ? ' fill' : ''}` }, box)
   if (look.font) out.style.fontFamily = fontOf(look.font).css
   const f = foot(deck, slides, i, look)
   if (f.left || f.right) out.append(el('span', { className: 'foot' }, el('span', { textContent: f.left }), el('span', { textContent: f.right })))

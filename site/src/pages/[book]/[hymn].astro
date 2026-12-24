@@ -28,6 +28,7 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
     <div class="cols">
      <div>
       <div class="words panel" id="p-words" role="tabpanel" aria-labelledby="t-words">
+        {deck && <div class="quick"><button type="button" class="asslides" data-tune="0" data-mode="words" disabled title="Show the words as slides, from the first verse">Quick Slides</button></div>}
         {s0.stanzas?.length ? s0.stanzas.map((st, i) => <>
           <p class="st"><b>{s0.stanzas.length > 1 ? i + 1 : ''}</b><span>{st.map((l) => <>{l}<br /></>)}</span></p>
           {i === refrainAt && <p class="st refrain"><b></b><span><i>Refrain</i><br />{s0.refrain.map((l) => <>{l}<br /></>)}</span></p>}
@@ -37,7 +38,7 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
     {players.length > 0 && <section class="play panel" id="p-music" role="tabpanel" aria-labelledby="t-music" hidden>
       {players.length > 1 && <div class="panels sub" role="tablist" aria-label="Tunes">{players.map((p, i) => <button type="button" role="tab" id={`t-tune${i}`} aria-controls={`p-tune${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{p.s.tune || p.s.variant || `Setting ${i + 1}`}</button>)}</div>}
       {players.map((p, i) => <div id={`p-tune${i}`} role={players.length > 1 ? 'tabpanel' : undefined} aria-labelledby={players.length > 1 ? `t-tune${i}` : undefined} hidden={i > 0}>{p.score ? <figure class="score" data-verses={p.score.verses}>
-        <div class="dock"><button type="button" class="go" disabled>Play</button>{deck && <button type="button" class="asslides" data-tune={p.i} disabled title="Show the notes and words as slides">Show slides</button>}<span class="where small" aria-live="polite"></span>
+        <div class="dock"><button type="button" class="go" disabled>Play</button>{deck && <button type="button" class="asslides" data-tune={p.i} data-mode="music" disabled title="Show the notes and words as slides, from the first verse">Quick Slides</button>}<span class="where small" aria-live="polite"></span>
           <label class="small">Verses <select class="verses">{Array.from({ length: p.score.verses }, (_, i) => <option value={i + 1} selected={i + 1 === p.score.verses}>{i + 1}</option>)}</select></label></div>
         {p.score.systems.map((svg) => <div class="music-system" set:html={svg} />)}
         <script type="application/json" class="timing" set:html={JSON.stringify(p.score.timing).replace(/</g, '\\u003c')} />
