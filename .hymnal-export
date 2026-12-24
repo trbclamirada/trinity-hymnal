@@ -1,1 +1,1 @@
-Written by public_export.py in the hymnal workshop project. Changes to data/ and site/ here are overwritten.
+data/ is written by public_export.py in the hymnal workshop project. Changes to data/ here are overwritten; nothing else is.

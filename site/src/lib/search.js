@@ -3,7 +3,7 @@ let rows = null, loading
 export const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/['’\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
 export const loadRows = () => (loading ??= fetch('/search.json').then((r) => r.json()).then((x) => { rows = x.map((r) => ({ ...r, X: ` ${norm(r.x)} ` })) }).catch((e) => { loading = null; throw e }))
 /** The best matches, those in the book `here` a little ahead: { b: book, s: slug, n: name, t: book title, m: tune and people, x: words }.
- * One with `out` (why) is a song the site leaves out: only its number and name are known, and there is nothing to open. */
+ * One with `out` (why) is a song the site only names: its page has no words, and it has no slides. */
 export function find(text, here, max = 40) {
   const s = norm(text), w = s.split(' ').filter(Boolean), out = []
   if (!w.length || !rows) return []

@@ -3,8 +3,9 @@
 The public hymnal for <https://hymnal.trbclamirada.org>: the public-domain songs of the Trinity Hymnal (Baptist Edition), as a static
 [Astro](https://astro.build) site. `data/` has the hymns and their notation, `site/` the pages.
 
-**`data/` and `site/` are written by `public_export.py` in the hymnal workshop project, which is private. Don't edit them here:** the next
-export overwrites them. To add or remove a song, fill in `decision` in the workshop's `books/trinity-baptist/publish.tsv` and export again.
+**`data/` is written by `public_export.py` in the hymnal workshop project, which is private. Don't edit it here:** the next export
+overwrites it. To add or remove a song, fill in `decision` in the workshop's `books/trinity-baptist/publish.tsv` and export again. Songs
+left out are only named (`data/trinity-baptist/left-out.json`). `site/` is worked on here; the export doesn't touch it.
 
 ```bash
 cd site

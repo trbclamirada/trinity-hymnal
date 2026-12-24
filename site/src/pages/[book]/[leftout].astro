@@ -1,0 +1,18 @@
+---
+// A song of the book that the site doesn't give: its number and name, and why. The other hymns' pages are [hymn].astro
+import Base from '../../layouts/Base.astro'
+import { BOOKS, load, leftOut } from '../../lib/books.js'
+export const getStaticPaths = () => BOOKS.flatMap((b) => leftOut(b.id).map((h) => ({ params: { book: b.id, leftout: String(h.number) }, props: { h } })))
+const { h } = Astro.props, book = load(Astro.params.book)
+const prev = book.hymns.findLast((x) => x.number != null && x.number < h.number), next = book.hymns.find((x) => x.number > h.number)
+const why = { 'Under copyright': 'This song is copyrighted, so its words and music are not shown here.', 'May be under copyright': 'This song is, or may be, copyrighted, so its words and music are not shown here.' }[h.why] || `${h.why}.`
+---
+<Base title={`${h.number} ${h.name} · ${book.title}`} book={book} wide>
+  <article>
+    <header class="hymn">
+      <span class="no">{h.number}</span>
+      <div><h1>{h.name}</h1><p class="quiet">{why}</p><p class="quiet">It is number {h.number} in the printed {book.title} ({book.edition}).</p></div>
+      <nav class="pn" aria-label="Previous and next">{prev && <a rel="prev" href={`/${book.id}/${prev.slug}/`} title={prev.name}>← {prev.number}</a>}{next && <a rel="next" href={`/${book.id}/${next.slug}/`} title={next.name}>{next.number} →</a>}</nav>
+    </header>
+  </article>
+</Base>

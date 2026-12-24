@@ -54,7 +54,7 @@ const { title, book, wide } = Astro.props
       const out = find(q.value, here)
       hits.replaceChildren(...out.map((r, i) => {
         const li = document.createElement('li'), a = item('a', r, q.value) as HTMLAnchorElement
-        if (!r.out) a.href = `/${r.b}/${r.s}/`; a.classList.toggle('on', !i)
+        a.href = `/${r.b}/${r.s}/`; a.classList.toggle('on', !i)
         li.append(a); return li
       }))
       if (!out.length && q.value.trim()) { const li = document.createElement('li'); li.className = 'none'; li.textContent = 'No hymn has all of those words.'; hits.append(li) }

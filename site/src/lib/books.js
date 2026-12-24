@@ -55,7 +55,7 @@ export function load(id) {
   return (cache[id] = { ...book, hymns })
 }
 
-/** Songs of the book the public site leaves out, by name only: [{ number, name, why }]. The workshop has none. */
+/** Songs of the book the public site only names: [{ number, name, why }]. The workshop has none. */
 export const leftOut = (id) => read(`${ROOT}/data/${id}/left-out.json`, [])
 
 const alpha = (a, b) => a.localeCompare(b, 'en', { numeric: true })
