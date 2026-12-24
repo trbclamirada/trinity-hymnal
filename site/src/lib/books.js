@@ -39,7 +39,7 @@ export function load(id) {
     if (!by.has(slug)) by.set(slug, [])
     by.get(slug).push({ ...h, meter: meterLabel(h.meter), tune: h.tune && cap(h.tune), hs: hs[`${h.number}|${h.variant || ''}`] || {} })
   }
-  const hymns = [...by].map(([slug, settings]) => {
+  const entry = ([slug, settings]) => {
     const h = settings[0], f = (k) => [...new Set(settings.map((s) => s[k]).filter(Boolean))]
     const name = h.title || h.first_line || (h.number == null ? 'Musical responses' : `Hymn ${h.number}`)
     return {
@@ -50,12 +50,16 @@ export function load(id) {
       refs: [...refs(h.scripture_ref), ...refs(h.type === 'reading' ? h.title : (h.author || '').replace(/PSALM/g, 'Psalm'))],
       pages: [...new Set(settings.flatMap((s) => s.pages))], text: [...(h.stanzas || []), h.refrain || []].flat().join(' '),
     }
-  })
+  }
+  const hymns = [...by].map(entry)
   hymns.forEach((h, i) => { h.prev = hymns[i - 1]; h.next = hymns[i + 1] })
-  return (cache[id] = { ...book, hymns })
+  // `all`, for the lists: the hymns with the songs only named among them, which have `out` (why) and no words
+  const named = leftOut(id).map(({ settings, name, why, ...h }) => ({ ...entry([String(h.number), settings.map((s) => ({ ...h, ...s, title: name, meter: meterLabel(s.meter), tune: s.tune && cap(s.tune), pages: [], hs: {} }))]), out: why }))
+  const all = [...hymns, ...named].sort((a, b) => (a.number ?? 1e9) - (b.number ?? 1e9))
+  return (cache[id] = { ...book, hymns, all })
 }
 
-/** Songs of the book the public site only names: [{ number, name, why }]. The workshop has none. */
+/** Songs of the book the public site only names: [{ number, name, why, topic, settings: [{ tune, meter, … }] }]. The workshop has none. */
 export const leftOut = (id) => read(`${ROOT}/data/${id}/left-out.json`, [])
 
 const alpha = (a, b) => a.localeCompare(b, 'en', { numeric: true })
@@ -87,7 +91,7 @@ function byLetter(m, label = (x) => x) {
   for (const [k, v] of [...m].map(([k, v]) => [label(k), v]).sort(([a], [b]) => alpha(a, b))) { const l = letter(k); (g.get(l) || g.set(l, []).get(l)).push({ label: k, hymns: v }) }
   return [...g].sort(([a], [b]) => alpha(a, b)).map(([head, items]) => ({ head, items }))
 }
-export const indexesFor = (book) => Object.entries(INDEXES).map(([id, x]) => ({ id, title: x.title, flat: x.flat, groups: x.build(book.hymns) })).filter((x) => x.groups.length)
+export const indexesFor = (book) => Object.entries(INDEXES).map(([id, x]) => ({ id, title: x.title, flat: x.flat, groups: x.build(book.all) })).filter((x) => x.groups.length)
 
 // The same text in another hymnal, by first line (spelling-insensitive)
 const skel = (s) => (s || '').toLowerCase().replace(/[^a-z]|[aeiouy]/g, '')

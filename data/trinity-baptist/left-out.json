@@ -2,1051 +2,4019 @@
  {
   "number": 4,
   "name": "All praise to God, who reigns above",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 107:15",
+  "settings": [
+   {
+    "tune": "LOBET DEN HERRN, IHR",
+    "meter": "8. 7. 8. 7. 8. 8. 7.",
+    "key": "F major",
+    "author": "Johann J. Schütz, 1675, cento",
+    "composer": "Melchior Vulpius, 1609"
+   }
+  ]
  },
  {
   "number": 6,
   "name": "All ye that fear Jehovah's Name",
-  "why": "Its words are not available"
+  "why": "Its words are not available",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": null,
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": "Park Street",
+    "meter": "L. M. (with repeat)",
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
  },
  {
   "number": 7,
   "name": "Now blessed be the Lord our God",
-  "why": "Its words are not available"
+  "why": "Its words are not available",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": null,
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": "Dundee",
+    "meter": "C. M.",
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
  },
  {
   "number": 8,
   "name": "Angel voices, ever singing",
-  "why": "Its words are not available"
+  "why": "Its words are not available",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": null,
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": "Angel Voices",
+    "meter": "8. 5. 8. 5. 8. 4. 3.",
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
  },
  {
   "number": 11,
   "name": "O that I had a thousand voices",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 126:3",
+  "settings": [
+   {
+    "tune": "O DASS ICH TAUSEND",
+    "meter": "9. 8. 9. 8. 8. 8.",
+    "key": "F major",
+    "author": "Johann Mentzer, 1704, cento",
+    "composer": "Johann B. König, 1738"
+   }
+  ]
  },
  {
   "number": 15,
   "name": "Come, let us sing unto the Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": "THE DIVINE PERFECTIONS",
+  "subsection": null,
+  "scripture_ref": "Psalm 98:1",
+  "settings": [
+   {
+    "tune": "DUKE STREET",
+    "meter": "L. M.",
+    "key": "Eb major",
+    "author": "PSALM 98, Associate Reformed Presbyterian Psalter, 1931",
+    "composer": "John Hatton, c. 1793"
+   }
+  ]
  },
  {
   "number": 23,
   "name": "O Light that knew no dawn",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: Infinite",
+  "section": "INFINITE",
+  "subsection": null,
+  "scripture_ref": "I John 1:5",
+  "settings": [
+   {
+    "tune": "WAVERTON",
+    "meter": "6. 6. 6. 6. 8. 8.",
+    "key": "D major",
+    "author": "Gregory Nazianzen, 325-390; Tr. by John Brownlie, 1859-1925",
+    "composer": "Robert Jackson, 1876"
+   }
+  ]
  },
  {
   "number": 27,
   "name": "\"Great is thy faithfulness,\" O God my Father",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: Unchangeable",
+  "section": "THE GLORY OF GOD",
+  "subsection": "UNCHANGEABLE",
+  "scripture_ref": "Lam. 3:22-23",
+  "settings": [
+   {
+    "tune": "FAITHFULNESS",
+    "meter": "11. 10. 11. 10. with refrain",
+    "key": "Eb major",
+    "author": "Thomas O. Chisholm",
+    "composer": "William M. Runyan"
+   }
+  ]
  },
  {
   "number": 32,
   "name": "The God of Abraham praise",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Being",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS BEING",
+  "scripture_ref": "Heb. 11:6",
+  "settings": [
+   {
+    "tune": "LEONI",
+    "meter": "6. 6. 8. 4. D.",
+    "key": "F minor",
+    "author": "Thomas Olivers, c. 1770",
+    "composer": "Arr. from a Jewish melody"
+   }
+  ]
  },
  {
   "number": 33,
   "name": "Lord, thou hast searched me, and dost know",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Wisdom",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 139: 1",
+  "settings": [
+   {
+    "tune": "SOLDAU",
+    "meter": "L. M.",
+    "key": "G major",
+    "author": "PSALM 139: 1-12; The Psalter Hymnal, 1927",
+    "composer": "Wittenberg Gesangbuch, 1524"
+   }
+  ]
  },
  {
   "number": 35,
   "name": "Immortal, invisible, God only wise",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Wisdom",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS WISDOM",
+  "scripture_ref": "I Tim. 1: 17",
+  "settings": [
+   {
+    "tune": "JOANNA",
+    "meter": "11. 11. 11. 11.",
+    "key": "A major",
+    "author": "Walter Chalmers Smith, 1824-1908",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 38,
   "name": "The praises of thy wonders, Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Power",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 89:5",
+  "settings": [
+   {
+    "tune": "SHEFFIELD",
+    "meter": "C. M.",
+    "key": "A major",
+    "author": "PSALM 89:5, 13-18; The Book of Psalms, Church of Scotland, 1886",
+    "composer": "William Mather"
+   }
+  ]
  },
  {
   "number": 39,
   "name": "When Israel out of Egypt went",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Power",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 114:1",
+  "settings": [
+   {
+    "tune": "ABSCHIED",
+    "meter": "L. M.",
+    "key": "Eb major",
+    "author": "Psalm 114 The Psalter, 1912",
+    "composer": "Wenzel Mueller"
+   }
+  ]
  },
  {
   "number": 40,
   "name": "Ye righteous, in the Lord rejoice",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Power",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS POWER",
+  "scripture_ref": "Psalm 33:1",
+  "settings": [
+   {
+    "tune": "FRANCES",
+    "meter": "8. 8. 6. D.",
+    "key": "A major",
+    "author": "Compiled from several sources",
+    "composer": "James McGranahan, 1840-1907"
+   }
+  ]
  },
  {
   "number": 42,
   "name": "Round the Lord in glory seated",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Holiness",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS HOLINESS",
+  "scripture_ref": "Isa. 6:3",
+  "settings": [
+   {
+    "tune": "EBENEZER",
+    "meter": "8. 7. 8. 7. D.",
+    "key": "F minor",
+    "author": "Richard Mant, 1837",
+    "composer": "Thomas John Williams, 1890"
+   }
+  ]
  },
  {
   "number": 45,
   "name": "O Lord, be thou my helper true",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Justice",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS JUSTICE",
+  "scripture_ref": "Psalm 12:1",
+  "settings": [
+   {
+    "tune": "COLWYN BAY",
+    "meter": "8.8.6.D.",
+    "key": "Eb major",
+    "author": "PSALM 12; The Psalter, 1912",
+    "composer": "Thomas Joseph Linekar, b. 1858"
+   }
+  ]
  },
  {
   "number": 48,
   "name": "My trust is in the Lord: How say ye then to me",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Justice",
+  "section": "HIS JUSTICE",
+  "subsection": "THE GLORY OF GOD",
+  "scripture_ref": "Psalm 11:1",
+  "settings": [
+   {
+    "tune": "AYLESBURY",
+    "meter": "S. M.",
+    "key": "F# minor",
+    "author": "Compiled from several sources",
+    "composer": "Harvey Camp"
+   }
+  ]
  },
  {
   "number": 58,
   "name": "The Lord is King! Lift up thy voice",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Sovereignty",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS SOVEREIGNTY",
+  "scripture_ref": "Rev. 19:6",
+  "settings": [
+   {
+    "tune": "CHURCH TRIUMPHANT",
+    "meter": "L. M.",
+    "key": "Bb major",
+    "author": "Josiah Conder, 1824",
+    "composer": "James W. Elliott, 1874"
+   }
+  ]
  },
  {
   "number": 68,
   "name": "Not unto us, O Lord of heav'n",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Sovereignty",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS SOVEREIGNTY",
+  "scripture_ref": "Psalm 115:1",
+  "settings": [
+   {
+    "tune": "GAIRNEY BRIDGE",
+    "meter": "8. 8. 8. 8. 8. 8.",
+    "key": "Eb major",
+    "author": "From PSALM 115:1-3, 9-14, 18; The Psalter, 1912",
+    "composer": "Ernest R. Kroeger"
+   }
+  ]
  },
  {
   "number": 71,
   "name": "Great God of wonders! all thy ways",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Love and Grace",
+  "section": "HIS LOVE AND GRACE",
+  "subsection": "THE GLORY OF GOD",
+  "scripture_ref": "Micah 7:18",
+  "settings": [
+   {
+    "tune": "PATER OMNIUM",
+    "meter": "8.8.8.8.8.8.",
+    "key": "F major",
+    "author": "Samuel Davies, 1723-1761",
+    "composer": "Henry J. E. Holmes, 1875"
+   }
+  ]
  },
  {
   "number": 74,
   "name": "The man who once has found abode",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Faithfulness",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 91:1",
+  "settings": [
+   {
+    "tune": "UXBRIDGE",
+    "meter": "L. M.",
+    "key": "E major",
+    "author": "Reformed Presbyterian Book of Psalms, 1940",
+    "composer": "Lowell Mason, 1830"
+   }
+  ]
  },
  {
   "number": 75,
   "name": "Bow down thine ear, O Lord, and hear",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Faithfulness",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 86:1",
+  "settings": [
+   {
+    "tune": "LLEF",
+    "meter": "L. M.",
+    "key": "E minor",
+    "author": "The Psalter, 1912",
+    "composer": "Griffith Hugh Jones, 1849-1919"
+   }
+  ]
  },
  {
   "number": 79,
   "name": "Though troubles assail us, and dangers affright",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Faithfulness",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS FAITHFULNESS",
+  "scripture_ref": "Phil. 4:19",
+  "settings": [
+   {
+    "tune": "JOANNA",
+    "meter": "11. 11. 11. 11.",
+    "key": "A major",
+    "author": "John Newton, 1779; The New Christian Hymnal, 1929",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 83,
   "name": "We praise thee, O God, our Redeemer, Creator",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Faithfulness",
+  "section": "THE GLORY OF GOD",
+  "subsection": "HIS FAITHFULNESS",
+  "scripture_ref": "Isa. 47:4",
+  "settings": [
+   {
+    "tune": "KREMSER",
+    "meter": "12. 11. 12. 11.",
+    "key": "D major",
+    "author": "Julia Cady Cory",
+    "composer": "Old Netherlands melody in The Collection, Adrianus Valerius, 1625"
+   }
+  ]
  },
  {
   "number": 84,
   "name": "O praise the Lord, for he is good",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Faithfulness",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 107:1",
+  "settings": [
+   {
+    "tune": "NEWELL",
+    "meter": "C. M. with repeat",
+    "key": "D major",
+    "author": "Reformed Presbyterian Book of Psalms, 1940",
+    "composer": "William B. Bradbury, 1816-1868"
+   }
+  ]
  },
  {
   "number": 85,
   "name": "The tender love a father has",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > God: His Faithfulness",
+  "section": "THE GLORY OF GOD",
+  "subsection": null,
+  "scripture_ref": "Psalm 103:13",
+  "settings": [
+   {
+    "tune": "AVONDALE",
+    "meter": "C. M.",
+    "key": "E major",
+    "author": "From PSALM 103:13-18, The Psalter, 1912",
+    "composer": "Charles H. Gabriel, 1856-1932"
+   }
+  ]
  },
  {
   "number": 92,
   "name": "All glory be to thee, Most High",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Holy Trinity",
+  "section": "THE HOLY TRINITY",
+  "subsection": "THE HOLY TRINITY",
+  "scripture_ref": "I Chron. 16:35",
+  "settings": [
+   {
+    "tune": "ALLEIN GOTT IN DER HÖH'",
+    "meter": "8.7.8.7.8.8.7.",
+    "key": "F major",
+    "author": "Tr. from German version of Latin hymn, Gloria in Excelsis",
+    "composer": "Geistliche Lieder, Leipzig, 1539; Arr. by Felix Mendelssohn-Bartholdy, 1809-1847"
+   }
+  ]
  },
  {
   "number": 94,
   "name": "Whate'er my God ordains is right",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Decrees of God",
+  "section": "THE DECREES OF GOD",
+  "subsection": null,
+  "scripture_ref": "Gen. 18:25",
+  "settings": [
+   {
+    "tune": "WAS GOTT TUT",
+    "meter": "8. 7. 8. 7. 4. 4. 8. 8.",
+    "key": "G major",
+    "author": "Samuel Rodigast, 1675; Tr. by Catherine Winkworth, 1829-1878",
+    "composer": "Severus Gastorius, 1681"
+   }
+  ]
  },
  {
   "number": 95,
   "name": "How vast the benefits divine",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > Election",
+  "section": "ELECTION",
+  "subsection": null,
+  "scripture_ref": "Eph. 1:4",
+  "settings": [
+   {
+    "tune": "ST. MATTHEW",
+    "meter": "C. M. D.",
+    "key": "Bb major",
+    "author": "Augustus M. Toplady, 1774",
+    "composer": "William Croft, 1678-1727"
+   }
+  ]
  },
  {
   "number": 98,
   "name": "Father of peace, and God of love",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Covenant of Grace",
+  "section": "ELECTION",
+  "subsection": "THE COVENANT OF GRACE",
+  "scripture_ref": "Heb. 13:20-21",
+  "settings": [
+   {
+    "tune": "CREDITON",
+    "meter": "C. M.",
+    "key": "C major",
+    "author": "Philip Doddridge, 1702-1751; Alt. in Scottish Paraphrases, 1751; (st. 1-3)",
+    "composer": "Adapted from Thomas Clark, 1775-1859"
+   }
+  ]
  },
  {
   "number": 108,
   "name": "Praise ye, praise ye the Lord",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Work of Creation",
+  "section": "THE WORK OF CREATION",
+  "subsection": null,
+  "scripture_ref": "Psalm 148:1",
+  "settings": [
+   {
+    "tune": "COLUMBIA",
+    "meter": "6. 6. 6. 6. 8. 8.",
+    "key": "G major",
+    "author": "From PSALM 148, The Psalter, 1912",
+    "composer": "Leonard Cooper Blanton, 1951, alt."
+   }
+  ]
  },
  {
   "number": 109,
   "name": "This is my Father's world",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Work of Creation",
+  "section": "THE WORK OF CREATION",
+  "subsection": "THE WORK OF CREATION",
+  "scripture_ref": "Acts 4:24",
+  "settings": [
+   {
+    "tune": "TERRA BEATA",
+    "meter": "S. M. D.",
+    "key": "Eb major",
+    "author": "Maltbie D. Babcock, 1901",
+    "composer": "Franklin L. Sheppard, 1915; Arr. by Edward Shippen Barnes, 1926"
+   }
+  ]
  },
  {
   "number": 118,
   "name": "O Saviour, precious Saviour",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > The Only Mediator and Redeemer",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "I Peter 1:7-8",
+  "settings": [
+   {
+    "tune": "MEIRIONYDD",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "Eb major",
+    "author": "Frances R. Havergal, 1870",
+    "composer": "Welsh hymn melody; Ascribed to William Lloyd, 1840"
+   }
+  ]
  },
  {
   "number": 119,
   "name": "O Lord, how shall I meet thee",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > The Only Mediator and Redeemer",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "THE ONLY MEDIATOR AND REDEEMER",
+  "scripture_ref": "Matt. 25:6",
+  "settings": [
+   {
+    "tune": "ST. THEODULPH",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "C major",
+    "author": "Paul Gerhardt, 1653, cento; Tr. composite",
+    "composer": "Melchior Teschner, c. 1615"
+   }
+  ]
  },
  {
   "number": 130,
   "name": "Crown his head with endless blessing",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Praise",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS PRAISE",
+  "scripture_ref": "Psalm 118:26",
+  "settings": [
+   {
+    "tune": "MARTHA",
+    "meter": "8. 7. 8. 7.",
+    "key": "F major",
+    "author": "William Goode, 1811",
+    "composer": "Wilfred G. Clelland, 1957"
+   }
+  ]
  },
  {
   "number": 132,
   "name": "Wondrous King, all-glorious",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Praise",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Rom. 9:5",
+  "settings": [
+   {
+    "tune": "WUNDERBARER KÖNIG",
+    "meter": "6. 6. 8. 6. 6. 8. 3. 3. 6. 6.",
+    "key": "G major",
+    "author": "Joachim Neander, 1680; Tr. by William J. Schaefer, 1938",
+    "composer": "Joachim Neander, 1680"
+   }
+  ]
  },
  {
   "number": 135,
   "name": "I greet thee, who my sure Redeemer art",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Praise",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Gal. 1:4",
+  "settings": [
+   {
+    "tune": "TOULON",
+    "meter": "10. 10. 10. 10.",
+    "key": "F major",
+    "author": "Strasbourg Psalter, 1545",
+    "composer": "Geneva Psalter, 1551"
+   }
+  ]
  },
  {
   "number": 139,
   "name": "Jesus, I am resting, resting",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Love and Grace",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Heb. 12:2",
+  "settings": [
+   {
+    "tune": "RESTING",
+    "meter": "8. 7. 8. 5. D. with refrain",
+    "key": "G major",
+    "author": "Jean Sophia Pigott, 1876, alt.",
+    "composer": "James Mountain, 1843-1933"
+   }
+  ]
  },
  {
   "number": 148,
   "name": "Comfort, comfort ye my people",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Advent",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Isa. 40:1",
+  "settings": [
+   {
+    "tune": "THIRSTING",
+    "meter": "8.7.8.7.7.7.8.8.",
+    "key": "G major",
+    "author": "Johannes Olearius, 1671; Tr. by Catherine Winkworth, 1863",
+    "composer": "Louis Bourgeois, 1551; Harmony adapted from Dutch Koraalboek of B. DeVries by Henry A. Bruinsma"
+   }
+  ]
  },
  {
   "number": 153,
   "name": "Behold, a Branch is growing",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Birth",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS BIRTH",
+  "scripture_ref": "Isa. 11:1",
+  "settings": [
+   {
+    "tune": "ES IST EIN' ROS' ENTSPRUNGEN",
+    "meter": "7. 6. 7. 6. 6. 7. 6.",
+    "key": "F major",
+    "author": "German author unknown, c. 1500; Tr., st. 1-4, Harriet R. Spaeth, 1875; Tr., st. 5, John C. Mattes, 1914",
+    "composer": "Traditional German melody, har. by Michael Praetorius, 1609, alt."
+   }
+  ]
  },
  {
   "number": 159,
   "name": "Good Christian men, rejoice",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Birth",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Luke 2:11",
+  "settings": [
+   {
+    "tune": "IN DULCI JUBILO",
+    "meter": "6. 6. 7. 7. 7. 8. 5. 5.",
+    "key": "F major",
+    "author": "Medieval Latin; Tr. by John Mason Neale, 1853",
+    "composer": "14th century melody; har. by W. D., 1918"
+   }
+  ]
  },
  {
   "number": 160,
   "name": "God rest you merry, gentlemen",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Birth",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS BIRTH",
+  "scripture_ref": "Luke 2:10",
+  "settings": [
+   {
+    "tune": "GOD REST YOU MERRY",
+    "meter": "8. 6. 8. 6. 8. 6. with refrain",
+    "key": "E minor",
+    "author": "English traditional carol",
+    "composer": "English traditional melody"
+   }
+  ]
  },
  {
   "number": 161,
   "name": "Silent night! Holy night",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Birth",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Luke 2:16",
+  "settings": [
+   {
+    "tune": "STILLE NACHT",
+    "meter": "irregular",
+    "key": "C major",
+    "author": "Joseph Mohr, 1818; Tr. unknown",
+    "composer": "Franz Gruber, 1818"
+   }
+  ]
  },
  {
   "number": 166,
   "name": "\"From heaven high I come to you",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Birth",
+  "section": "HIS BIRTH",
+  "subsection": null,
+  "scripture_ref": "Luke 2:10",
+  "settings": [
+   {
+    "tune": "VOM HIMMEL HOCH",
+    "meter": "L. M.",
+    "key": "C major",
+    "author": "Martin Luther, 1535; Tr. by Catherine Winkworth, 1855, alt.",
+    "composer": "Geistliche Lieder, Leipzig, 1539"
+   }
+  ]
  },
  {
   "number": 168,
   "name": "Hark! the herald angels sing",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Birth",
+  "section": "HIS BIRTH",
+  "subsection": null,
+  "scripture_ref": "Luke 2:14 (R. V.)",
+  "settings": [
+   {
+    "tune": "MENDELSSOHN",
+    "meter": "7. 7. 7. 7. D. with refrain",
+    "key": "F major",
+    "author": "Charles Wesley, 1739, alt.",
+    "composer": "Arr. from Mendelssohn by William H. Cummings, 1856"
+   }
+  ]
  },
  {
   "number": 174,
   "name": "Praise the Saviour Now and ever; Praise him, all beneath the skies",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Atoning Work",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Heb. 2:14",
+  "settings": [
+   {
+    "tune": "UPP, MIN TUNGA",
+    "meter": "4. 4. 7. 4. 4. 7. 4. 4. 7.",
+    "key": "D major",
+    "author": "Venantius H. C. Fortunatus, c. 530-609; Tr. by Augustus Nelson",
+    "composer": "Swedish Koralbok, 1697"
+   }
+  ]
  },
  {
   "number": 179,
   "name": "Ah, holy Jesus, how hast thou offended",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Suffering",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Isa. 53:4",
+  "settings": [
+   {
+    "tune": "ISTE CONFESSOR",
+    "meter": "11. 11. 11. 5.",
+    "key": "F major",
+    "author": "Johann Heermann, 1630; Tr. Yattendon Hymnal, 1899",
+    "composer": "Rouen church melody; har. by Healey Willan, 1880-"
+   },
+   {
+    "tune": "FLEMMING",
+    "meter": "11. 11. 11. 5.",
+    "key": "A major",
+    "author": "Johann Heermann, 1630",
+    "composer": "Friedrich Ferdinand Flemming, 1811"
+   }
+  ]
  },
  {
   "number": 183,
   "name": "Throned upon the awful tree",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Suffering",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS SUFFERING",
+  "scripture_ref": "Mark 15:34",
+  "settings": [
+   {
+    "tune": "ARFON",
+    "meter": "7. 7. 7. 7. 7. 7.",
+    "key": "G minor",
+    "author": "John Ellerton, 1875",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 193,
   "name": "O Jesus, we adore thee",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Death",
+  "section": "HIS DEATH",
+  "subsection": null,
+  "scripture_ref": "Isa. 53:4",
+  "settings": [
+   {
+    "tune": "MEIRIONYDD",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "Eb major",
+    "author": "Arthur T. Russell, 1851",
+    "composer": "Welsh hymn melody; Ascribed to William Lloyd, 1840"
+   }
+  ]
  },
  {
   "number": 194,
   "name": "Sing, my tongue, how glorious battle",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Death",
+  "section": "HIS DEATH",
+  "subsection": "THE LORD JESUS CHRIST",
+  "scripture_ref": "Heb. 12:2",
+  "settings": [
+   {
+    "tune": "ARDUDWY",
+    "meter": "8. 7. 8. 7. 8. 7.",
+    "key": "Eb major",
+    "author": "Venantius H.C. Fortunatus, c. 530-609; Tr. by William Mair, 1830-1920, and A.W. Wotherspoon, b. 1853",
+    "composer": "John Roberts, 1822-1877"
+   }
+  ]
  },
  {
   "number": 196,
   "name": "Jesus Christ, our Lord most holy",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Death",
+  "section": "HIS DEATH",
+  "subsection": null,
+  "scripture_ref": "Matt. 27:50",
+  "settings": [
+   {
+    "tune": "TESHINIENS",
+    "meter": "8. 8. 10. 10.",
+    "key": "G minor",
+    "author": "Michal Grodzki, c. 1550; Tr. by John Bajus, 1939",
+    "composer": "Polish melody, c. 1500"
+   }
+  ]
  },
  {
   "number": 201,
   "name": "The strife is o'er, the battle done",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Resurrection",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Luke 24:26",
+  "settings": [
+   {
+    "tune": "PALESTRINA",
+    "meter": "8. 8. 8. with alleluias",
+    "key": "Eb major",
+    "author": "Anon. (Latin); Tr. by Francis Pott, 1861",
+    "composer": "Arr. from Giovanni P. da Palestrina, 1591"
+   }
+  ]
  },
  {
   "number": 204,
   "name": "Alleluia! Alleluia! Hearts to heav'n and voices raise",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Resurrection",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "I Cor. 15:20",
+  "settings": [
+   {
+    "tune": "EBENEZER",
+    "meter": "8. 7. 8. 7. D.",
+    "key": "F minor",
+    "author": "Christopher Wordsworth, 1862",
+    "composer": "Thomas John Williams, 1890"
+   }
+  ]
  },
  {
   "number": 205,
   "name": "\"Christ the Lord is risen today,\"",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Resurrection",
+  "section": "HIS RESURRECTION",
+  "subsection": null,
+  "scripture_ref": "I Cor. 15:57",
+  "settings": [
+   {
+    "tune": "LLANFAIR",
+    "meter": "7. 7. 7. 7. with alleluias",
+    "key": "F major",
+    "author": "Charles Wesley, 1739",
+    "composer": "Robert Williams, 1817"
+   }
+  ]
  },
  {
   "number": 206,
   "name": "Low in the grave he lay",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Resurrection",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Matt. 28:2",
+  "settings": [
+   {
+    "tune": "CHRIST AROSE",
+    "meter": "11. 10. with refrain",
+    "key": "C major",
+    "author": "Robert Lowry, 1874",
+    "composer": "Robert Lowry"
+   }
+  ]
  },
  {
   "number": 208,
   "name": "Jesus, Lord, Redeemer",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Resurrection",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Luke 24:32",
+  "settings": [
+   {
+    "tune": "KIRKLAND",
+    "meter": "6. 5. 6. 5. D.",
+    "key": "Eb major",
+    "author": "Patrick Miller Kirkland, b. 1857",
+    "composer": "David Evans, 1874-1948"
+   }
+  ]
  },
  {
   "number": 212,
   "name": "A hymn of glory let us sing",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Ascension",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Acts 1:11",
+  "settings": [
+   {
+    "tune": "LASST UNS ERFREUEN",
+    "meter": "8. 8. 4. 4. 8. 8. with alleluias",
+    "key": "Eb major",
+    "author": "The Venerable Bede, 673-735; Tr. by Benjamin Webb, 1854, alt.",
+    "composer": "Geistliche Kirchengesäng, Cologne, 1623"
+   }
+  ]
  },
  {
   "number": 219,
   "name": "Blessing and honor and glory and power",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Exaltation",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS EXALTATION",
+  "scripture_ref": "Rev. 5:12",
+  "settings": [
+   {
+    "tune": "O QUANTA QUALIA",
+    "meter": "10. 10. 10. 10.",
+    "key": "G major",
+    "author": "Horatius Bonar, 1866, alt.",
+    "composer": "La Feillée's Méthode du Plain Chant, 1808"
+   }
+  ]
  },
  {
   "number": 220,
   "name": "Blessed Jesus, at thy word",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Prophetic Office",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "John 6:68",
+  "settings": [
+   {
+    "tune": "LIEBSTER JESU",
+    "meter": "7. 8. 7. 8. 8. 8.",
+    "key": "G major",
+    "author": "St. 1-3, Tobias Clausnitzer, 1663; St. 4, anon., 1707; Tr. by Catherine Winkworth, 1858; Tr., st. 4, anon.",
+    "composer": "Johann R. Ahle, 1664"
+   }
+  ]
  },
  {
   "number": 229,
   "name": "Unto my Lord Jehovah said, At my right hand I throne thee …",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Kingly Office",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": null,
+  "scripture_ref": "Psalm 110:1",
+  "settings": [
+   {
+    "tune": "LORD OF MIGHT",
+    "meter": "8. 7. 8. 7. 8. 8. 7.",
+    "key": "Ab major",
+    "author": "Irish Psalter, 1898",
+    "composer": "Arthur Page, b. 1846"
+   }
+  ]
  },
  {
   "number": 230,
   "name": "O God, thy judgments give the King",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Kingly Office",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS KINGLY OFFICE",
+  "scripture_ref": "Psalm 72:1",
+  "settings": [
+   {
+    "tune": "OSTEND",
+    "meter": "C. M. D.",
+    "key": "Eb major",
+    "author": "Psalm 72:1-4; 7-8; 11; 18-19, Reformed Presbyterian Book of Psalms, 1940",
+    "composer": "Lowell Mason, 1792-1872; Harmonized by Wilfred G. Clelland, 1958"
+   }
+  ]
  },
  {
   "number": 236,
   "name": "The King shall come when morning dawns",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Lord Jesus Christ > His Second Coming and Judgment",
+  "section": "THE LORD JESUS CHRIST",
+  "subsection": "HIS SECOND COMING AND JUDGMENT",
+  "scripture_ref": "Rev. 22:20",
+  "settings": [
+   {
+    "tune": "ST. STEPHEN",
+    "meter": "C. M.",
+    "key": "G major",
+    "author": "John Brownlie, 1907; based on the Greek",
+    "composer": "William Jones, 1789"
+   }
+  ]
  },
  {
   "number": 251,
   "name": "Come, O Creator Spirit blest",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Holy Spirit",
+  "section": "THE HOLY SPIRIT",
+  "subsection": null,
+  "scripture_ref": "Eph. 2:22",
+  "settings": [
+   {
+    "tune": "GRACE CHURCH",
+    "meter": "L. M.",
+    "key": "G major",
+    "author": "Anon., Latin, 10th century, Tr. cento",
+    "composer": "Arr. from Ignaz J. Pleyel, 1815"
+   }
+  ]
  },
  {
   "number": 255,
   "name": "Spirit of God, that moved of old",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Holy Spirit",
+  "section": "THE HOLY SPIRIT",
+  "subsection": "THE HOLY SPIRIT",
+  "scripture_ref": "Ezek. 36:27",
+  "settings": [
+   {
+    "tune": "SOLDAU",
+    "meter": "L. M.",
+    "key": "G major",
+    "author": "Cecil Frances Alexander, 1823-1895",
+    "composer": "Wittenberg Gesangbuch, 1524"
+   }
+  ]
  },
  {
   "number": 271,
   "name": "How sweet and awful is the place",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Church of Christ",
+  "section": "THE CHURCH OF CHRIST",
+  "subsection": null,
+  "scripture_ref": "Luke 14:16",
+  "settings": [
+   {
+    "tune": "ST. COLUMBA",
+    "meter": "C. M.",
+    "key": "Eb major",
+    "author": "Isaac Watts, 1707",
+    "composer": "Old Irish hymn melody"
+   }
+  ]
  },
  {
   "number": 273,
   "name": "Christ hath a garden walled around",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Church of Christ",
+  "section": "THE CHURCH OF CHRIST",
+  "subsection": "THE CHURCH OF CHRIST",
+  "scripture_ref": "Song of Solomon 4:16",
+  "settings": [
+   {
+    "tune": "LEIGHTON",
+    "meter": "L. M.",
+    "key": "G major",
+    "author": "Isaac Watts, 1674-1748",
+    "composer": "William Leighton, c. 1614; reset by Harry E. Wooldridge, 1845-1917"
+   }
+  ]
  },
  {
   "number": 279,
   "name": "O thou who the Shepherd of Israel art",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Church of Christ",
+  "section": "THE CHURCH OF CHRIST",
+  "subsection": null,
+  "scripture_ref": "Psalm 80:1",
+  "settings": [
+   {
+    "tune": "JOANNA",
+    "meter": "11. 11. 11. 11.",
+    "key": "Ab major",
+    "author": "From PSALM 80:1-3, 8-9, 16-19; Associate Reformed Presbyterian Psalter, 1931",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 281,
   "name": "For all the saints who from their labors rest",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Communion of Saints",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Rev. 14:13",
+  "settings": [
+   {
+    "tune": "SINE NOMINE",
+    "meter": "10. 10. 10. 4. 4.",
+    "key": "G major",
+    "author": "William Walsham How, 1864; text of 1875",
+    "composer": "Ralph Vaughan Williams, 1872-1958"
+   }
+  ]
  },
  {
   "number": 286,
   "name": "We gather together to ask the Lord's blessing",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Covenant People",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Psalm 32:8",
+  "settings": [
+   {
+    "tune": "KREMSER",
+    "meter": "12. 11. 12. 11.",
+    "key": "D major",
+    "author": "Anon., 1625; tr. by Theodore Baker, 1851-1934",
+    "composer": "Old Netherlands melody, in The Collection, Adrianus Valerius, 1625"
+   }
+  ]
  },
  {
   "number": 288,
   "name": "O praise ye the Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Covenant People",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Psalm 149:1",
+  "settings": [
+   {
+    "tune": "LAUDATE DOMINUM",
+    "meter": "5.5.5.5.6.5.6.5.",
+    "key": "Bb major",
+    "author": "From PSALM 149; The Psalter, 1912",
+    "composer": "Charles Hubert Hastings Parry, 1848-1918"
+   }
+  ]
  },
  {
   "number": 289,
   "name": "O people blest, whose sons in youth",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Covenant People",
+  "section": "THE COVENANT PEOPLE",
+  "subsection": "THE COVENANT PEOPLE",
+  "scripture_ref": "Psalm 144:15",
+  "settings": [
+   {
+    "tune": "SHORTLE",
+    "meter": "8.8.6.D. with repeat",
+    "key": "C major",
+    "author": "From PSALM 144:12-15; The Psalter, 1912",
+    "composer": "Charles G. Goodrich, b. 1869"
+   }
+  ]
  },
  {
   "number": 297,
   "name": "Revive thy work, O Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Kingdom of God",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Hab. 3:2",
+  "settings": [
+   {
+    "tune": "HOLY ROOD",
+    "meter": "S. M.",
+    "key": "Ab major",
+    "author": "Albert Midlane, 1858",
+    "composer": "Arthur H. Brown, 1863"
+   }
+  ]
  },
  {
   "number": 305,
   "name": "O Lord of Hosts, how lovely the place where thou dost dwell",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's House",
+  "section": "THE LORD'S HOUSE",
+  "subsection": null,
+  "scripture_ref": "Psalm 84:1",
+  "settings": [
+   {
+    "tune": "LLANGLOFFAN",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "G minor",
+    "author": "From PSALM 84; Associate Reformed Presbyterian Psalter, 1931",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 306,
   "name": "Praise waits for thee in Zion",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's House",
+  "section": "THE LORD'S HOUSE",
+  "subsection": "THE LORD'S HOUSE",
+  "scripture_ref": "Psalm 65:1",
+  "settings": [
+   {
+    "tune": "NYLAND",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "F major",
+    "author": "From PSALM 65:1-5, The Psalter, 1912",
+    "composer": "Traditional Finnish melody, har. by David Evans, 1927"
+   }
+  ]
  },
  {
   "number": 317,
   "name": "Almighty God, thy Word is cast",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's House > The Close of Worship",
+  "section": "THE CLOSE OF WORSHIP",
+  "subsection": null,
+  "scripture_ref": "Matt. 13:23",
+  "settings": [
+   {
+    "tune": "DUNFERMLINE",
+    "meter": "C. M.",
+    "key": "F major",
+    "author": "John Cawood, 1819",
+    "composer": "Scottish Psalter, 1615"
+   }
+  ]
  },
  {
   "number": 319,
   "name": "Lord, dismiss us with thy blessing",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's House > The Close of Worship",
+  "section": "THE CLOSE OF WORSHIP",
+  "subsection": "THE CLOSE OF WORSHIP",
+  "scripture_ref": "Num. 6:24",
+  "settings": [
+   {
+    "tune": "SICILIAN MARINERS",
+    "meter": "8. 7. 8. 7. 8. 7.",
+    "key": "Eb major",
+    "author": "Anon., 1773 (ascribed to John Fawcett)",
+    "composer": "Arr. from a Sicilian melody"
+   }
+  ]
  },
  {
   "number": 329,
   "name": "As the sun doth daily rise",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's Day > Morning",
+  "section": "MORNING",
+  "subsection": null,
+  "scripture_ref": "Psalm 113:3",
+  "settings": [
+   {
+    "tune": "INNOCENTS",
+    "meter": "7. 7. 7. 7.",
+    "key": "E major",
+    "author": "Anon., Latin; tr. by \"O. B. C.\"; recast by Earl Nelson, 1864",
+    "composer": "The Parish Choir, 1850"
+   }
+  ]
  },
  {
   "number": 342,
   "name": "The day is past and over",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's Day > Evening",
+  "section": "EVENING",
+  "subsection": null,
+  "scripture_ref": "Psalm 4:8",
+  "settings": [
+   {
+    "tune": "ST. ANATOLIUS (BROWN)",
+    "meter": "7. 6. 7. 6. 8. 8.",
+    "key": "Eb major",
+    "author": "Ascribed to Anatolius, 7th century; Tr. by John Mason Neale, 1853, 1862",
+    "composer": "Arthur H. Brown, 1862"
+   }
+  ]
  },
  {
   "number": 343,
   "name": "Day is dying in the west",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's Day > Evening",
+  "section": "EVENING",
+  "subsection": "EVENING",
+  "scripture_ref": "Isa. 6:3",
+  "settings": [
+   {
+    "tune": "EVENING PRAISE",
+    "meter": "7. 7. 7. 7. 4. with refrain",
+    "key": "Ab major",
+    "author": "Mary A. Lathbury, 1877",
+    "composer": "William F. Sherwin, 1877"
+   }
+  ]
  },
  {
   "number": 348,
   "name": "O bless our God with one accord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's Day > Evening",
+  "section": "EVENING",
+  "subsection": "EVENING",
+  "scripture_ref": "Psalm 134:1",
+  "settings": [
+   {
+    "tune": "THE OLD HUNDREDTH",
+    "meter": "L. M.",
+    "key": "G major",
+    "author": "From PSALM 134; Lambertus J. Lamberts, 1928",
+    "composer": "Louis Bourgeois, 1551"
+   }
+  ]
  },
  {
   "number": 350,
   "name": "Here, O ye faithful, see",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Baptism",
+  "section": "BAPTISM",
+  "subsection": null,
+  "scripture_ref": "Rom. 6:4",
+  "settings": [
+   {
+    "tune": "BEHOLD HIM",
+    "meter": "S. M.",
+    "key": "B minor",
+    "author": "Charles H. Spurgeon, 1866",
+    "composer": "Hartmut Huschens, 1994"
+   }
+  ]
  },
  {
   "number": 352,
   "name": "Come, Holy Spirit, Dove divine",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Baptism",
+  "section": "BAPTISM",
+  "subsection": "BAPTISM",
+  "scripture_ref": "Matt. 3:16",
+  "settings": [
+   {
+    "tune": "BAPTISM",
+    "meter": "L. M.",
+    "key": "E major",
+    "author": "Adoniram Judson, 1788-1850",
+    "composer": "Hartmut Huschens, 1994"
+   }
+  ]
  },
  {
   "number": 354,
   "name": "Glory to God, whose Spirit draws",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Baptism",
+  "section": "BAPTISM",
+  "subsection": "BAPTISM",
+  "scripture_ref": "Matt. 28:19",
+  "settings": [
+   {
+    "tune": "GLORY TO GOD",
+    "meter": "L. M.",
+    "key": "F major",
+    "author": "Baptist W. Noel, 1798-1873",
+    "composer": "Hartmut Huschens, 1994"
+   }
+  ]
  },
  {
   "number": 355,
   "name": "Lord, in humble, sweet submission",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Baptism",
+  "section": "BAPTISM",
+  "subsection": null,
+  "scripture_ref": "Matt. 3:15",
+  "settings": [
+   {
+    "tune": "VENTURE",
+    "meter": "8. 7. 8. 7.",
+    "key": "C major",
+    "author": "Robert T. Daniel, 1850",
+    "composer": "Hartmut Huschens, 1994"
+   }
+  ]
  },
  {
   "number": 362,
   "name": "Let thy blood in mercy poured",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Lord's Supper",
+  "section": "THE LORD'S SUPPER",
+  "subsection": "THE LORD'S SUPPER",
+  "scripture_ref": "Rom. 12:1",
+  "settings": [
+   {
+    "tune": "JESUS, MEINE ZUVERSICHT",
+    "meter": "7. 8. 7. 8. 7. 7.",
+    "key": "C major",
+    "author": "John Brownlie, 1907; based on the Greek",
+    "composer": "Johann Crüger, 1653"
+   }
+  ]
  },
  {
   "number": 369,
   "name": "Zion, founded on the mountains",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Missions",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Psalm 87:1",
+  "settings": [
+   {
+    "tune": "CAERSALEM",
+    "meter": "8.7.8.7.4.4.4.7.",
+    "key": "G major",
+    "author": "From PSALM 87; The Psalter, 1912",
+    "composer": "Robert Edwards, 1837"
+   }
+  ]
  },
  {
   "number": 376,
   "name": "Thou, whose almighty word",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Missions",
+  "section": "THE CHURCH",
+  "subsection": "MISSIONS",
+  "scripture_ref": "Gen. 1:3",
+  "settings": [
+   {
+    "tune": "DENBIGH",
+    "meter": "6. 6. 4. 6. 6. 6. 4.",
+    "key": "Bb major",
+    "author": "John Marriott, c. 1813; st. 4, line 1, alt.",
+    "composer": "Welsh melody"
+   }
+  ]
  },
  {
   "number": 385,
   "name": "O God, to us show mercy",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > Missions",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Psalm 67:1",
+  "settings": [
+   {
+    "tune": "MEIRIONYDD",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "Eb major",
+    "author": "Psalm 67, The Psalter, 1912",
+    "composer": "Welsh hymn melody, Ascribed to William Lloyd, 1840"
+   }
+  ]
  },
  {
   "number": 393,
   "name": "Come, ye sinners, poor and wretched",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Free Offer of the Gospel",
+  "section": "THE CHURCH",
+  "subsection": null,
+  "scripture_ref": "Matt. 9:13",
+  "settings": [
+   {
+    "tune": "CAERSALEM",
+    "meter": "8. 7. 8. 7. 4. 4. 4. 7.",
+    "key": "G major",
+    "author": "Joseph Hart, 1759, alt.",
+    "composer": "Robert Edwards, 1837"
+   }
+  ]
  },
  {
   "number": 394,
   "name": "\"Jesus sinners doth receive:\" Word of surest consolation",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHURCH > The Free Offer of the Gospel",
+  "section": "THE CHURCH",
+  "subsection": "THE FREE OFFER OF THE GOSPEL",
+  "scripture_ref": "Luke 15:2",
+  "settings": [
+   {
+    "tune": "JESUS NIMMT DIE SÜNDER AN",
+    "meter": "7. 8. 7. 8. 7. 7.",
+    "key": "F major",
+    "author": "Erdmann Neumeister, 1718; Tr., cento",
+    "composer": "Erdmann Neumeister, 1718; Harmonized by Esther J. Roskamp, 1960"
+   }
+  ]
  },
  {
   "number": 399,
   "name": "By grace I'm saved, grace free and boundless",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Salvation by Grace",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Eph. 2:8-9",
+  "settings": [
+   {
+    "tune": "AUS GNADEN SOLL ICH SELIG WERDEN",
+    "meter": "9. 8. 9. 8. 8. 8.",
+    "key": "A major",
+    "author": "Christian L. Scheidt, 1742, cento; Tr., composite",
+    "composer": "Justin H. Knecht, 1796"
+   }
+  ]
  },
  {
   "number": 405,
   "name": "\"Come unto me, ye weary",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Calling",
+  "section": "CALLING",
+  "subsection": null,
+  "scripture_ref": "Matt. 11:28",
+  "settings": [
+   {
+    "tune": "LLANGLOFFAN",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "G minor",
+    "author": "William C. Dix, 1867",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 407,
   "name": "Lord, like the publican I stand",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Repentance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "REPENTANCE",
+  "scripture_ref": "Luke 18:13",
+  "settings": [
+   {
+    "tune": "AVONDALE",
+    "meter": "C. M.",
+    "key": "E major",
+    "author": "Thomas Raffles, 1831",
+    "composer": "Charles H. Gabriel, 1856-1932"
+   }
+  ]
  },
  {
   "number": 408,
   "name": "In thy wrath and hot displeasure",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Repentance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "REPENTANCE",
+  "scripture_ref": "Psalm 38:1",
+  "settings": [
+   {
+    "tune": "ALICE",
+    "meter": "8. 7. 8. 7.",
+    "key": "G major",
+    "author": "From PSALM 38, The Psalter, 1912",
+    "composer": "Robert Roberts, b. 1863"
+   }
+  ]
  },
  {
   "number": 409,
   "name": "Before thee, God, who knowest all",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Repentance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Psalm 41:4",
+  "settings": [
+   {
+    "tune": "THE LORD'S PRAYER (VATER UNSER)",
+    "meter": "8. 8. 8. 8. 8. 8.",
+    "key": "C minor",
+    "author": "Magnus B. Landstad, 1861; Tr. by Carl Döving, 1909",
+    "composer": "Schumann's Gesangbuch, 1539"
+   }
+  ]
  },
  {
   "number": 419,
   "name": "I need thee, precious Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Faith in Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "John 6:68",
+  "settings": [
+   {
+    "tune": "MEIRIONYDD",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "Eb major",
+    "author": "Frederick Whitfield, 1855",
+    "composer": "Welsh hymn melody; Ascribed to William Lloyd, 1840"
+   }
+  ]
  },
  {
   "number": 420,
   "name": "Blessed Lord, in thee is refuge",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Faith in Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "FAITH IN CHRIST",
+  "scripture_ref": "Psalm 62:7",
+  "settings": [
+   {
+    "tune": "BRYN CALFARIA",
+    "meter": "8. 7. 8. 7. 4. 4. 4. 7. 7.",
+    "key": "G minor",
+    "author": "Herbert Booth",
+    "composer": "William Owen, 1814-1893"
+   }
+  ]
  },
  {
   "number": 426,
   "name": "Thou hidden source of calm repose",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Faith in Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Phil. 4:7",
+  "settings": [
+   {
+    "tune": "STELLA",
+    "meter": "8. 8. 8. 8. 8. 8.",
+    "key": "D major",
+    "author": "Charles Wesley, 1749",
+    "composer": "Old melody, arr. in Easy Hymn Tunes, 1851"
+   }
+  ]
  },
  {
   "number": 432,
   "name": "Jesus! what a Friend for sinners",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Faith in Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "FAITH IN CHRIST",
+  "scripture_ref": "Matt. 11:19",
+  "settings": [
+   {
+    "tune": "HYFRYDOL",
+    "meter": "8. 7. 8. 7. D.",
+    "key": "F major",
+    "author": "J. Wilbur Chapman, 1910",
+    "composer": "Rowland Hugh Prichard, 1855"
+   }
+  ]
  },
  {
   "number": 434,
   "name": "How lovely shines the Morning Star",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Union with Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "UNION WITH CHRIST",
+  "scripture_ref": "Rev. 22:16",
+  "settings": [
+   {
+    "tune": "WIE SCHÖN LEUCHTET DER MORGENSTERN",
+    "meter": "8. 8. 7. 8. 8. 7. 4. 4. 4. 4. 8.",
+    "key": "D major",
+    "author": "Philipp Nicolai, 1597; Tr., composite",
+    "composer": "Philipp Nicolai, 1599; Arr. Johann Sebastian Bach, c. 1730"
+   }
+  ]
  },
  {
   "number": 435,
   "name": "What, ye ask me, is my prize",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Union with Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "I Cor. 2:2",
+  "settings": [
+   {
+    "tune": "WOLLT IHR WISSEN, WAS MEIN PREIS",
+    "meter": "7. 7. 7. 7. 4. 7.",
+    "key": "C major",
+    "author": "Johann C. Schwedler, 1672-1730; Tr. by G. R. Woodward; alt.",
+    "composer": "Melodienbuch von Rautenburg, by J. Cammin; har. by G. H. Palmer"
+   }
+  ]
  },
  {
   "number": 438,
   "name": "Jesus, I live to thee",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Union with Christ",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Rom. 14:8",
+  "settings": [
+   {
+    "tune": "TRENTHAM",
+    "meter": "S. M.",
+    "key": "F major",
+    "author": "Henry Harbaugh, 1850",
+    "composer": "Robert Jackson, 1894"
+   }
+  ]
  },
  {
   "number": 453,
   "name": "O the deep, deep love of Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Sanctification",
+  "section": "SANCTIFICATION",
+  "subsection": null,
+  "scripture_ref": "John 13:1",
+  "settings": [
+   {
+    "tune": "EBENEZER",
+    "meter": "8. 7. 8. 7. D.",
+    "key": "F minor",
+    "author": "Samuel Trevor Francis, 1834-1925",
+    "composer": "Thomas John Williams, 1890"
+   }
+  ]
  },
  {
   "number": 458,
   "name": "For ever here my rest shall be",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Sanctification",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Zech. 13:1",
+  "settings": [
+   {
+    "tune": "I DO BELIEVE",
+    "meter": "C. M.",
+    "key": "G major",
+    "author": "Charles Wesley, 1740",
+    "composer": "English melody"
+   }
+  ]
  },
  {
   "number": 461,
   "name": "From depths of woe I raise to thee",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > The Forgiveness of Sins",
+  "section": "SANCTIFICATION",
+  "subsection": "THE CHRISTIAN LIFE",
+  "scripture_ref": "Psalm 130:1",
+  "settings": [
+   {
+    "tune": "ALLEIN GOTT IN DER HÖH'",
+    "meter": "8. 7. 8. 7. 8. 8. 7.",
+    "key": "F major",
+    "author": "Martin Luther, 1523; tr., cento",
+    "composer": "Geistliche Lieder, Leipzig, 1539; Arr. Felix Mendelssohn-Bartholdy, 1809-1847"
+   }
+  ]
  },
  {
   "number": 464,
   "name": "My sins, my sins, my Saviour",
-  "why": "Its words are not available"
+  "why": "Its words are not available",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > The Forgiveness of Sins",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "FORGIVENESS OF SINS",
+  "scripture_ref": "Psalm 25:11",
+  "settings": [
+   {
+    "tune": "MONSELL",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "Ab major",
+    "author": null,
+    "composer": "John S. B. Monsell, 1863"
+   }
+  ]
  },
  {
   "number": 465,
   "name": "\"Though your sins be as scarlet",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > The Forgiveness of Sins",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Isaiah 1:18",
+  "settings": [
+   {
+    "tune": "COMPASSION",
+    "meter": "7. 7. 7. 7. 7. 5. 7. 7. 7. 7.",
+    "key": "Ab major",
+    "author": "Fanny J. Crosby, 1820-1915",
+    "composer": "William H. Doane, 1832-1915; Alt. by Henry J. Van Andel"
+   }
+  ]
  },
  {
   "number": 484,
   "name": "Fight the good fight With all thy might",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > The Christian Warfare",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "I Tim. 6:12",
+  "settings": [
+   {
+    "tune": "MOZART",
+    "meter": "L. M.",
+    "key": "G major",
+    "author": "John S. B. Monsell, 1863",
+    "composer": "Arr. from the Kyrie in the Twelfth Mass, attributed to Mozart"
+   }
+  ]
  },
  {
   "number": 496,
   "name": "Go, labor on: spend, and be spent",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Christian Service",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "CHRISTIAN SERVICE",
+  "scripture_ref": "Gal. 6:9",
+  "settings": [
+   {
+    "tune": "PENTECOST",
+    "meter": "L. M.",
+    "key": "A major",
+    "author": "Horatius Bonar, 1843",
+    "composer": "William Boyd, 1868"
+   }
+  ]
  },
  {
   "number": 500,
   "name": "He leadeth me: O blessed thought",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Pilgrimage and Guidance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Psalm 73:23-24",
+  "settings": [
+   {
+    "tune": "HE LEADETH ME",
+    "meter": "L. M. D.",
+    "key": "D major",
+    "author": "Joseph H. Gilmore, 1862",
+    "composer": "William B. Bradbury, 1864"
+   }
+  ]
  },
  {
   "number": 501,
   "name": "Guide me, O thou great Jehovah",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Pilgrimage and Guidance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "PILGRIMAGE AND GUIDANCE",
+  "scripture_ref": "Psalm 48:14",
+  "settings": [
+   {
+    "tune": "CWM RHONDDA",
+    "meter": "8. 7. 8. 7. 8. 7. with repeat",
+    "key": "G major",
+    "author": "William Williams (Welsh), 1745; St. 1 tr. by Peter Williams, 1771; St. 2-3 tr. by William Williams, c. 1772",
+    "composer": "John Hughes, 1907"
+   }
+  ]
  },
  {
   "number": 508,
   "name": "Why dost thou stand afar, O Lord, in our distress",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Tribulation and Suffering",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "THE CHRISTIAN LIFE",
+  "scripture_ref": "Psalm 10:1",
+  "settings": [
+   {
+    "tune": "CLIFTON",
+    "meter": "S. M.",
+    "key": "D major",
+    "author": "From PSALM 10, The Psalter, 1912",
+    "composer": "C. Warwick Jordan"
+   }
+  ]
  },
  {
   "number": 511,
   "name": "No longer, Lord, despise me",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Tribulation and Suffering",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "TRIBULATION AND SUFFERING",
+  "scripture_ref": "Psalm 6:1",
+  "settings": [
+   {
+    "tune": "PLEADING",
+    "meter": "7. 7. 6. D.",
+    "key": "G major",
+    "author": "From PSALM 6, Edward A. Collier, 1911",
+    "composer": "Louis Bourgeois, 1551; Harmony adapted from Dutch Koraalboek of B. De Vries by Henry A. Bruinsma"
+   }
+  ]
  },
  {
   "number": 512,
   "name": "Give thanks unto the Lord, Jehovah",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Deliverance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Psalm 118:1",
+  "settings": [
+   {
+    "tune": "RENDEZ A DIEU",
+    "meter": "9. 8. 9. 8. D.",
+    "key": "G major",
+    "author": "From PSALM 118:1-9, 17-25; Anon.",
+    "composer": "Louis Bourgeois, 1551"
+   }
+  ]
  },
  {
   "number": 539,
   "name": "Judge me, God, of my salvation",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Hope",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Psalm 43:1",
+  "settings": [
+   {
+    "tune": "BLAENHAFREN",
+    "meter": "8. 7. 8. 7. D.",
+    "key": "G minor",
+    "author": "From PSALM 43; The Psalter, 1912",
+    "composer": "Traditional Welsh melody"
+   }
+  ]
  },
  {
   "number": 555,
   "name": "Teach me, my God and King",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Love for God",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "LOVE FOR GOD",
+  "scripture_ref": "I Cor. 10:31",
+  "settings": [
+   {
+    "tune": "RHIW",
+    "meter": "S. M.",
+    "key": "F major",
+    "author": "George Herbert, 1633",
+    "composer": "From A Students' Hymnal, University of Wales, 1923"
+   }
+  ]
  },
  {
   "number": 556,
   "name": "O God, thou art my God alone",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Love for God",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Psalm 63:1",
+  "settings": [
+   {
+    "tune": "SARRATT",
+    "meter": "L. M.",
+    "key": "F major",
+    "author": "From PSALM 63:1-8 and 73:25; James Montgomery, 1822",
+    "composer": "Geoffrey C.E. Ryley, 1866-1947"
+   }
+  ]
  },
  {
   "number": 574,
   "name": "Have thine own way, Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Submission",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": null,
+  "scripture_ref": "Rom. 9:21",
+  "settings": [
+   {
+    "tune": "HOLY DESIRE",
+    "meter": "9. 9. 9. 9.",
+    "key": "Eb major",
+    "author": "Adelaide A. Pollard, 1902",
+    "composer": "George C. Stebbins, 1907"
+   }
+  ]
  },
  {
   "number": 579,
   "name": "Be still, my soul: the Lord is on thy side",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Submission",
+  "section": "SUBMISSION",
+  "subsection": null,
+  "scripture_ref": "James 5:7",
+  "settings": [
+   {
+    "tune": "FINLANDIA",
+    "meter": "10. 10. 10. 10. 10. 10.",
+    "key": "F major",
+    "author": "Katharina von Schlegel, b. 1697; Tr. by Jane Borthwick, 1855",
+    "composer": "Jean Sibelius, 1899; arr."
+   }
+  ]
  },
  {
   "number": 584,
   "name": "By grace I am an heir of heaven",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Assurance",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "ASSURANCE",
+  "scripture_ref": "Titus 3:7",
+  "settings": [
+   {
+    "tune": "NEUMARK",
+    "meter": "9. 8. 9. 8. 8. 8.",
+    "key": "G minor",
+    "author": "Christian L. Scheidt, 1742, cento; Tr. by H. Breuckner",
+    "composer": "Georg Neumark, 1657"
+   }
+  ]
  },
  {
   "number": 587,
   "name": "Like a river glorious",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > Peace and Joy",
+  "section": "THE CHRISTIAN LIFE",
+  "subsection": "PEACE AND JOY",
+  "scripture_ref": "Isa. 66:12",
+  "settings": [
+   {
+    "tune": "LIKE A RIVER",
+    "meter": "6. 5. 6. 5. D. and refrain",
+    "key": "F major",
+    "author": "Frances R. Havergal, 1878",
+    "composer": "James Mountain, 1844-1933"
+   }
+  ]
  },
  {
   "number": 598,
   "name": "There is no night in heav'n",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "THE CHRISTIAN LIFE > The Resurrection and the Life Everlasting",
+  "section": "THE RESURRECTION AND THE LIFE EVERLASTING",
+  "subsection": null,
+  "scripture_ref": "Rev. 21:4",
+  "settings": [
+   {
+    "tune": "TRENTHAM",
+    "meter": "S. M.",
+    "key": "F major",
+    "author": "Francis M. Knollis, 1859, alt.",
+    "composer": "Robert Jackson, 1894"
+   }
+  ]
  },
  {
   "number": 617,
   "name": "God the All-terrible! King, who ordainest",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > National",
+  "section": "NATIONAL",
+  "subsection": "NATIONAL",
+  "scripture_ref": "Psalm 46:8-9",
+  "settings": [
+   {
+    "tune": "RUSSIAN HYMN",
+    "meter": "11. 10. 11. 9.",
+    "key": "Eb major",
+    "author": "Alexis Lwoff, 1833",
+    "composer": "Arr. from Henry F. Chorley, 1842 and John Ellerton, 1870"
+   }
+  ]
  },
  {
   "number": 620,
   "name": "Judge Eternal, throned in splendor",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > National",
+  "section": "NATIONAL",
+  "subsection": null,
+  "scripture_ref": "Psalm 72:4",
+  "settings": [
+   {
+    "tune": "RHUDDLAN",
+    "meter": "8. 7. 8. 7. 8. 7.",
+    "key": "G major",
+    "author": "Henry Scott Holland, 1902",
+    "composer": "Welsh traditional melody"
+   }
+  ]
  },
  {
   "number": 630,
   "name": "Holy Father, in thy mercy",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Special Purposes",
+  "section": "HYMNS FOR SPECIAL PURPOSES",
+  "subsection": null,
+  "scripture_ref": "Col. 1:9-10",
+  "settings": [
+   {
+    "tune": "CAIRNBROOK",
+    "meter": "8.5.8.3.",
+    "key": "G major",
+    "author": "Isabel Stevenson, 1889",
+    "composer": "Ebenezer Prout, 1835-1909"
+   }
+  ]
  },
  {
   "number": 631,
   "name": "Shine thou upon us, Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Special Purposes",
+  "section": "HYMNS FOR SPECIAL PURPOSES",
+  "subsection": null,
+  "scripture_ref": "II Tim. 4:2",
+  "settings": [
+   {
+    "tune": "LEONI",
+    "meter": "6.6.8.4.D.",
+    "key": "F minor",
+    "author": "John Ellerton, 1881",
+    "composer": "Arr. from a Jewish melody"
+   }
+  ]
  },
  {
   "number": 634,
   "name": "We praise thee, O God! For the days of our youth",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": null,
+  "scripture_ref": "Psalm 47:6",
+  "settings": [
+   {
+    "tune": "THINE THE GLORY",
+    "meter": "6. 5. 7. 5. with refrain",
+    "key": "G major",
+    "author": "William P. Mackay, 1863, 1867",
+    "composer": "John J. Husband, 1760-1825"
+   }
+  ]
  },
  {
   "number": 636,
   "name": "Each little flow'r that opens",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": null,
+  "scripture_ref": "Neh. 9:6",
+  "settings": [
+   {
+    "tune": "ALL THINGS BRIGHT AND BEAUTIFUL",
+    "meter": "7. 6. 7. 6. with refrain",
+    "key": "G major",
+    "author": "Cecil Frances Alexander, 1823-1895, alt.",
+    "composer": "Adapted from a Danish folk song"
+   }
+  ]
  },
  {
   "number": 637,
   "name": "God, who made the earth",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": "CHILDREN'S HYMNS",
+  "scripture_ref": "I Peter 5:7",
+  "settings": [
+   {
+    "tune": "SOMMERLIED",
+    "meter": "5. 6. 6. 4.",
+    "key": "G major",
+    "author": "Sarah Betts Rhodes, 1870",
+    "composer": "Hermann von Müller, b. 1859"
+   }
+  ]
  },
  {
   "number": 638,
   "name": "Holy Spirit, hear us",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": "CHILDREN'S HYMNS",
+  "scripture_ref": "Rom. 8:14",
+  "settings": [
+   {
+    "tune": "ERNSTEIN",
+    "meter": "6. 5. 6. 5.",
+    "key": "A major",
+    "author": "William H. Parker, 1845-1929",
+    "composer": "J. Frederick Swift, 1879"
+   }
+  ]
  },
  {
   "number": 640,
   "name": "Gentle Mary laid her Child",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": "CHILDREN'S HYMNS",
+  "scripture_ref": "Luke 2:7",
+  "settings": [
+   {
+    "tune": "TEMPUS ADEST FLORIDUM",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "A major",
+    "author": "Joseph S. Cook, 1919",
+    "composer": "Spring carol, c. 14th Century; Arr. by Sir Ernest MacMillan, 1930"
+   }
+  ]
  },
  {
   "number": 643,
   "name": "I am Jesus' little lamb",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": null,
+  "scripture_ref": "Isa. 40:11",
+  "settings": [
+   {
+    "tune": "WEIL ICH JESU SCHÄFLEIN BIN",
+    "meter": "7. 7. 8. 8. 7. 7.",
+    "key": "Db major",
+    "author": "Henrietta L. von Hayn, 1778; Tr., composite",
+    "composer": "Brüder Choral-Buch, 1784"
+   }
+  ]
  },
  {
   "number": 645,
   "name": "Can a little child like me",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": null,
+  "scripture_ref": "Eph. 5:20",
+  "settings": [
+   {
+    "tune": "THANKSGIVING",
+    "meter": "7. 7. 7. 7. 7. 7. with refrain",
+    "key": "Bb major",
+    "author": "Ascribed to Mary Mapes Dodge",
+    "composer": "W. K. Basswood"
+   }
+  ]
  },
  {
   "number": 649,
   "name": "I belong to Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": "CHILDREN'S HYMNS",
+  "scripture_ref": "I Cor. 6:20",
+  "settings": [
+   {
+    "tune": "DEDICATION",
+    "meter": "6. 5. 7. 5.",
+    "key": "Ab major",
+    "author": "M. Fraser",
+    "composer": "M. A. Sea"
+   }
+  ]
  },
  {
   "number": 656,
   "name": "Ye children, come, give ear to me",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": "CHILDREN'S HYMNS",
+  "scripture_ref": "Psalm 34:11",
+  "settings": [
+   {
+    "tune": "YE CHILDREN, COME",
+    "meter": "C. M. with refrain",
+    "key": "Ab major",
+    "author": "From PSALM 34:11-15; The Psalter, 1912",
+    "composer": "P. J. Sprague"
+   }
+  ]
  },
  {
   "number": 657,
   "name": "The wise may bring their learning",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Children's Hymns",
+  "section": "CHILDREN'S HYMNS",
+  "subsection": null,
+  "scripture_ref": "I Sam. 15:22",
+  "settings": [
+   {
+    "tune": "ELLON",
+    "meter": "7. 6. 7. 6. D.",
+    "key": "F major",
+    "author": "Anon.",
+    "composer": "George Frederick Root, 1820-1895"
+   }
+  ]
  },
  {
   "number": 664,
   "name": "Jesus Is All the World to Me",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "John 15:14",
+  "settings": [
+   {
+    "tune": "He's My Friend",
+    "meter": "8. 6. 8. 6. 8. 8. 4. 4. 3.",
+    "key": "Ab major",
+    "author": "Will L. Thompson, 1847-1909",
+    "composer": "Will L. Thompson, 1847-1909"
+   }
+  ]
  },
  {
   "number": 668,
   "name": "Far and Near the Fields Are Teeming",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Matt. 9:38",
+  "settings": [
+   {
+    "tune": "Clemm",
+    "meter": "8. 7. 8. 7. (with refrain)",
+    "key": "Ab major",
+    "author": "J. O. Thompson",
+    "composer": "J. B. O. Clemm"
+   }
+  ]
  },
  {
   "number": 669,
   "name": "Wonderful Love",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "I John 3:1",
+  "settings": [
+   {
+    "tune": "Wonderful Love",
+    "meter": "10.8.10.7.8.10.",
+    "key": "Eb major",
+    "author": "Robert Walmsley, 1831-1905",
+    "composer": "Adam Watson, 1845-1912"
+   }
+  ]
  },
  {
   "number": 670,
   "name": "Thy God Reigneth!",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Isa. 52:7",
+  "settings": [
+   {
+    "tune": "Thy God Reigneth",
+    "meter": "7. 4. 7. 4. 7. 7. 7. 4. 4.",
+    "key": "Bb major",
+    "author": "Fred S. Shepherd",
+    "composer": "James McGranahan, 1840-1907"
+   }
+  ]
  },
  {
   "number": 671,
   "name": "Thy Word Have I Hid in My Heart",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Psalm 119:11",
+  "settings": [
+   {
+    "tune": "Thy Word Have I Hid in My Heart",
+    "meter": "8. 7. 8. 7. (with refrain)",
+    "key": "E major",
+    "author": "Adapted by E. O. Sellers, 1908",
+    "composer": "E. O. Sellers, 1908"
+   }
+  ]
  },
  {
   "number": 672,
   "name": "He Lifted Me",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Psalm 40:2",
+  "settings": [
+   {
+    "tune": "He Lifted Me",
+    "meter": "8.8.8.6. (with refrain)",
+    "key": "G major",
+    "author": "Charlotte G. Homer",
+    "composer": "Charles H. Gabriel, 1856-1932"
+   }
+  ]
  },
  {
   "number": 673,
   "name": "He Was Wounded for Our Transgressions",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Isa. 53:1",
+  "settings": [
+   {
+    "tune": "He Was Wounded for Our Transgressions",
+    "meter": "11.10.11.10.(with refrain)",
+    "key": "G major",
+    "author": "From ISA. 53:1-8; Richard J. Oliver",
+    "composer": "Richard J. Oliver"
+   }
+  ]
  },
  {
   "number": 680,
   "name": "Anywhere with Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Matt. 28:20",
+  "settings": [
+   {
+    "tune": "Anywhere",
+    "meter": "11.11.11.11. (with refrain)",
+    "key": "D major",
+    "author": "Jessie H. Brown, 1861-1921, and Mrs. C. M. Alexander",
+    "composer": "Daniel B. Towner, 1850-1919"
+   }
+  ]
  },
  {
   "number": 682,
   "name": "Trusting Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Eph. 1:12-13",
+  "settings": [
+   {
+    "tune": "Trusting Jesus",
+    "meter": "7. 7. 7. 7. (with refrain)",
+    "key": "G major",
+    "author": "Edgar Page Stites",
+    "composer": "Ira D. Sankey, 1840-1908"
+   }
+  ]
  },
  {
   "number": 683,
   "name": "Praise Him! Praise Him!",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Rev. 5:9",
+  "settings": [
+   {
+    "tune": "Praise Him",
+    "meter": "12.10.12.10.11.10. (with refrain)",
+    "key": "Ab major",
+    "author": "Fanny J. Crosby, 1869",
+    "composer": "Chester G. Allen"
+   }
+  ]
  },
  {
   "number": 684,
   "name": "Bring Them In",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Matt. 18:11",
+  "settings": [
+   {
+    "tune": "Bring Them In",
+    "meter": "L. M. (with refrain)",
+    "key": "Ab major",
+    "author": "Alexcenah Thomas",
+    "composer": "William A. Ogden, 1841-1897"
+   }
+  ]
  },
  {
   "number": 687,
   "name": "He Is Coming Again",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Luke 21:27",
+  "settings": [
+   {
+    "tune": "He Is Coming Again",
+    "meter": "9.9.9.11 (with refrain)",
+    "key": "Bb major",
+    "author": "Mabel Johnston Camp",
+    "composer": "Mabel Johnston Camp"
+   }
+  ]
  },
  {
   "number": 688,
   "name": "Yes, For Me He Careth",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "I Peter 5:7",
+  "settings": [
+   {
+    "tune": "Richards",
+    "meter": "8.7.8.7.D.",
+    "key": "F major",
+    "author": "Horatius Bonar, 1844",
+    "composer": "Arr. from Emmelar"
+   }
+  ]
  },
  {
   "number": 689,
   "name": "One Day!",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Heb. 9:28",
+  "settings": [
+   {
+    "tune": "One Day!",
+    "meter": "11.10.11.10.(with refrain)",
+    "key": "Db major",
+    "author": "J. Wilbur Chapman, 1859-1918",
+    "composer": "Charles H. Marsh, 1889-"
+   }
+  ]
  },
  {
   "number": 690,
   "name": "Jesus Paid It All",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Isa. 1:18",
+  "settings": [
+   {
+    "tune": "Jesus Paid It All",
+    "meter": "6. 6. 6. 6. (with refrain)",
+    "key": "Eb major",
+    "author": "Elvina M. Hall, 1865",
+    "composer": "John T. Grape, b. 1833"
+   }
+  ]
  },
  {
   "number": 692,
   "name": "Is It the Crowning Day?",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "I Peter 5:4",
+  "settings": [
+   {
+    "tune": "Is It the Crowning Day",
+    "meter": "6. 4. 6. 7. 7. (with refrain)",
+    "key": "Db major",
+    "author": "George W. Whitcomb",
+    "composer": "Charles H. Marsh, 1889-"
+   }
+  ]
  },
  {
   "number": 695,
   "name": "I Am a Stranger Here",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "II Cor. 5:20",
+  "settings": [
+   {
+    "tune": "The King's Business",
+    "meter": "12.12.12.8. (with refrain)",
+    "key": "E major",
+    "author": "E. T. Cassel",
+    "composer": "Flora H. Cassel"
+   }
+  ]
  },
  {
   "number": 696,
   "name": "God Will Take Care of You",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "I Peter 5:7",
+  "settings": [
+   {
+    "tune": "God Will Take Care",
+    "meter": "C. M. (with refrain)",
+    "key": "Bb major",
+    "author": "Civilla D. Martin, 1905",
+    "composer": "W. Stillman Martin, 1905"
+   }
+  ]
  },
  {
   "number": 698,
   "name": "Only a Sinner",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Eph. 1:6",
+  "settings": [
+   {
+    "tune": "Only a Sinner",
+    "meter": "10.10.9.9. (with alleluias)",
+    "key": "C major",
+    "author": "James M. Gray, 1851-1935",
+    "composer": "Daniel B. Towner, 1850-1919"
+   }
+  ]
  },
  {
   "number": 699,
   "name": "'Tis So Sweet to Trust in Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Gal. 2:20",
+  "settings": [
+   {
+    "tune": "'Tis So Sweet to Trust in Jesus",
+    "meter": "8. 7. 8. 7. (with refrain)",
+    "key": "Ab major",
+    "author": "Louisa M. R. Stead",
+    "composer": "William J. Kirkpatrick, 1838-1921"
+   }
+  ]
  },
  {
   "number": 701,
   "name": "Master, the Tempest Is Raging",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Mark 4:37",
+  "settings": [
+   {
+    "tune": "Peace! Be Still!",
+    "meter": "8.8.9.7.8.6.10.7. (with refrain)",
+    "key": "C major",
+    "author": "Mary A. Baker",
+    "composer": "Horatio R. Palmer, 1834-1901"
+   }
+  ]
  },
  {
   "number": 702,
   "name": "Wonderful Grace of Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "I Tim. 1:15",
+  "settings": [
+   {
+    "tune": "Wonderful Grace of Jesus",
+    "meter": "7. 6. 7. 6. 7. 6. 9. 3. (with refrain)",
+    "key": "Db major",
+    "author": "Haldor Lillenas, 1885-",
+    "composer": "Haldor Lillenas, 1885-"
+   }
+  ]
  },
  {
   "number": 703,
   "name": "Every Day Will I Bless Thee",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Psalm 72:15",
+  "settings": [
+   {
+    "tune": "Every Day",
+    "meter": "C. M. (with refrain)",
+    "key": "F major",
+    "author": "J. E. A.",
+    "composer": "James McGranahan, 1840-1907"
+   }
+  ]
  },
  {
   "number": 705,
   "name": "Marvelous Grace of Our Loving Lord",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Rom. 5:20",
+  "settings": [
+   {
+    "tune": "Grace",
+    "meter": "9.9.9.9. (with refrain)",
+    "key": "G major",
+    "author": "Julia H. Johnston",
+    "composer": "Daniel B. Towner, 1850-1919"
+   }
+  ]
  },
  {
   "number": 708,
   "name": "Moment by Moment",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "I Thess. 5:9-10",
+  "settings": [
+   {
+    "tune": "Moment by Moment",
+    "meter": "10.10.10.10. (with refrain)",
+    "key": "F major",
+    "author": "Daniel W. Whittle, 1840-1901",
+    "composer": "May Whittle Moody, b. 1870"
+   }
+  ]
  },
  {
   "number": 709,
   "name": "I Will Sing the Wondrous Story",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Rev. 15:3",
+  "settings": [
+   {
+    "tune": "I Will Sing the Wondrous Story",
+    "meter": "8. 7. 8. 7. (with refrain)",
+    "key": "Eb major",
+    "author": "Francis H. Rawley, b. 1854",
+    "composer": "Peter P. Bilhorn, b. 1861"
+   }
+  ]
  },
  {
   "number": 711,
   "name": "The Name of Jesus",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Phil. 2:9-10",
+  "settings": [
+   {
+    "tune": "The Name of Jesus",
+    "meter": "8.8.8.7. (with refrain)",
+    "key": "C major",
+    "author": "W. C. Martin",
+    "composer": "Edmund S. Lorenz"
+   }
+  ]
  },
  {
   "number": 715,
   "name": "Jesus, I Come",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Isa. 61:1",
+  "settings": [
+   {
+    "tune": "Jesus, I Come",
+    "meter": "9.8.9.6.9.9.9.6.",
+    "key": "A major",
+    "author": "W. T. Sleeper, c. 1840-1920",
+    "composer": "George C. Stebbins, 1846-1945"
+   }
+  ]
  },
  {
   "number": 717,
   "name": "My Anchor Holds",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Heb. 6:19",
+  "settings": [
+   {
+    "tune": "My Anchor Holds",
+    "meter": "7. 7. 7. 7. 7. 7. (with refrain)",
+    "key": "C major",
+    "author": "W. C. Martin, alt.",
+    "composer": "Daniel B. Towner, 1850-1919"
+   }
+  ]
  },
  {
   "number": 718,
   "name": "Leaning on the Everlasting Arms",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Deut. 33:27",
+  "settings": [
+   {
+    "tune": "Leaning on the Everlasting Arms",
+    "meter": "10.9.10.9. (with refrain)",
+    "key": "A major",
+    "author": "Elisha A. Hoffman, 1839-1929",
+    "composer": "A. J. Showalter"
+   }
+  ]
  },
  {
   "number": 719,
   "name": "A Shelter in the Time of Storm",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Isa. 32:2",
+  "settings": [
+   {
+    "tune": "A Shelter in the Time of Storm",
+    "meter": "L. M. (with refrain)",
+    "key": "F major",
+    "author": "Vernon J. Charlesworth; Arr. by Ira D. Sankey, 1840-1907",
+    "composer": "Ira D. Sankey, 1840-1908"
+   }
+  ]
  },
  {
   "number": 720,
   "name": "The Child of a King",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Rom. 8:16-17",
+  "settings": [
+   {
+    "tune": "The Child of a King",
+    "meter": "10.11.11.11. (with refrain)",
+    "key": "E major",
+    "author": "Hattie E. Buell",
+    "composer": "John B. Sumner"
+   }
+  ]
  },
  {
   "number": 721,
   "name": "Nor Silver Nor Gold",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "I Peter 1:18, 19",
+  "settings": [
+   {
+    "tune": "Nor Silver Nor Gold",
+    "meter": "12.11.12.11. (with refrain)",
+    "key": "D major",
+    "author": "James M. Gray, 1851-1935",
+    "composer": "Daniel B. Towner, 1850-1919"
+   }
+  ]
  },
  {
   "number": 725,
   "name": "His Eye Is on the Sparrow",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": "HYMNS FOR INFORMAL OCCASIONS",
+  "scripture_ref": "Matt. 10:29",
+  "settings": [
+   {
+    "tune": "His Eye Is on the Sparrow",
+    "meter": "7. 6. 7. 6. 7. 6. 7. 7.",
+    "key": "Db major",
+    "author": "Civilla D. Martin, 1868-1948",
+    "composer": "Charles H. Gabriel, 1856-1932"
+   }
+  ]
  },
  {
   "number": 726,
   "name": "Saved by Grace",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Ecc. 12:6",
+  "settings": [
+   {
+    "tune": "Saved by Grace",
+    "meter": "L. M. (with refrain)",
+    "key": "F major",
+    "author": "Fanny J. Crosby 1893",
+    "composer": "George C. Stebbins, 1893; Alt. by Seymour Swets, 1934"
+   }
+  ]
  },
  {
   "number": 727,
   "name": "When the Roll Is Called Up Yonder",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "I Thess. 4:16",
+  "settings": [
+   {
+    "tune": "When the Roll Is Called",
+    "meter": "15.11.15.11. (with refrain)",
+    "key": "Ab major",
+    "author": "James M. Black",
+    "composer": "James M. Black"
+   }
+  ]
  },
  {
   "number": 729,
   "name": "Home of the Soul",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Rev. 21:10",
+  "settings": [
+   {
+    "tune": "Home of the Soul",
+    "meter": null,
+    "key": "Eb major",
+    "author": "Ellen H. Gates",
+    "composer": "Philip Phillips, 1834-1895"
+   }
+  ]
  },
  {
   "number": 730,
   "name": "No Night There",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "OCCASIONAL HYMNS > Hymns for Informal Occasions",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "Rev. 22:5",
+  "settings": [
+   {
+    "tune": "No Night There",
+    "meter": "7.6.7.6. (with refrain)",
+    "key": "Eb major",
+    "author": "John R. Clements",
+    "composer": "Hart P. Danks"
+   }
+  ]
  },
  {
   "number": 732,
   "name": "I asked the Lord that I might grow In faith, and love, and ev'ry grace",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "ADDITIONAL HYMNS",
+  "section": "HYMNS FOR INFORMAL OCCASIONS",
+  "subsection": null,
+  "scripture_ref": "James 1:2-3",
+  "settings": [
+   {
+    "tune": "EARNESTNESS",
+    "meter": "L. M.",
+    "key": "F major",
+    "author": "John Newton, 1725-1807",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 733,
   "name": "My righteous God, Who oft of old Hast saved from troubles manifold",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 4:1",
+  "settings": [
+   {
+    "tune": "SERENITY",
+    "meter": "L. M.",
+    "key": "F major",
+    "author": "From PSALM 4, The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 735,
   "name": "Hear, O my Lord, regard my cry",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 17:1",
+  "settings": [
+   {
+    "tune": "LONGFELLOW",
+    "meter": "8.6.8.6.8.8.",
+    "key": "Eb major",
+    "author": "From PSALM 17; The Psalter, 1912; alt. in Psalms and Hymns of Reformed Worship, 1991",
+    "composer": "Frederic F. Bullard, 1864-1904"
+   }
+  ]
  },
  {
   "number": 736,
   "name": "Jehovah hear thee in thy grief",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 20:1",
+  "settings": [
+   {
+    "tune": "TALLIS' CANON",
+    "meter": "L.M.",
+    "key": "G major",
+    "author": "From PSALM 20; The Psalter, 1912; alt. in Psalter Hymnal, 1959",
+    "composer": "Thomas Tallis, 1520-1585"
+   }
+  ]
  },
  {
   "number": 737,
   "name": "The king rejoices in Your strength, O Lord",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 21:1",
+  "settings": [
+   {
+    "tune": "KING REJOICE",
+    "meter": "C.M.D.",
+    "key": "G major",
+    "author": "From PSALM 21; Marie J. Post, 1985",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 738,
   "name": "Be Thou my Judge, O righteous Lord",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 26:1",
+  "settings": [
+   {
+    "tune": "NEW LIFE",
+    "meter": "C.M.",
+    "key": "Eb major",
+    "author": "From PSALM 26; The Psalter, 1912",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 739,
   "name": "O Lord, to Thee I cry",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 28:1",
+  "settings": [
+   {
+    "tune": "REMNANT",
+    "meter": "S.M.",
+    "key": "G major",
+    "author": "From PSALM 28; The Psalter, 1912",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 740,
   "name": "Be Thou my Helper in the strife",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 35:1",
+  "settings": [
+   {
+    "tune": "ALTADENA",
+    "meter": "L.M.D.",
+    "key": "Bb major",
+    "author": "From PSALM 35; The Psalter, 1912",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 741,
   "name": "Teach me the measure of my days, Thou Maker of my frame",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 39:4",
+  "settings": [
+   {
+    "tune": "MY ALL",
+    "meter": "C.M.",
+    "key": "E major",
+    "author": "From PSALM 39:4-7; Psalter Hymnal, 1959",
+    "composer": "Hartmut Huschens, 1995"
+   },
+   {
+    "tune": "ST. FLAVIAN",
+    "meter": "C.M.",
+    "key": "F major",
+    "author": "From PSALM 39:4-7; Psalter Hymnal, 1959",
+    "composer": "Day's Psalter, 1562"
+   }
+  ]
  },
  {
   "number": 742,
   "name": "How blest the man who thoughtfully",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 41:1",
+  "settings": [
+   {
+    "tune": "DEDEKAM",
+    "meter": "C.M.D.",
+    "key": "Eb major",
+    "author": "From PSALM 41, The Psalter, 1912",
+    "composer": "Sophie Dedekam"
+   }
+  ]
  },
  {
   "number": 744,
   "name": "Mighty mortal, boasting evil",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 52:1",
+  "settings": [
+   {
+    "tune": "FLOURISH",
+    "meter": "8.7.8.7.D.",
+    "key": "F major",
+    "author": "From PSALM 52; Helen Otte, 1985",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 745,
   "name": "The fool hath said in his heart",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 53:1",
+  "settings": [
+   {
+    "tune": "THE FOOL SAYS",
+    "meter": "C. M.",
+    "key": "E minor",
+    "author": "From PSALM 53; Marie J. Post, 1982",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 746,
   "name": "O save me by Thy Name",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 54:1",
+  "settings": [
+   {
+    "tune": "FRÖHLICH",
+    "meter": "S.M.",
+    "key": "Eb major",
+    "author": "From PSALM 54, The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 747,
   "name": "I need Your help, O Lord my God",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 55:1",
+  "settings": [
+   {
+    "tune": "RELEASE",
+    "meter": "C.M.D.",
+    "key": "C minor",
+    "author": "From PSALM 55; Helen Otte, 1984",
+    "composer": "Danish melody"
+   }
+  ]
  },
  {
   "number": 748,
   "name": "O God, be merciful to me",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 57:1",
+  "settings": [
+   {
+    "tune": "MERCIFUL",
+    "meter": "L.M.D.",
+    "key": "D major",
+    "author": "From PSALM 57; The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 749,
   "name": "O mighty rulers, can you claim",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 58:1",
+  "settings": [
+   {
+    "tune": "SHEPHERDS' PIPES",
+    "meter": "C.M.D.",
+    "key": "G minor",
+    "author": "From PSALM 58; Bert Polman, 1983",
+    "composer": "Annabeth McClelland Gay, 1952; har. by Dale Grotenhuis, 1985"
+   }
+  ]
  },
  {
   "number": 750,
   "name": "Protect and save me, O my God",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 59:1",
+  "settings": [
+   {
+    "tune": "DUARTE",
+    "meter": "C.M.",
+    "key": "Eb major",
+    "author": "From PSALM 59; The Psalter, 1912; alt. in Psalter Hymnal, 1987",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 751,
   "name": "O God, Thou hast rejected us",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 60:1",
+  "settings": [
+   {
+    "tune": "INGLEWOOD",
+    "meter": "C.M.",
+    "key": "C major",
+    "author": "From PSALM 60; The Psalter, 1912",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 752,
   "name": "When, overwhelm'd with grief",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 61:1",
+  "settings": [
+   {
+    "tune": "SAINT'S CRY",
+    "meter": "S.M.",
+    "key": "E minor",
+    "author": "From PSALM 61; Isaac Watts, 1674-1748",
+    "composer": "Esther Kamps, 1995; har. by Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 754,
   "name": "Make haste, O God, to save",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 70:1",
+  "settings": [
+   {
+    "tune": "MAKE HASTE",
+    "meter": "S.M.",
+    "key": "G major",
+    "author": "From PSALM 70, The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 755,
   "name": "From days of early youth, O God",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 71:17",
+  "settings": [
+   {
+    "tune": "FORSAKE ME NOT",
+    "meter": "C.M.",
+    "key": "Ab major",
+    "author": "From PSALM 71:17-24; The Psalter, 1912; st. 1, line 1, alt. in Psalter Hymnal, 1934",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 756,
   "name": "O God, Thou art our King of old",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 74:12",
+  "settings": [
+   {
+    "tune": "HACIENDA HEIGHTS",
+    "meter": "C.M.",
+    "key": "G major",
+    "author": "From PSALM 74:12-23; The Psalter, 1912",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 758,
   "name": "Now to God our King",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 81:1",
+  "settings": [
+   {
+    "tune": "OCEAN VISTA",
+    "meter": "5.6.5.5.5.6.",
+    "key": "F major",
+    "author": "From PSALM 81:1-5, 8-10, 13-16; Benjamin Essenburg, 1931",
+    "composer": "Charles Christian Beamer, 1995"
+   },
+   {
+    "tune": "TRUMPET",
+    "meter": "5.6.5.5.5.6.",
+    "key": "D major",
+    "author": "From PSALM 81:1-5, 8-10, 13-16; Benjamin Essenburg, 1931",
+    "composer": "Ascribed to Maitre Pierre, 1562; har. by Henry Bruinsma, 1954"
+   }
+  ]
  },
  {
   "number": 759,
   "name": "There where the judges gather",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 82:1",
+  "settings": [
+   {
+    "tune": "HEAR YOU JUDGES",
+    "meter": "7.6.7.6.D.",
+    "key": "G major",
+    "author": "From PSALM 82; Adapted by Henry Zylstra, 1953",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 761,
   "name": "Lord, the God of my salvation, Day and night I cry to Thee",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 88:1",
+  "settings": [
+   {
+    "tune": "ACCEPTANCE",
+    "meter": "8.7.8.7.D.",
+    "key": "D major",
+    "author": "From PSALM 88; The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 763,
   "name": "Unto the Lord lift thankful voices",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 105:1",
+  "settings": [
+   {
+    "tune": "THANKFUL VOICES",
+    "meter": "9.9.8.8.8.8.",
+    "key": "C major",
+    "author": "From PSALM 105:1-10, 42-45; Samuel G. Brondsema, 1931",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 764,
   "name": "O praise the Lord, for He is good",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 106:1",
+  "settings": [
+   {
+    "tune": "SEDGWICK",
+    "meter": "C.M.D.",
+    "key": "G major",
+    "author": "From PSALM 106; Marie J. Post, 1985",
+    "composer": "Lee Hastings Bristol, Jr., 1951"
+   }
+  ]
  },
  {
   "number": 765,
   "name": "My heart is firmly fixed",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 108:1",
+  "settings": [
+   {
+    "tune": "ST. THOMAS",
+    "meter": "S.M.",
+    "key": "F major",
+    "author": "From PSALM 108; The Psalter, 1912; alt. in Psalter Hymnal, 1987",
+    "composer": "Aaron Williams, 1763; har. by Lowell Mason, 1792-1872"
+   }
+  ]
  },
  {
   "number": 767,
   "name": "O give the Lord wholehearted praise",
-  "why": "May be under copyright"
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 111:1",
+  "settings": [
+   {
+    "tune": "OSSETT",
+    "meter": "L.M.",
+    "key": "C major",
+    "author": "From PSALM 111; The Psalter, 1912; alt. in Psalter Hymnal, 1987",
+    "composer": "Companion Tunes to Gadsby's Hymnbook (1927)"
+   }
+  ]
  },
  {
   "number": 768,
   "name": "Praise ye the LORD. The man is blessed",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 112:1",
+  "settings": [
+   {
+    "tune": "TOPANGA CANYON",
+    "meter": "C.M.D.",
+    "key": "E major",
+    "author": "From PSALM 112, The Book of Psalms for Singing, 1973",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 769,
   "name": "I cried in trouble to the Lord",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 120:1",
+  "settings": [
+   {
+    "tune": "URQUIDEZ LANE",
+    "meter": "C.M.",
+    "key": "D major",
+    "author": "From PSALM 120, The Book of Psalms for Singing, 1973",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 770,
   "name": "Those hating Zion have afflicted me",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 129:1",
+  "settings": [
+   {
+    "tune": "FFIGYSBREN",
+    "meter": "10.10.10.10.",
+    "key": "F major",
+    "author": "From PSALM 129, Marie J. Post, 1985",
+    "composer": "Welsh hymn melody"
+   }
+  ]
  },
  {
   "number": 771,
   "name": "By Babel's streams we sat and wept",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 137:1",
+  "settings": [
+   {
+    "tune": "FORGET NOT ZION",
+    "meter": "L. M.",
+    "key": "A major",
+    "author": "From PSALM 137; The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   },
+   {
+    "tune": "RANCHO VERDE",
+    "meter": "L. M.",
+    "key": "D major",
+    "author": "From PSALM 137; The Psalter, 1912",
+    "composer": "Charles Christian Beamer, 1995"
+   }
+  ]
  },
  {
   "number": 772,
   "name": "Deliver me from evil",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 140:1",
+  "settings": [
+   {
+    "tune": "THE LORD WILL HELP",
+    "meter": "7.6.7.6.D.",
+    "key": "G major",
+    "author": "From PSALM 140; The Psalter, 1912; alt. by Bert Witvoet, 1985",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 773,
   "name": "O Lord, make haste to hear my cry",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 141:1",
+  "settings": [
+   {
+    "tune": "REFROMECH 1599",
+    "meter": "L.M.",
+    "key": "C major",
+    "author": "From PSALM 141; The Psalter, 1912; st. 4, lines 1-2, alt.",
+    "composer": "Gesangbuch, Trier, 1955; har. by Hartmut Huschens, 1995"
+   }
+  ]
  },
  {
   "number": 774,
   "name": "When morning lights the eastern skies",
-  "why": "Under copyright"
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": "PSALTER SUPPLEMENT",
+  "section": "PSALTER SUPPLEMENT",
+  "subsection": null,
+  "scripture_ref": "Psalm 143:8",
+  "settings": [
+   {
+    "tune": "MORNING PSALM",
+    "meter": "C.M.",
+    "key": "D major",
+    "author": "From PSALM 143:8-12, The Psalter, 1912",
+    "composer": "Hartmut Huschens, 1995"
+   }
+  ]
  }
 ]
