@@ -1,0 +1,38 @@
+---
+// On the first page: the whole hymnal kept on this device, and the site as an app. Nothing shows where the browser can't.
+---
+<section class="offline" hidden>
+  <h2>Use it offline</h2>
+  <p class="small about">Keep every hymn, with its music and slides, on this device.</p>
+  <div class="opts"><button type="button" class="primary get">Download for offline use</button><button type="button" class="install" hidden>Install as an app</button><button type="button" class="remove" hidden>Remove the download</button></div>
+  <progress max="1" value="0" hidden aria-label="Download"></progress>
+  <p class="small" role="status"></p>
+  <p class="small ios" hidden>On an iPhone or iPad, first add the hymnal to the home screen (Share, then Add to Home Screen). Then open it from there and download it: Safari keeps the two apart, and may clear its own copy after a week without a visit.</p>
+</section>
+<script>
+  import { can, wanted, finished, start, remove, listing } from '../lib/offline.js'
+  const box = document.querySelector<HTMLElement>('.offline')!, $ = <T extends HTMLElement>(q: string) => box.querySelector<T>(q)!
+  const get = $<HTMLButtonElement>('.get'), gone = $<HTMLButtonElement>('.remove'), install = $<HTMLButtonElement>('.install'), bar = $<HTMLProgressElement>('progress'), say = $('[role=status]')
+  const app = matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone
+  const paint = (busy = false) => {
+    get.hidden = busy || (wanted() && finished()); get.textContent = wanted() ? 'Go on with the download' : 'Download for offline use'
+    gone.hidden = !wanted(); gone.textContent = finished() ? 'Remove the download' : 'Cancel'; bar.hidden = !busy
+  }
+  const kept = 'The whole hymnal is on this device. It is kept up to date when there is a connection.'
+  if (can) {
+    box.hidden = false; paint(); if (wanted() && finished()) say.textContent = kept
+    $('.ios').hidden = !!app || !(/iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
+    if (!finished()) listing().then((l) => { $('.about').append(` About ${Math.round(l.bytes / 1e6)} MB to download, taking ${Math.round(l.disk / 1e6)} MB on the device.`) }).catch(() => {})
+    addEventListener('offline-copy', (e) => {
+      const d = (e as CustomEvent).detail
+      if (d.total) { paint(true); bar.max = d.total; bar.value = d.done; const s = `Downloading: ${Math.floor((100 * d.done) / d.total)}%`; if (say.textContent !== s) say.textContent = s }
+      else { paint(); say.textContent = d.error ? `${d.error} What was downloaded is kept.` : d.finished ? kept : d.elsewhere ? 'It is downloading in another tab.' : d.removed ? 'The download was removed.' : '' }
+    })
+    get.addEventListener('click', () => { paint(true); say.textContent = 'Downloading…'; start() })
+    gone.addEventListener('click', () => { gone.hidden = true; remove() })
+    let ask: any
+    addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ask = e; install.hidden = false })
+    install.addEventListener('click', async () => { ask?.prompt(); await ask?.userChoice; ask = null; install.hidden = true })
+    addEventListener('appinstalled', () => { install.hidden = true })
+  }
+</script>

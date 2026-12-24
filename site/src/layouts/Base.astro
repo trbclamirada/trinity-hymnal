@@ -9,7 +9,7 @@ const { title, book, wide } = Astro.props
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title><link rel="icon" href="data:," />
-  <link rel="manifest" href="/manifest.webmanifest" /><link rel="apple-touch-icon" href={icon.src} /><meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="/manifest.webmanifest" /><meta name="theme-color" content={(book || BOOKS[0]).accent} /><link rel="apple-touch-icon" href={icon.src} /><meta name="apple-mobile-web-app-capable" content="yes" />
   <script is:inline>
     // Before the first paint: the reader's choice, or the system's setting. The button stores a choice only while it differs from the system's.
     (() => {
@@ -38,6 +38,8 @@ const { title, book, wide } = Astro.props
   <script>
     import { loadRows, find, item } from '../lib/search.js'
     import { vimMove } from '../lib/dropdown.js'
+    import { setupOffline } from '../lib/offline.js'
+    setupOffline()
     const dlg = document.querySelector<HTMLDialogElement>('#search')!, q = document.querySelector<HTMLInputElement>('#q')!, hits = document.querySelector('#hits')!
     const here = document.body.dataset.book
     let ready = false, sel = 0
