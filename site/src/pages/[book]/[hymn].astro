@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro'
 import { BOOKS, load, elsewhere, slugify, pretty } from '../../lib/books.js'
 import { score, SOURCE_NAMES } from '../../lib/scores.js'
 import { deckFor, credits } from '../../lib/deck.js'
+import { SHIFTS, shiftLabel } from 'pulpweaver4-music-player'
 export const getStaticPaths = () => BOOKS.flatMap((b) => load(b.id).hymns.map((h) => ({ params: { book: b.id, hymn: h.slug } })))
 const book = load(Astro.params.book), h = book.hymns.find((x) => x.slug === Astro.params.hymn), s0 = h.settings[0]
 const by = (kind, v) => `/${book.id}/by/${kind}/#${slugify(v)}`
@@ -37,7 +38,13 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
       </div>
     {players.length > 0 && <section class="play panel" id="p-music" role="tabpanel" aria-labelledby="t-music" hidden>
       {players.length > 1 && <div class="panels sub" role="tablist" aria-label="Tunes">{players.map((p, i) => <button type="button" role="tab" id={`t-tune${i}`} aria-controls={`p-tune${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{p.s.tune || p.s.variant || `Setting ${i + 1}`}</button>)}</div>}
-      {players.map((p, i) => <div id={`p-tune${i}`} role={players.length > 1 ? 'tabpanel' : undefined} aria-labelledby={players.length > 1 ? `t-tune${i}` : undefined} hidden={i > 0}>{p.score ? <figure class="score" data-verses={p.score.verses}>
+      {players.map((p, i) => <div id={`p-tune${i}`} role={players.length > 1 ? 'tabpanel' : undefined} aria-labelledby={players.length > 1 ? `t-tune${i}` : undefined} hidden={i > 0}>{p.score ? <figure class="score" data-tune={p.i} data-key={JSON.stringify(p.score.key)}>
+        <div class="mix small">
+          <span class="parts" role="group" aria-label="Parts"></span>
+          <span class="bpm" role="group" aria-label="Tempo"><button type="button" class="slower" aria-label="Slower" disabled>−</button><label><input type="number" inputmode="numeric" disabled /> BPM</label><button type="button" class="faster" aria-label="Faster" disabled>+</button><button type="button" class="reset" title="Back to the usual tempo" aria-label="Back to the usual tempo" hidden>↺</button></span>
+          {deck?.settings[p.i].abc && <label>Key <select class="key" disabled>{[...SHIFTS].reverse().map((n) => <option value={n} selected={n === 0}>{shiftLabel(p.score.key || undefined, n)}</option>)}</select></label>}
+          <label>Chords and capo <select class="capo" disabled><option value="">Hidden</option></select></label>
+        </div>
         <div class="dock"><button type="button" class="go" disabled>Play</button>{deck && <button type="button" class="asslides" data-tune={p.i} data-mode="music" disabled title="Show the notes and words as slides, from the first verse">Quick Slides</button>}<span class="where small" aria-live="polite"></span>
           <label class="small">Verses <select class="verses">{Array.from({ length: p.score.verses }, (_, i) => <option value={i + 1} selected={i + 1 === p.score.verses}>{i + 1}</option>)}</select></label></div>
         {p.score.systems.map((svg) => <div class="music-system" set:html={svg} />)}
@@ -108,8 +115,9 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
   </script>
   <script>
     import { setupSlides } from '../../lib/slides/tab.js'
+    import { setupScores } from '../../lib/player.js'
     import { dropdown } from '../../lib/dropdown.js'
-    setupSlides()
+    setupSlides(); setupScores()
     document.querySelectorAll('main select').forEach(dropdown)
     const frames = [...document.querySelectorAll<HTMLIFrameElement>('iframe[data-src]')]
     const theme = () => { for (const f of frames) f.src = `${f.dataset.src}?theme=${document.documentElement.dataset.theme}` }
@@ -118,20 +126,5 @@ const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
       if (e.origin !== 'https://hymnshare.org' || e.data?.type !== 'hymnshare:resize') return
       const f = frames.find((x) => x.contentWindow === e.source); if (f) f.style.height = `${e.data.height}px`
     })
-
-    import { Player } from 'pulpweaver4-music-player'
-    let ctx: AudioContext | undefined
-    const audio = () => (ctx ??= new AudioContext())
-    const all: Player[] = []
-    for (const fig of document.querySelectorAll<HTMLElement>('figure.score')) {
-      const timing = JSON.parse(fig.querySelector('.timing')!.textContent!)
-      const go = fig.querySelector<HTMLButtonElement>('.go')!, where = fig.querySelector('.where')!, verses = fig.querySelector<HTMLSelectElement>('.verses')!
-      const report = (st: { playing: boolean; label: string; error: string }) => { go.textContent = st.playing ? 'Pause' : 'Play'; where.textContent = st.error || st.label }
-      const make = () => new Player(timing, +verses.value, report, { root: fig, audio, follow: (el) => el.closest('.music-system')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }) })
-      let p = make(); all.push(p)
-      go.disabled = false
-      go.addEventListener('click', () => { for (const o of all) if (o !== p && o.state().playing) o.pause(); p.toggle() })
-      verses.addEventListener('change', () => { const i = all.indexOf(p); p.dispose(); p = all[i] = make(); report(p.state()) })
-    }
   </script>
 </Base>

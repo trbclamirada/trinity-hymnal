@@ -6,6 +6,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { readMusicXml, tuneToAbc, engraveAbc } from 'pulpweaver4-music'
 import { toHtml } from 'hast-util-to-html'
+import { moved } from 'pulpweaver4-music-player'
+import { pageOptions } from './engraving.js'
 
 const ROOT = path.resolve(process.cwd(), '..')
 const ONLY = process.env.SCORES ? new Set(process.env.SCORES.split(',')) : null
@@ -43,6 +45,13 @@ function shift(abc, bookKey) {
   return shortest(book.pc - tonic)
 }
 
+/** The key it is engraved in, { fifths, mode }: major or minor as the book says, if the signature is the book's. */
+function keyAfter(abc, t, bookKey) {
+  const src = abcKey(abc); if (!src) return null
+  const minor = (k) => /^\s*[A-G]\s*[b♭#♯]?\s*(m|min|minor|aeo\w*)\s*$/i.test(k || ''), { fifths } = t ? moved({ fifths: src.fifths, mode: 'major' }, t) : src
+  return { fifths, mode: minor(parseKey(bookKey)?.fifths === fifths ? bookKey : /^K:\s*(\S*)/m.exec(abc)?.[1]) ? 'minor' : 'major' }
+}
+
 const made = new Map()
 /** The score for one setting of a hymn, or null: { systems: [svg html], timing, verses, ... }. */
 export async function score(book, slug, s) {
@@ -54,13 +63,9 @@ export async function score(book, slug, s) {
   try {
     const src = fs.readFileSync(`${ROOT}/data/${book}/notation/${n.file}`, 'utf8')
     const abc = n.file.endsWith('.musicxml') ? tuneToAbc(readMusicXml(src)) : src
-    const stanzas = s.stanzas?.length ? s.stanzas.map((st) => st.join('\n')) : undefined
     const t = shift(abc, s.key)
-    const e = await engraveAbc(abc, {
-      staffWidth: 720, stanzas, refrain: s.refrain?.length ? s.refrain.join('\n') : undefined,
-      transpose: t, amen: s.amen ? 'add' : 'none',
-    })
-    out = { ...n, abc, transpose: t, systems: e.systems.map((y) => toHtml(y.svg)), timing: e.timing, verses: stanzas?.length || 1, warnings: e.warnings, moved: t ? `${t > 0 ? 'up' : 'down'} ${Math.abs(t)} semitone${Math.abs(t) > 1 ? 's' : ''}` : '' }
+    const e = await engraveAbc(abc, pageOptions(s, t))
+    out = { ...n, abc, transpose: t, systems: e.systems.map((y) => toHtml(y.svg)), timing: e.timing, key: keyAfter(abc, t, s.key), verses: s.stanzas?.length || 1, warnings: e.warnings, moved: t ? `${t > 0 ? 'up' : 'down'} ${Math.abs(t)} semitone${Math.abs(t) > 1 ? 's' : ''}` : '' }
   } catch (err) {
     console.warn(`score ${key}: ${err.message}`)
   }

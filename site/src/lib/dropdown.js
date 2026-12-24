@@ -63,7 +63,7 @@ export function dropdown(select) {
     } else return
     e.stopPropagation()
   })
-  select.addEventListener('change', say)
+  select.addEventListener('change', say); select.addEventListener('relabel', say) // `relabel`: its options were changed, not its choice
   return box
 }
 
