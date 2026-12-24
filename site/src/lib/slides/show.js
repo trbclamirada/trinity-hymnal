@@ -2,7 +2,7 @@
 // becomes the controller: the slide showing, the next one, a grid around it, the queue and the switches.
 // Either way hymns can be found, shown and queued without leaving.
 import { build, draw, el } from './build.js'
-import { settings, setting, queue, setQueue, session, remember } from './store.js'
+import { settings, setting as save, queue, setQueue, session, remember } from './store.js'
 import { dropdown, vimMove } from '../dropdown.js'
 import { loadRows, find, item as match } from '../search.js'
 
@@ -11,13 +11,14 @@ const deckOf = (id) => { if (!decks.has(id)) decks.set(id, fetch(`/deck/${id}.js
 const button = (text, onclick, props = {}) => el('button', { type: 'button', textContent: text, onclick, ...props })
 const time = (ms) => { const s = Math.max(0, Math.floor(ms / 1000)), p = (n) => String(n).padStart(2, '0'); return `${s >= 3600 ? `${Math.floor(s / 3600)}:` : ''}${p(Math.floor(s / 60) % 60)}:${p(s % 60)}` }
 
-/** Presents `first` ({ id, title, tune, verses, mode }) from slide `start`, then what is queued. `done` runs when it ends. */
-export function show(first, start, how, done) {
-  const saved = queue(), known = saved.findIndex((x) => x.id === first.id)
+/** Presents `first` ({ id, title, tune, verses, mode }) from slide `start`, then what is queued. `done` runs when it ends.
+ *  With `apart`, a look laid over the settings, it is only this hymn, and nothing is saved: not the switches, the queue or the session. */
+export function show(first, start, how, done, apart) {
+  const setting = apart ? () => {} : save, saved = apart ? [] : queue(), known = saved.findIndex((x) => x.id === first.id)
   let list = known < 0 ? [first, ...saved] : saved.map((x, i) => (i === known ? first : x))
   list = list.map((x) => ({ ...x }))
-  remember(list)
-  let look = settings(), cur = list[Math.max(0, known)], at = start, black = false, over = false, note = '', lost = '', turn = 0
+  if (!apart) remember(list)
+  let look = { ...settings(), ...apart }, cur = list[Math.max(0, known)], at = start, black = false, over = false, note = apart ? 'Engraving…' : '', lost = '', turn = 0
   const began = Date.now(), inWindow = how === 'window'
 
   // --- Each hymn's slides, made as they are needed
@@ -35,7 +36,7 @@ export function show(first, start, how, done) {
     })())
   }
   async function makeAll() { for (const x of [...list]) { if (over) return; if (list.includes(x)) { await ready(x); paint() } } }
-  const keep = () => { if (list.length > 1 || queue().length) setQueue(list) }
+  const keep = () => { if (!apart && (list.length > 1 || queue().length)) setQueue(list) }
 
   // --- Moving. Past either end of a hymn is its neighbour in the queue
   const beside = (d) => { for (let i = list.indexOf(cur) + d; list[i]; i += d) if (!list[i].error) return list[i]; return null }
@@ -43,7 +44,7 @@ export function show(first, start, how, done) {
     const me = ++turn; await ready(x)
     if (me !== turn || over) return
     if (x.error) { note = `${x.title}: ${x.error}.`; return paint() }
-    if (cur !== x || !x.shown) { x.shown = true; remember([x], Date.now()) }
+    if (cur !== x || !x.shown) { x.shown = true; if (!apart) remember([x], Date.now()) }
     cur = x; at = Math.max(0, Math.min(x.slides.length - 1, i < 0 ? x.slides.length + i : i)); note = ''; paint()
   }
   function step(d) {
@@ -87,7 +88,8 @@ export function show(first, start, how, done) {
   function add(hymn, now) {
     const x = { tune: 0, verses: null, mode: null, ...hymn }, title = x.title
     if (now) list.splice(list.indexOf(cur) + 1, 0, x); else list.push(x)
-    remember([x]); keep(); if (now) { black = false; open(x) } else { note = `Queued: ${title}`; paint(); ready(x).then(paint) }
+    if (!apart) remember([x])
+    keep(); if (now) { black = false; open(x) } else { note = `Queued: ${title}`; paint(); ready(x).then(paint) }
   }
   function drop(x) {
     if (list.length < 2) return
@@ -188,7 +190,7 @@ export function show(first, start, how, done) {
   }
   function ask(what) { kind = what; ask$.hidden = false; q.value = ''; q.placeholder = KINDS[kind].ask; q.setAttribute('aria-label', KINDS[kind].ask); help.textContent = `${KINDS[kind].help} Esc goes back.`; search(); q.focus(); if (kind === 'hymns') loadRows().then(search, () => { hits.replaceChildren(el('li', { className: 'none', textContent: 'The list of hymns could not be loaded.' })) }) }
   function shut() { ask$.hidden = true; dlg.focus() }
-  function choose(i, later) { const p = picks[i]; if (!p) return; shut(); if (later && p.later) p.later(); else p.run() }
+  function choose(i, later) { const p = picks[i]; if (!p?.run) return; shut(); if (later && p.later) p.later(); else p.run() }
   const line = (num, name, sub) => el('button', {}, el('span', { className: 'num', textContent: num }), el('span', { className: 'name', textContent: name }), ...(sub ? [el('span', { className: 'sub', textContent: sub })] : []))
   function search() {
     const words = q.value.toLowerCase().split(/\s+/).filter(Boolean), has = (t) => words.every((w) => t.toLowerCase().includes(w)), split = (t) => /^(?:(\d+)\s+)?(.*)$/s.exec(t).slice(1)
@@ -198,7 +200,7 @@ export function show(first, start, how, done) {
       const all = sessionHymns().filter((h) => has(h.x.title))
       picks = all.map((h) => ({ b: line(split(h.x.title)[0] || '–', split(h.x.title)[1], h.note), run: () => { black = false; if (h.live) open(h.live); else add(h.x, true) }, later: () => add({ ...h.x }) }))
       if (!words.length) { const back = all.filter((h) => h.x !== cur).sort((a, b) => b.shown - a.shown)[0]; sel = Math.max(0, all.indexOf(back)) } // the one shown before this
-    } else picks = find(q.value, cur.id.split('/')[0], 30).map((r) => { const hymn = { id: `${r.b}/${r.s}`, title: [r.s === 'responses' ? '' : r.s, r.n].filter(Boolean).join('  ') }; return { b: match('button', r, q.value), run: () => add(hymn, true), later: () => add(hymn) } })
+    } else picks = find(q.value, cur.id.split('/')[0], 30).map((r) => { if (r.out) { const b = match('button', r, q.value); b.setAttribute('aria-disabled', 'true'); return { b } } const hymn = { id: `${r.b}/${r.s}`, title: [r.s === 'responses' ? '' : r.s, r.n].filter(Boolean).join('  ') }; return { b: match('button', r, q.value), run: () => add(hymn, true), later: () => add(hymn) } })
     hits.replaceChildren(...picks.map((p, i) => {
       const li = el('li', { className: i === sel ? 'on' : '' }, p.b); p.b.type = 'button'; p.b.tabIndex = -1; p.b.addEventListener('click', (e) => choose(i, e.shiftKey))
       if (p.later) li.append(button('Queue', () => choose(i, true), { tabIndex: -1 }))

@@ -4,7 +4,7 @@
 import { toHtml } from 'hast-util-to-html'
 export const W = 1280, H = 720, WIDE = 1120
 const BODY = 600, LEAD = 1.35, MAX = 60, WHOLE = 44, MIN = 34
-export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '101216', ink: 'F2F3F6' } }
+export const COLORS = { light: { bg: 'FFFFFF', ink: '14161B' }, dark: { bg: '000000', ink: 'F2F3F6' } }
 const cqw = (px) => `${(px / W) * 100}cqw`
 export const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e }
 

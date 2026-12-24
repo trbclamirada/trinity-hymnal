@@ -2,7 +2,8 @@
 let rows = null, loading
 export const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/['’\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
 export const loadRows = () => (loading ??= fetch('/search.json').then((r) => r.json()).then((x) => { rows = x.map((r) => ({ ...r, X: ` ${norm(r.x)} ` })) }).catch((e) => { loading = null; throw e }))
-/** The best matches, those in the book `here` a little ahead: { b: book, s: slug, n: name, t: book title, m: tune and people, x: words }. */
+/** The best matches, those in the book `here` a little ahead: { b: book, s: slug, n: name, t: book title, m: tune and people, x: words }.
+ * One with `out` (why) is a song the site leaves out: only its number and name are known, and there is nothing to open. */
 export function find(text, here, max = 40) {
   const s = norm(text), w = s.split(' ').filter(Boolean), out = []
   if (!w.length || !rows) return []
@@ -20,6 +21,7 @@ export function find(text, here, max = 40) {
 /** One match as an element: number, name, and the book with the line that matched. */
 export function item(tag, r, text) {
   const s = norm(text), line = s && r.x.split('\n').find((l) => norm(l).includes(s)), out = document.createElement(tag)
-  for (const [c, t] of [['num', r.s === 'responses' ? '–' : r.s], ['name', r.n], ['sub', [r.t, line && !norm(r.n).includes(s) ? `“${line}”` : r.m].filter(Boolean).join(' · ')]]) { const e = document.createElement('span'); e.className = c; e.textContent = t; out.append(e) }
+  if (r.out) out.classList.add('gone')
+  for (const [c, t] of [['num', r.s === 'responses' ? '–' : r.s], ['name', r.n], ['sub', [r.out || r.t, line && !norm(r.n).includes(s) ? `“${line}”` : r.m].filter(Boolean).join(' · ')]]) { const e = document.createElement('span'); e.className = c; e.textContent = t; out.append(e) }
   return out
 }
