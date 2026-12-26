@@ -3,7 +3,9 @@ import '../style.css'
 import icon from '../icon.png'
 import { BOOKS } from '../lib/books.js'
 import { PRIVATE } from '../lib/root.js'
-const { title, book, wide } = Astro.props
+// `description` and `card` (the title, where the page's own won't do) are for the preview of a link in texts, Discord, Telegram and so on
+const { title, book, wide, card = title, description = 'Public-domain hymns and psalms, with words, music and slides, from the hymnal sung at Trinity Reformed Baptist Church in La Mirada, California.' } = Astro.props
+const url = new URL(Astro.url.pathname, Astro.site), image = new URL('/og-image.jpg', Astro.site)
 ---
 <!doctype html>
 <html lang="en">
@@ -11,6 +13,11 @@ const { title, book, wide } = Astro.props
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title><link rel="icon" href="data:," />
   <link rel="manifest" href="/manifest.webmanifest" /><meta name="theme-color" content={(book || BOOKS[0]).accent} /><link rel="apple-touch-icon" href={icon.src} /><meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="description" content={description} />
+  <meta property="og:type" content="website" /><meta property="og:site_name" content="Trinity Reformed Baptist Church" />
+  <meta property="og:title" content={card} /><meta property="og:description" content={description} /><meta property="og:url" content={url} />
+  <meta property="og:image" content={image} /><meta property="og:image:type" content="image/jpeg" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Trinity Hymnal, Trinity Reformed Baptist Church, La Mirada, California" />
+  <meta name="twitter:card" content="summary_large_image" />
   <script is:inline>
     // Before the first paint: the reader's choice, or the system's setting. The button stores a choice only while it differs from the system's.
     (() => {

@@ -6,4 +6,4 @@ import { PRIVATE } from './src/lib/root.js'
 const own = PRIVATE ? { outDir: '../private/dist', server: { port: 4330 } } : {}
 // The slides' engraving worker: its files are named as the page's are, so that both use one copy of the music fonts
 const names = { entryFileNames: '_astro/[name].[hash].js', chunkFileNames: '_astro/[name].[hash].js', assetFileNames: '_astro/[name].[hash][extname]' }
-export default defineConfig({ ...own, devToolbar: { enabled: false }, build: { concurrency: 4 }, integrations: [offlineFiles()], vite: { plugins: [safariRegex()], worker: { format: 'es', rolldownOptions: { output: names } } } })
+export default defineConfig({ site: 'https://hymnal.trbclamirada.org', ...own, devToolbar: { enabled: false }, build: { concurrency: 4 }, integrations: [offlineFiles()], vite: { plugins: [safariRegex()], worker: { format: 'es', rolldownOptions: { output: names } } } })

@@ -4,7 +4,7 @@ import Offline from '../layouts/Offline.astro'
 import { BOOKS, load } from '../lib/books.js'
 import { PRIVATE } from '../lib/root.js'
 ---
-<Base title="Trinity Hymnal · Trinity Reformed Baptist Church">
+<Base title="Trinity Hymnal · Trinity Reformed Baptist Church" card="Trinity Hymnal">
   <h1>Hymnal</h1>
   {PRIVATE ? <p class="quiet">Every hymn, with copyrighted words and page scans, for checking on this computer only. Not for publishing.</p>
   : <p class="quiet">Public-domain hymns and psalms from the hymnal sung at <a href="https://trbclamirada.org/">Trinity Reformed Baptist Church</a> in La Mirada, California.</p>}

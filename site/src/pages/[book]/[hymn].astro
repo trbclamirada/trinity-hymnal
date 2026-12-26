@@ -14,9 +14,11 @@ const scores = await Promise.all(h.settings.map((s) => score(book.id, h.slug, s)
 const players = h.settings.map((s, i) => ({ s, i, score: scores[i], id: s.hs.tune ? s.hs.tune.id : s.hs.text?.id, url: (s.hs.tune || s.hs.text)?.url, tune: !!s.hs.tune })).filter((p) => p.score || p.id)
 const deck = await deckFor(book, h)
 const tabs = [['words', 'Words'], players.length && ['music', 'Music'], h.pages.length && ['page', h.pages.length > 1 ? 'Pages' : 'Page'], deck && ['slides', 'Slides']].filter(Boolean)
+// Under a shared link: how the words begin
+const description = s0.stanzas?.[0]?.length ? s0.stanzas[0].slice(0, 4).join(' / ') : `From the ${book.title} (${book.edition}).`
 const notes = [...new Set(h.settings.map((s) => s.notes).filter(Boolean))]
 ---
-<Base title={`${h.number ?? ''} ${h.name} · ${book.title}`} book={book} wide>
+<Base title={`${h.number ?? ''} ${h.name} · ${book.title}`} card={`${h.number != null ? `${h.number}. ` : ''}${h.name}`} description={description} book={book} wide>
   <article>
     <header class="hymn">
       <span class="no">{h.number}</span>

@@ -8,7 +8,7 @@ const book = load(Astro.params.book), all = indexesFor(book)
 const url = (h) => `/${book.id}/${h.slug}/`
 const short = x.groups.every((g) => g.head.length < 3)
 ---
-<Base title={`${x.title} · ${book.title}`} book={book} wide>
+<Base title={`${x.title} · ${book.title}`} book={book} wide description={`${x.title} index of the ${book.title} (${book.edition}).`}>
   <h1>{x.title}</h1>
   <nav class="tabs" aria-label="Indexes"><a href={`/${book.id}/`}>Numbers</a>{all.map((y) => <a href={`/${book.id}/by/${y.id}/`} aria-current={y.id === x.id ? 'page' : undefined}>{y.title}</a>)}</nav>
   <Pager groups={x.groups.map((g) => ({ id: slugify(g.head), head: g.head }))} short={short}>

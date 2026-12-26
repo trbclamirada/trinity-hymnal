@@ -5,7 +5,7 @@ import path from 'node:path'
 import { createHash } from 'node:crypto'
 import { gzipSync } from 'node:zlib'
 import { fileURLToPath } from 'node:url'
-const LEAVE = /^(404\.html|sw\.js|offline\.json|manifest\.webmanifest)$|\.map$|LICENSE|OFL\.txt$/
+const LEAVE = /^(404\.html|sw\.js|offline\.json|manifest\.webmanifest|og-image\.jpg)$|\.map$|LICENSE|OFL\.txt$/
 export default () => ({
   name: 'offline-files',
   hooks: {
