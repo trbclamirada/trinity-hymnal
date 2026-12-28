@@ -1,0 +1,4543 @@
+[
+ {
+  "number": 5,
+  "name": "How Great Thou Art",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Stuart K. Hine",
+    "composer": "Swedish Folk Melody/adapt. and arr. Stuart K. Hine; Choral ending by Ken Barker"
+   }
+  ]
+ },
+ {
+  "number": 10,
+  "name": "Psalm 84:1-12",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 12,
+  "name": "Psalm 8:1-9",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 13,
+  "name": "Hebrews 1:1-14, 2:1-4",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 15,
+  "name": "Psalm 19:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 16,
+  "name": "Psalm 63:1-8",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 17,
+  "name": "O Father, You Are Sovereign",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Margaret Clarkson",
+    "composer": "Melchior Teschner"
+   }
+  ]
+ },
+ {
+  "number": 20,
+  "name": "Psalm 24:1-10",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 21,
+  "name": "Psalm 2:1-12",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 22,
+  "name": "Deuteronomy 6:1-9",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 25,
+  "name": "The Perfect Wisdom of Our God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CREATOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Stuart Townend and Keith Getty",
+    "composer": "Stuart Townend and Keith Getty"
+   }
+  ]
+ },
+ {
+  "number": 27,
+  "name": "Joshua 1:1-9",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CREATOR",
+  "scripture_ref": "Joshua 1:1-9",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 28,
+  "name": "Psalm 86:1-13",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CREATOR",
+  "scripture_ref": "Psalm 86:1-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 29,
+  "name": "Creation Sings",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CREATOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 30,
+  "name": "Psalm 25:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CREATOR",
+  "scripture_ref": "Psalm 25:1-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 32,
+  "name": "These Great Things",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "R.C. Sproul",
+    "composer": "Jeff Lippencott"
+   }
+  ]
+ },
+ {
+  "number": 33,
+  "name": "Our Sovereign God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Tom Pennington",
+    "composer": "Sheila Pennington and Joshua Spacht"
+   }
+  ]
+ },
+ {
+  "number": 34,
+  "name": "Psalm 103:1-22",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": "Psalm 103:1-22",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 35,
+  "name": "O Great God",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Bob Kauflin",
+    "composer": "Bob Kauflin"
+   }
+  ]
+ },
+ {
+  "number": 37,
+  "name": "How Great Our God's Majestic Name",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Timothy Dudley-Smith",
+    "composer": "John Hatton"
+   }
+  ]
+ },
+ {
+  "number": 38,
+  "name": "Psalm 121:1-8",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": "Psalm 121:1-8",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 40,
+  "name": "Let the Earth Resound",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 41,
+  "name": "Psalm 96:1-13",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": "Psalm 96:1-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 42,
+  "name": "Our Great God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Fernando Ortega and Mac Powell",
+    "composer": "Fernando Ortega and Mac Powell"
+   }
+  ]
+ },
+ {
+  "number": 43,
+  "name": "Psalm 42:1-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": "Psalm 42:1-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 44,
+  "name": "Come, Praise and Glorify",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Tim Chester and Bob Kauflin",
+    "composer": "Tim Chester and Bob Kauflin"
+   }
+  ]
+ },
+ {
+  "number": 45,
+  "name": "1 Chronicles 29:10-20",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": "1 Chronicles 29:10-20",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 46,
+  "name": "Ephesians 2:1-22",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": "Ephesians 2:1-22",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 47,
+  "name": "Tell Out, My Soul",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "GLORY AND GREATNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Timothy Dudley-Smith",
+    "composer": "Walter Greatorex"
+   }
+  ]
+ },
+ {
+  "number": 49,
+  "name": "Romans 8:31-39",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "HIS HOLINESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 50,
+  "name": "Adoration",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "HIS HOLINESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Ken Bible and Tom Fettke",
+    "composer": "Ken Bible and Tom Fettke"
+   }
+  ]
+ },
+ {
+  "number": 51,
+  "name": "The Secret Place",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "DELIVERER, REFUGE AND PROVIDER",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "R.C. Sproul",
+    "composer": "Jeff Lippencott"
+   }
+  ]
+ },
+ {
+  "number": 52,
+  "name": "Dear Refuge of My Weary Soul",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "DELIVERER, REFUGE AND PROVIDER",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Anne Steele, 1716-1778",
+    "composer": "Matthew Merker"
+   }
+  ]
+ },
+ {
+  "number": 54,
+  "name": "My Lord, I Did Not Choose You",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "DELIVERER, REFUGE AND PROVIDER",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Joseph Conder",
+    "composer": "Anonymous"
+   }
+  ]
+ },
+ {
+  "number": 56,
+  "name": "Ephesians 1:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "DELIVERER, REFUGE AND PROVIDER",
+  "scripture_ref": "Ephesians 1:1-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 62,
+  "name": "Psalm 34:1-22",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": "Psalm 34:1-22",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 65,
+  "name": "Luke 12:22-34",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": "Luke 12:22-34",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 67,
+  "name": "Still, My Soul, Be Still",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "A major",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 69,
+  "name": "Day by Day",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Caroline V. Sandell-Berg; tr. A. L. Skoog",
+    "composer": "Oscar Ahnfelt"
+   }
+  ]
+ },
+ {
+  "number": 70,
+  "name": "Psalm 91:1-16",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": "Psalm 91:1-16",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 71,
+  "name": "Take Thou My Hand, O Father",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": "So Nimm Denn Meine Hande",
+    "meter": null,
+    "key": "D major",
+    "author": "J. V. Haussmann; tr, H. Brueckner",
+    "composer": "So Nimm Denn Meine Hande"
+   }
+  ]
+ },
+ {
+  "number": 72,
+  "name": "Psalm 23:1-6",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": "Psalm 23:1-6",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 73,
+  "name": "O Lord, Thy Touch Hath Stirred My Soul",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "William Vernon Higham",
+    "composer": "Matthew William Davies"
+   }
+  ]
+ },
+ {
+  "number": 74,
+  "name": "2 Corinthians 1:1-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "CARE AND PRESENCE",
+  "scripture_ref": "2 Corinthians 1:1-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 77,
+  "name": "God of Grace",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty and Jonathan Rea",
+    "composer": "Keith Getty and Jonathan Rea; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 79,
+  "name": "When Trials Come",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Kristyn Getty",
+    "composer": "Keith Getty and Kristyn Getty; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 80,
+  "name": "How Deep the Father’s Love for Us",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Stuart Townend",
+    "composer": "Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 82,
+  "name": "John 15:1-17",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": "John 15:1-17",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 83,
+  "name": "By Grace Alone",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Martin Luther and David L. Ward",
+    "composer": "David L. Ward"
+   }
+  ]
+ },
+ {
+  "number": 84,
+  "name": "Mercies Anew",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Mark Altrogge and Bob Kauflin",
+    "composer": "Mark Altrogge and Bob Kauflin; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 87,
+  "name": "Love of God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 88,
+  "name": "God Moves in a Mysterious Way",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Original words William Cowper; refrain K. Jason French",
+    "composer": "K. Jason French"
+   }
+  ]
+ },
+ {
+  "number": 90,
+  "name": "Psalm 32:1-7",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": "Psalm 32:1-7",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 92,
+  "name": "God of Grace and God of Glory",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G major",
+    "author": "Harry Emerson Fosdick",
+    "composer": "John Hughes; Optional last stanza setting and choral ending by Richard Kingsmore"
+   }
+  ]
+ },
+ {
+  "number": 93,
+  "name": "Psalm 40:1-17",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "GOD THE FATHER",
+  "subsection": "FAITHFULNESS, GRACE AND LOVE",
+  "scripture_ref": "Psalm 40:1-17",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 95,
+  "name": "1 Corinthians 1:18-31",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": "1 Corinthians 1:18-31",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 97,
+  "name": "We Will Glorify",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Twila Paris",
+    "composer": "Twila Paris; arr. David Allen"
+   }
+  ]
+ },
+ {
+  "number": 98,
+  "name": "My Worth Is Not in What I Own",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty, Kristyn Getty and Graham Kendrick",
+    "composer": "Keith Getty, Kristyn Getty and Graham Kendrick; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 99,
+  "name": "John 3:9-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": "John 3:9-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 100,
+  "name": "O God, My Joy",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Paul Keew and Brian Pinner",
+    "composer": "Paul Keew; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 102,
+  "name": "Jesus Is Lord",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 108,
+  "name": "Hebrews 10:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": "Hebrews 10:1-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 111,
+  "name": "We Come, O Christ, to You",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Margaret Clarkson",
+    "composer": "John Darwall"
+   }
+  ]
+ },
+ {
+  "number": 112,
+  "name": "Complete in Thee",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Aaron R. Wolfe; alt. refrain by James M. Gray. Lyrics adjusted by permission.",
+    "composer": "Ben Nyce"
+   }
+  ]
+ },
+ {
+  "number": 114,
+  "name": "1 Peter 1:3-9",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "ADORATION AND PRAISE",
+  "scripture_ref": "1 Peter 1:3-9",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 117,
+  "name": "King of the Ages",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty and Stuart Townend; arr. Ruth Coleman",
+    "composer": "Keith Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 119,
+  "name": "There Is a Higher Throne",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G major",
+    "author": "Keith Getty and Kristyn Getty",
+    "composer": "Keith Getty and Kristyn Getty; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 121,
+  "name": "Christ Triumphant, Ever Reigning",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Michael Saward",
+    "composer": "John Barnard"
+   }
+  ]
+ },
+ {
+  "number": 122,
+  "name": "Philippians 2:1-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": "Philippians 2:1-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 123,
+  "name": "Revelation 19:6-16",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": "Revelation 19:6-16",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 126,
+  "name": "Behold Our God",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Ryan Baird, Jonathan Baird, Meghan Baird and Stephen Altrogge",
+    "composer": "Ryan Baird, Jonathan Baird, Meghan Baird and Stephen Altrogge"
+   }
+  ]
+ },
+ {
+  "number": 128,
+  "name": "Onward March, All-Conquering Jesus",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Ab major",
+    "author": "William Williams; tr. William Howells",
+    "composer": "John Zundel"
+   }
+  ]
+ },
+ {
+  "number": 132,
+  "name": "1 Peter 2:18-25",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": "1 Peter 2:18-25",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 133,
+  "name": "All Glory Be to Christ",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR KING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": "Auld Lang Syne",
+    "meter": null,
+    "key": "F major",
+    "author": "Dustin Kensrue",
+    "composer": "Auld Lang Syne - Scottish traditional"
+   }
+  ]
+ },
+ {
+  "number": 137,
+  "name": "Romans 5:1-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE NAME OF JESUS",
+  "scripture_ref": "Romans 5:1-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 139,
+  "name": "Acts 3:6-16",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE NAME OF JESUS",
+  "scripture_ref": "Acts 3:6-16",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 141,
+  "name": "Lift High the Name of Jesus",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE NAME OF JESUS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Keith Getty, Kristyn Getty, Fionán de Barra and Ed Cash",
+    "composer": "Keith Getty, Kristyn Getty, Fionán de Barra and Ed Cash"
+   }
+  ]
+ },
+ {
+  "number": 142,
+  "name": "1 John 4:7-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE NAME OF JESUS",
+  "scripture_ref": "1 John 4:7-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 144,
+  "name": "Glorious Is Thy Name",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE NAME OF JESUS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "B.B. McKinney",
+    "composer": "B.B. McKinney"
+   }
+  ]
+ },
+ {
+  "number": 145,
+  "name": "1 Corinthians 15:12-28",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE NAME OF JESUS",
+  "scripture_ref": "1 Corinthians 15:12-28",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 148,
+  "name": "Relentless Love",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 153,
+  "name": "Beloved and Blessed",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Stuart Townend",
+    "composer": "Stuart Townend; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 154,
+  "name": "Oh, the Deep, Deep Love",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Samuel Trevor Francis; alt. Bob Kauflin",
+    "composer": "Bob Kauflin; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 156,
+  "name": "His Forever",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "st. 1 by James G. Small (1863); additional Words: Pat Sczebel",
+    "composer": "Pat Sczebel; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 157,
+  "name": "Oh, How He Loves You and Me",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Ab major",
+    "author": "Kurt Kaiser",
+    "composer": "Kurt Kaiser"
+   }
+  ]
+ },
+ {
+  "number": 158,
+  "name": "Ephesians 3:14-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": "Ephesians 3:14-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 160,
+  "name": "Lamentations 3:19-40",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": "Lamentations 3:19-40",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 162,
+  "name": "Wonderful, Merciful Savior",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Dawn Rodgers and Eric Wyse",
+    "composer": "Dawn Rodgers; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 163,
+  "name": "Compassion Hymn",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS GRACE, LOVE AND CARE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 165,
+  "name": "Jesus, Draw Me Ever Nearer",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Keith Getty and Margaret Becker",
+    "composer": "Keith Getty and Margaret Becker; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 166,
+  "name": "I Run to Christ",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 167,
+  "name": "Good Shepherd of My Soul",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty, Kristyn Getty, Stuart Townend and Fionán de Barra",
+    "composer": "Keith Getty, Kristyn Getty, Stuart Townend and Fionán de Barra; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 168,
+  "name": "Psalm 23",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Stuart Townend",
+    "composer": "Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 169,
+  "name": "Psalm 27:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": "Psalm 27:1-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 174,
+  "name": "Give Me Jesus",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Spiritual",
+    "composer": "Spiritual; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 175,
+  "name": "My Shepherd, You Supply My Need",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Isaac Watts",
+    "composer": "North American Traditional"
+   }
+  ]
+ },
+ {
+  "number": 177,
+  "name": "In Christ Alone",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Bruce Greer"
+   }
+  ]
+ },
+ {
+  "number": 178,
+  "name": "Ephesians 1:15-23",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS PRESENCE AND LEADING",
+  "scripture_ref": "Ephesians 1:15-23",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 181,
+  "name": "His Robes for Mine",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 182,
+  "name": "Isaiah 53:1-12",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": "Isaiah 53:1-12",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 184,
+  "name": "Come, Behold the Wondrous Mystery",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E major",
+    "author": "Matt Papa, Matt Boswell and Michael Bleecker",
+    "composer": "Matt Papa, Matt Boswell and Michael Bleecker"
+   }
+  ]
+ },
+ {
+  "number": 186,
+  "name": "A Debtor to Mercy",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Augustus M. Toplady; additional by Bob Kauflin",
+    "composer": "Bob Kauflin"
+   }
+  ]
+ },
+ {
+  "number": 187,
+  "name": "Before the Throne of God Above",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Vikki Cook and Charitie Lees Bancroft",
+    "composer": "Vikki Cook"
+   }
+  ]
+ },
+ {
+  "number": 189,
+  "name": "Depth of Mercy",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Charles Wesley",
+    "composer": "Mark Lopez; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 191,
+  "name": "My Hiding Place",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Jehoida Brewer and David L. Ward",
+    "composer": "David L. Ward"
+   }
+  ]
+ },
+ {
+  "number": 192,
+  "name": "Ephesians 3:1-13",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST OUR ATONEMENT",
+  "scripture_ref": "Ephesians 3:1-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 193,
+  "name": "Beautiful Savior",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Stuart Townend",
+    "composer": "Stuart Townend; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 194,
+  "name": "O Love Divine",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E minor",
+    "author": "Fanny Crosby",
+    "composer": "Traditional Irish Tune; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 196,
+  "name": "I Will Glory in My Redeemer",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Steve Cook and Vikki Cook; arr. Ruth Coleman",
+    "composer": "Steve Cook and Vikki Cook; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 197,
+  "name": "Ephesians 5:1-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": "Ephesians 5:1-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 198,
+  "name": "Across the Lands",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 199,
+  "name": "John 1:1-18",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": "John 1:1-18",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 200,
+  "name": "Hallelu Jah! My Redeemer",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "K. Jason French",
+    "composer": "K. Jason French"
+   }
+  ]
+ },
+ {
+  "number": 201,
+  "name": "There Is a Redeemer",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Melody Green",
+    "composer": "Melody Green"
+   }
+  ]
+ },
+ {
+  "number": 202,
+  "name": "My Song Is Love Unknown",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Samuel Crossman, rev. The Jubilate Group",
+    "composer": "John Ireland"
+   }
+  ]
+ },
+ {
+  "number": 204,
+  "name": "Free from Guilt and Free from Sin",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Don Hall and Jaree Hall; arr. Ruth Coleman",
+    "composer": "Don Hall and Jaree Hall; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 205,
+  "name": "2 Timothy 3:10-17; 4:1-8",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": "2 Timothy 3:10-17; 4:1-8",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 207,
+  "name": "O the Love of My Redeemer",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Josh Caterer",
+    "composer": "Josh Caterer"
+   }
+  ]
+ },
+ {
+  "number": 208,
+  "name": "My Ransom",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Phil Madeira and Cindy Morgan",
+    "composer": "Phil Madeira and Cindy Morgan"
+   }
+  ]
+ },
+ {
+  "number": 211,
+  "name": "Romans 10:1-17",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": "Romans 10:1-17",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 212,
+  "name": "Glorious Day",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "J. Wilbur Chapman and Mark Hall",
+    "composer": "Mark Hall and Michael Bleecker, arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 213,
+  "name": "My Hope Is in the Lord",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G major",
+    "author": "Norman J. Clayton",
+    "composer": "Norman J. Clayton"
+   }
+  ]
+ },
+ {
+  "number": 217,
+  "name": "Luke 1:26-38",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS ADVENT",
+  "scripture_ref": "Luke 1:26-38",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 219,
+  "name": "Thou Who Wast Rich",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS ADVENT",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": "Quelle Est Cette Odeur Agreable",
+    "meter": null,
+    "key": "D major",
+    "author": "Frank Houghton",
+    "composer": "French Carol Quelle Est Cette Odeur Agreable; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 221,
+  "name": "Fullness of Grace",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D minor",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 229,
+  "name": "Sing We Now of Christmas",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E minor",
+    "author": "Traditional French Carol",
+    "composer": "French Carol; arr. Mark Blankenship"
+   }
+  ]
+ },
+ {
+  "number": 233,
+  "name": "Matthew 1:18-25, 2:1-12",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": "Matthew 1:18-25, 2:1-12",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 234,
+  "name": "All Is Well",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Michael W. Smith and Wayne Kirkpatrick",
+    "composer": "Michael W. Smith and Wayne Kirkpatrick"
+   }
+  ]
+ },
+ {
+  "number": 237,
+  "name": "Joy Has Dawned",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 241,
+  "name": "Luke 2:1-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": "Luke 2:1-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 243,
+  "name": "Isaiah 9:6-7",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": "Isaiah 9:6-7",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 244,
+  "name": "Isaiah 40:1-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": "Isaiah 40:1-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 245,
+  "name": "Exult in the Savior’s Birth",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Matt Boswell and D.A. Carson",
+    "composer": "Matt Boswell and D.A. Carson"
+   }
+  ]
+ },
+ {
+  "number": 248,
+  "name": "Micah 5:2-5a",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": "Micah 5:2-5a",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 252,
+  "name": "I Wonder As I Wander",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G minor",
+    "author": "Appalachian Carol; adpt. John Jacob Niles",
+    "composer": "John Jacob Niles; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 253,
+  "name": "He Is Born",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "French Carol, 19th Century",
+    "composer": "French Carol, 18th Century; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 254,
+  "name": "How Great Our Joy!",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G minor",
+    "author": "Traditional German Carol",
+    "composer": "Traditional German Melody"
+   }
+  ]
+ },
+ {
+  "number": 255,
+  "name": "O Hearken Ye",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "BIRTH AND CHRISTMAS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Wihla Hutson",
+    "composer": "C. Alfred Burt"
+   }
+  ]
+ },
+ {
+  "number": 257,
+  "name": "Love Incarnate",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS EARTHLY MINISTRY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Stuart Townend",
+    "composer": "Stuart Townend; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 258,
+  "name": "1 Corinthians 13:1-13",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS EARTHLY MINISTRY",
+  "scripture_ref": "1 Corinthians 13:1-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 262,
+  "name": "Revelation 22:1-5",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "HIS TRIUMPHAL ENTRY",
+  "scripture_ref": "Revelation 22:1-5",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 263,
+  "name": "Worthy Is the Lamb",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE LAMB OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Revelation 5:12; adpt. Don Wyrtzen",
+    "composer": "Don Wyrtzen"
+   }
+  ]
+ },
+ {
+  "number": 264,
+  "name": "Lamb of Glory",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE LAMB OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G major",
+    "author": "Greg Nelson and Phil McHugh",
+    "composer": "Greg Nelson and Phil McHugh"
+   }
+  ]
+ },
+ {
+  "number": 265,
+  "name": "Lamb of God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE LAMB OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Twila Paris",
+    "composer": "Twila Paris; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 267,
+  "name": "1 Peter 1:13-25",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE LAMB OF GOD",
+  "scripture_ref": "1 Peter 1:13-25",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 268,
+  "name": "Gaze on the Christ",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE LAMB OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 270,
+  "name": "Mark 15:16-39",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": "Mark 15:16-39",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 272,
+  "name": "The Power of the Cross",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 277,
+  "name": "Lift High the Cross",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "George W. Kitchin; rev. Michael R. Newbolt",
+    "composer": "Sydney H. Nicholson"
+   }
+  ]
+ },
+ {
+  "number": 279,
+  "name": "The Wonderful Cross",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Isaac Watts, Chris Tomlin, Jesse Reeves and J.D. Walt",
+    "composer": "Lowell Mason, Chris Tomlin, Jesse Reeves and J.D. Walt; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 280,
+  "name": "O Mighty Cross",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "David Baroni and John Chisum",
+    "composer": "David Baroni and John Chisum; arr. Tom Fettke"
+   }
+  ]
+ },
+ {
+  "number": 286,
+  "name": "Beneath the Cross",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Kristyn Getty",
+    "composer": "Keith Getty and Kristyn Getty; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 287,
+  "name": "Hallelujah for the Cross",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "A major",
+    "author": "Ross King and Todd Wright",
+    "composer": "Ross King and Todd Wright"
+   }
+  ]
+ },
+ {
+  "number": 288,
+  "name": "What Sacred Fountain Freely Springs",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Joseph Irons; adpt. David Hyde",
+    "composer": "Ian Hannah; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 289,
+  "name": "In the Cross Alone I Glory",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Brian Petak",
+    "composer": "Brian Petak"
+   }
+  ]
+ },
+ {
+  "number": 292,
+  "name": "How Rich a Treasure We Possess",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Matt Boswell and Matt Papa",
+    "composer": "Matt Boswell and Matt Papa"
+   }
+  ]
+ },
+ {
+  "number": 294,
+  "name": "O Fount of Love",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Matt Boswell and Matt Papa",
+    "composer": "Matt Boswell and Matt Papa"
+   }
+  ]
+ },
+ {
+  "number": 295,
+  "name": "Acts 4:5-12",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": "Acts 4:5-12",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 297,
+  "name": "John 19:16b-30",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": "John 19:16b-30",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 298,
+  "name": "See the Destined Day Arise",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Fortunatus; tr. Richard Mant, alt. Matthew Merker",
+    "composer": "Matthew Merker"
+   }
+  ]
+ },
+ {
+  "number": 300,
+  "name": "My Jesus, Fair",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 304,
+  "name": "He Was Wounded",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "THE CROSS, BLOOD AND SUFFERING",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Thomas O. Chisholm",
+    "composer": "Merrill Dunlop; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 306,
+  "name": "John 20:1-23",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST’S RESURRECTION",
+  "scripture_ref": "John 20:1-23",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 308,
+  "name": "Christ Is Risen, He Is Risen Indeed!",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST’S RESURRECTION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty, Kristyn Getty and Ed Cash",
+    "composer": "Keith Getty, Kristyn Getty and Ed Cash"
+   }
+  ]
+ },
+ {
+  "number": 310,
+  "name": "Resurrection Hymn",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST’S RESURRECTION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 311,
+  "name": "2 Timothy 2:1-13",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST’S RESURRECTION",
+  "scripture_ref": "2 Timothy 2:1-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 313,
+  "name": "Hail the Day That Christ Arose",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST’S RESURRECTION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E major",
+    "author": "Adapted from Charles Wesley, new lyrics by Steve Cook and Vikki Cook",
+    "composer": "Steve Cook and Vikki Cook"
+   }
+  ]
+ },
+ {
+  "number": 314,
+  "name": "Romans 8:1-17",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "JESUS THE SON",
+  "subsection": "CHRIST’S RESURRECTION",
+  "scripture_ref": "Romans 8:1-17",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 317,
+  "name": "Light of God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE HOLY SPIRIT",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty and Kristyn Getty",
+    "composer": "Keith Getty and Kristyn Getty; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 318,
+  "name": "Holy Spirit, Living Breath of God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE HOLY SPIRIT",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 320,
+  "name": "Galatians 5:16-25",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE HOLY SPIRIT",
+  "subsection": null,
+  "scripture_ref": "Galatians 5:16-25",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 322,
+  "name": "John 14:12-28",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE HOLY SPIRIT",
+  "subsection": null,
+  "scripture_ref": "John 14:12-28",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 323,
+  "name": "Psalm 98:1-9",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE HOLY SPIRIT",
+  "subsection": null,
+  "scripture_ref": "Psalm 98:1-9",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 324,
+  "name": "God, Our Father, We Adore Thee",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE TRINITY",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "George W. Frazier; st. 3 Alfred S. Loizeaux",
+    "composer": "John Zundel"
+   }
+  ]
+ },
+ {
+  "number": 325,
+  "name": "O Sing, My Soul",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE TRINITY",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E major",
+    "author": "Matt Boswell and Matt Papa",
+    "composer": "Matt Boswell and Matt Papa"
+   }
+  ]
+ },
+ {
+  "number": 329,
+  "name": "You Are the LORD!",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE TRINITY",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Matthew Hoskinson; arr. Ruth Coleman",
+    "composer": "Matthew Hoskinson; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 330,
+  "name": "A Triune Prayer",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE TRINITY",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "G major",
+    "author": "Chris Anderson",
+    "composer": "Molly Ijames"
+   }
+  ]
+ },
+ {
+  "number": 331,
+  "name": "Psalm 51:1-13",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE TRINITY",
+  "subsection": null,
+  "scripture_ref": "Psalm 51:1-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 332,
+  "name": "Oh, How Good It Is",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty, Kristyn Getty, Ross Holmes and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty, Ross Holmes and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 333,
+  "name": "Psalm 136:1-16, 23-26",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": "Psalm 136:1-16, 23-26",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 336,
+  "name": "Revelation 5:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": "Revelation 5:1-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 337,
+  "name": "Jehovah’s Bride",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 338,
+  "name": "O Church of Christ, Invincible",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Matt Boswell and Stuart Townend",
+    "composer": "Matt Boswell and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 340,
+  "name": "Matthew 5:1-16",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": "Matthew 5:1-16",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 341,
+  "name": "Never Cease to Praise",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E major",
+    "author": "Jeff Bourque",
+    "composer": "Jeff Bourque"
+   }
+  ]
+ },
+ {
+  "number": 342,
+  "name": "Philippians 3:3-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": "Philippians 3:3-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 343,
+  "name": "The Communion Hymn",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend; arr. Bruce Greer",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend; arr. Bruce Greer"
+   }
+  ]
+ },
+ {
+  "number": 344,
+  "name": "1 Corinthians 11:23-31",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": "1 Corinthians 11:23-31",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 345,
+  "name": "2 Timothy 4:1-8",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": "2 Timothy 4:1-8",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 346,
+  "name": "A Christian Home",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "BODY OF CHRIST, FELLOWSHIP, SERVICE AND COMMUNION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Barbara B. Hart",
+    "composer": "Jean Sibelius"
+   }
+  ]
+ },
+ {
+  "number": 347,
+  "name": "So Send I You",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "MISSIONS AND MINISTRY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "E. Margaret Clarkson",
+    "composer": "John W. Peterson"
+   }
+  ]
+ },
+ {
+  "number": 348,
+  "name": "Facing a Task Unfinished",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "MISSIONS AND MINISTRY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Original Frank Houghton",
+    "composer": "Original Samuel Wesley; New Words and Music: Keith Getty, Kristyn Getty, Ed Cash and Fionán de Barra"
+   }
+  ]
+ },
+ {
+  "number": 349,
+  "name": "Salvation’s Song",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "MISSIONS AND MINISTRY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Andrew Small and Stuart Townend",
+    "composer": "Andrew Small and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 351,
+  "name": "Romans 12:1-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "MISSIONS AND MINISTRY",
+  "scripture_ref": "Romans 12:1-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 353,
+  "name": "O Church, Arise",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "MISSIONS AND MINISTRY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 357,
+  "name": "Great Is the Gospel of Our Glorious God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "FOUNDATION AND FAITH",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "William Vernon Higham",
+    "composer": "Morris Eddie Evans"
+   }
+  ]
+ },
+ {
+  "number": 359,
+  "name": "My Soul Finds Rest",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "FOUNDATION AND FAITH",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Aaron Keys and Stuart Townend; arr. Ruth Coleman",
+    "composer": "Aaron Keys and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 360,
+  "name": "Psalm 95:1-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "FOUNDATION AND FAITH",
+  "scripture_ref": "Psalm 95:1-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 361,
+  "name": "By Faith",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 362,
+  "name": "Hebrews 11:17-40",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": "Hebrews 11:17-40",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 363,
+  "name": "Every Promise of Your Word",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 365,
+  "name": "Ancient Words",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Lynn DeShazo",
+    "composer": "Lynn DeShazo"
+   }
+  ]
+ },
+ {
+  "number": 366,
+  "name": "My Soul Longs for the Lord",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty, Kristyn Getty and Graham Kendrick",
+    "composer": "Keith Getty, Kristyn Getty and Graham Kendrick"
+   }
+  ]
+ },
+ {
+  "number": 367,
+  "name": "Psalm 71:1-24",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": "Psalm 71:1-24",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 368,
+  "name": "Speak, O Lord",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 369,
+  "name": "Psalm 119:1-16",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": "Psalm 119:1-16",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 370,
+  "name": "Hebrews 4:11-16",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "THE CHURCH",
+  "subsection": "THE WORD OF GOD",
+  "scripture_ref": "Hebrews 4:11-16",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 372,
+  "name": "Psalm 119:97-104",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "THANKFULNESS",
+  "scripture_ref": "Psalm 119:97-104",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 374,
+  "name": "My Heart Is Filled with Thankfulness",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "THANKFULNESS",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Mark Rice."
+   }
+  ]
+ },
+ {
+  "number": 376,
+  "name": "What Grace Is Mine",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "ASPIRATION AND DEVOTION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Kristyn Getty",
+    "composer": "Traditional Irish folk tune; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 383,
+  "name": "God Almighty, Strong, Secure",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "ASPIRATION AND DEVOTION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "John MacArthur Jr.",
+    "composer": "C.T. Lambert"
+   }
+  ]
+ },
+ {
+  "number": 384,
+  "name": "2 Corinthians 4:1-14",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "ASPIRATION AND DEVOTION",
+  "scripture_ref": "2 Corinthians 4:1-14",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 387,
+  "name": "1 Corinthians 15:50-58",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "OUR HOLINESS AND SANCTIFICATION",
+  "scripture_ref": "1 Corinthians 15:50-58",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 388,
+  "name": "He Will Hold Me Fast",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "OUR HOLINESS AND SANCTIFICATION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "A major",
+    "author": "Ada Habershon; alt. words vs. 1-2, new words vs. 3 and refrain Matthew Merker",
+    "composer": "Matthew Merker"
+   }
+  ]
+ },
+ {
+  "number": 389,
+  "name": "All I Have Is Christ",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "OUR HOLINESS AND SANCTIFICATION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Jordan Kauflin",
+    "composer": "Jordan Kauflin"
+   }
+  ]
+ },
+ {
+  "number": 395,
+  "name": "Come, Lonely Heart",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "INVITATION, RESPONSE, FORGIVENESS AND REPENTANCE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 396,
+  "name": "Colossians 3:1-17",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "INVITATION, RESPONSE, FORGIVENESS AND REPENTANCE",
+  "scripture_ref": "Colossians 3:1-17",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 397,
+  "name": "I Plead for Grace",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "INVITATION, RESPONSE, FORGIVENESS AND REPENTANCE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Psalm 51; adpt. Joseph Tyrpak",
+    "composer": "Frederick Atkinson"
+   }
+  ]
+ },
+ {
+  "number": 400,
+  "name": "1 Thessalonians 4:13-18",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "INVITATION, RESPONSE, FORGIVENESS AND REPENTANCE",
+  "scripture_ref": "1 Thessalonians 4:13-18",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 405,
+  "name": "Not in Me",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "ASSURANCE AND ETERNAL LIFE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Eric Schumacher and David L. Ward",
+    "composer": "Eric Schumacher and David L. Ward"
+   }
+  ]
+ },
+ {
+  "number": 406,
+  "name": "Christ, the Sure and Steady Anchor",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "ASSURANCE AND ETERNAL LIFE",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Matt Boswell and Matt Papa",
+    "composer": "Matt Boswell and Matt Papa"
+   }
+  ]
+ },
+ {
+  "number": 410,
+  "name": "The Lord’s Prayer",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "PRAYER AND INTERCESSION",
+  "scripture_ref": "Matthew 6:9-13",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Based on Matthew 6:9-13",
+    "composer": "Albert Hay Malotte"
+   }
+  ]
+ },
+ {
+  "number": 411,
+  "name": "All Your Anxiety",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "PRAYER AND INTERCESSION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Edward Henry Joy",
+    "composer": "Edward Henry Joy"
+   }
+  ]
+ },
+ {
+  "number": 412,
+  "name": "Psalm 145:1-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "PRAYER AND INTERCESSION",
+  "scripture_ref": "Psalm 145:1-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 413,
+  "name": "Merciful God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "PRAYER AND INTERCESSION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Eb major",
+    "author": "Keith Getty, Kristyn Getty and Stuart Townend",
+    "composer": "Keith Getty, Kristyn Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 415,
+  "name": "Come to Me",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "PRAYER AND INTERCESSION",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "E major",
+    "author": "Verses Lizzie Akers 1902, refrain Village Church 2012",
+    "composer": "Michael Bleecker, Jeff Capps and Hunter Pecunia"
+   }
+  ]
+ },
+ {
+  "number": 419,
+  "name": "Hear the Call of the Kingdom",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "OUR WITNESS AND TESTIMONY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "F major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend"
+   }
+  ]
+ },
+ {
+  "number": 422,
+  "name": "See, He Comes",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "OUR WITNESS AND TESTIMONY",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Ab major",
+    "author": "Charles Wesley; alt. Rich Gunderlock and Zach Sprowls",
+    "composer": "Zach Sprowls and Rich Gunderlock"
+   }
+  ]
+ },
+ {
+  "number": 424,
+  "name": "Come Quickly, Lord",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "CHRIST’S RETURN AND HEAVEN",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Chris Anderson",
+    "composer": "Greg Habegger"
+   }
+  ]
+ },
+ {
+  "number": 426,
+  "name": "He Shall Come Again in Glory",
+  "why": "Under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "LIVING IN CHRIST",
+  "subsection": "CHRIST’S RETURN AND HEAVEN",
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "John MacArthur, Jr.",
+    "composer": "Philip Webb; arr. Mark Rice"
+   }
+  ]
+ },
+ {
+  "number": 430,
+  "name": "Psalm 90:1-17",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "SPECIAL SERVICE TIMES",
+  "subsection": "THANKSGIVING",
+  "scripture_ref": "Psalm 90:1-17",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 432,
+  "name": "Psalm 33:1-12",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "SPECIAL SERVICE TIMES",
+  "subsection": "THANKSGIVING",
+  "scripture_ref": "Psalm 33:1-12",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 434,
+  "name": "Colossians 1:9-23",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "SPECIAL SERVICE TIMES",
+  "subsection": "THANKSGIVING",
+  "scripture_ref": "Colossians 1:9-23",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 437,
+  "name": "Now unto Him",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "BENEDICTION AND DOXOLOGY",
+  "subsection": null,
+  "scripture_ref": "Jude 24, 25",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "C major",
+    "author": "Jude 24, 25",
+    "composer": "David Morris"
+   }
+  ]
+ },
+ {
+  "number": 438,
+  "name": "Benediction",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "BENEDICTION AND DOXOLOGY",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "Bb major",
+    "author": "Keith Getty and Stuart Townend",
+    "composer": "Keith Getty and Stuart Townend; arr. Ruth Coleman"
+   }
+  ]
+ },
+ {
+  "number": 441,
+  "name": "1 Peter 5:6-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "BENEDICTION AND DOXOLOGY",
+  "subsection": null,
+  "scripture_ref": "1 Peter 5:6-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 442,
+  "name": "O Breath of God",
+  "why": "May be under copyright",
+  "type": "hymn",
+  "topic": null,
+  "section": "BENEDICTION AND DOXOLOGY",
+  "subsection": null,
+  "scripture_ref": null,
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": "D major",
+    "author": "Keith Getty and Phil Madeira",
+    "composer": "Keith Getty and Phil Madeira"
+   }
+  ]
+ },
+ {
+  "number": 443,
+  "name": "Hebrews 13:20-21",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "BENEDICTION AND DOXOLOGY",
+  "subsection": null,
+  "scripture_ref": "Hebrews 13:20-21",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ },
+ {
+  "number": 445,
+  "name": "2 Peter 1:3-11",
+  "why": "Scripture reading",
+  "type": "reading",
+  "topic": null,
+  "section": "BENEDICTION AND DOXOLOGY",
+  "subsection": null,
+  "scripture_ref": "2 Peter 1:3-11",
+  "settings": [
+   {
+    "tune": null,
+    "meter": null,
+    "key": null,
+    "author": null,
+    "composer": null
+   }
+  ]
+ }
+]

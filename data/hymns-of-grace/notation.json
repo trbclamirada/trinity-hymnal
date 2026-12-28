@@ -1,0 +1,114 @@
+{
+ "7|": {
+  "file": "hymnshare-7IX8fKCYzyTo.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "7IX8fKCYzyTo",
+  "name": "Laudate Dominum",
+  "meter": "10.10.11.11",
+  "url": "https://hymnshare.org/tune/7IX8fKCYzyTo/laudate-dominum",
+  "key": "B♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "9|": {
+  "file": "cyberhymnal-nwc-stmichael.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-stmichael",
+  "name": "St. Michael",
+  "meter": "SM",
+  "url": "http://hymntime.com/tch/nwc/s/t/m/i/StMichael.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Stand Up and Bless the Lord” to St. Michael, which the book calls Genevan Psalter; the composer (French Genevan Psalter, 1551) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "11|": {
+  "file": "cyberhymnal-nwc-lasstunserfreuen.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-lasstunserfreuen",
+  "name": "Lasst uns erfreuen",
+  "meter": "8.8.4.4.8.8 alleluias",
+  "url": "http://hymntime.com/tch/nwc/l/a/s/s/LasstUnsErfreuen.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “All Creatures of Our God and King” to Lasst uns erfreuen, which the book calls Geistliche Kirchengesänge; the composer (Geistliche Kirchengesänge (Cologne: 1623)) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "18|": {
+  "file": "cyberhymnal-nwc-old100th.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-old100th",
+  "name": "Old 100th",
+  "meter": "LM",
+  "url": "http://hymntime.com/tch/nwc/o/l/d/1/Old100th.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “All People That on Earth Do Dwell” to Old 100th, which the book calls Genevan Psalter; the composer (Attributed to Louis Bourgeois, 1551) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "36|": {
+  "file": "cyberhymnal-nwc-stdenio.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-stdenio",
+  "name": "St. Denio",
+  "meter": "11.11.11.11",
+  "url": "http://hymntime.com/tch/nwc/s/t/d/e/StDenio.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune: no open source has the book's tune Welsh Hymn Tune (Welsh Hymn Tune), so this is the tune the Cyber Hymnal uses for “Immortal, invisible, God only wise”: St. Denio (John Roberts, 1839).",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "118|": {
+  "file": "openhymnal-313-hymns-of-grace-118.abc",
+  "source": "openhymnal",
+  "from": null,
+  "id": "313",
+  "name": "Woodbird",
+  "meter": "7.6.7.6.7.6.7.6",
+  "url": "https://openhymnal.org/",
+  "key": null,
+  "license": "Public domain (Open Hymnal Project; terms in the ABC file: public domain.  This score is a part of the Open Hymnal Project, 2006 Revision.)",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Woodbird.",
+   "A slur was added to the source as the book has it."
+  ]
+ },
+ "303|": {
+  "file": "openhymnal-120.abc",
+  "source": "openhymnal",
+  "from": null,
+  "id": "120",
+  "name": "O Mein Jesu, Ich Muss Sterben",
+  "meter": "8.7.8.7.8.7.8.7",
+  "url": "https://openhymnal.org/",
+  "key": null,
+  "license": "Public domain (Open Hymnal Project; terms in the ABC file: public domain.  This score is a part of the Open Hymnal Project, 2008 Revision.)",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter)."
+  ]
+ }
+}

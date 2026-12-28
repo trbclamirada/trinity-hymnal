@@ -1,0 +1,16 @@
+X:1
+T:ST. MICHAEL
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=113
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | G B A A | B3 d | c B A A | G3 G | F E D G | G A B B | A G G F | G3 |]
+[V:A] B, | E G G F | G3 A | G G G F | G3 E | D C B, D | E E ^D =D | C D E D | D3 |]
+[V:T] G, | B, D E D | D3 D | E D D3/2 C/ | B,3 B, | B, G, G, G, | B, A, F, G, | (E,/ F,/) G, C A, | B,3 |]
+[V:B] G, | E, B,, C, D, | G,3 F, | E, G, D, D, | G,,3 E, | B,, C, G,, B,, | E, C, B,, G,, | A,, B,, B,, D, | G,,3 |]

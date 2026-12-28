@@ -4,7 +4,7 @@ import icon from '../icon.png'
 import { BOOKS } from '../lib/books.js'
 import { PRIVATE } from '../lib/root.js'
 // `description` and `card` (the title, where the page's own won't do) are for the preview of a link in texts, Discord, Telegram and so on
-const { title, book, wide, card = title, description = 'Public-domain hymns and psalms, with words, music and slides, from the hymnal sung at Trinity Reformed Baptist Church in La Mirada, California.' } = Astro.props
+const { title, book, wide, card = title, description = 'Public-domain hymns and psalms, with words, music and slides, from Trinity Reformed Baptist Church in La Mirada, California.' } = Astro.props
 const url = new URL(Astro.url.pathname, Astro.site), image = new URL('/og-image.jpg', Astro.site)
 ---
 <!doctype html>
@@ -35,7 +35,7 @@ const url = new URL(Astro.url.pathname, Astro.site), image = new URL('/og-image.
 </head>
 <body style={book && `--accent-l:${book.accent};--accent-d:${book.dark}`} data-book={book?.id}>
   <header class="top">
-    <nav aria-label="Hymnals">{BOOKS.map((b) => <a href={`/${b.id}/`} aria-current={b.id === book?.id ? 'true' : undefined}>{b.title}</a>)}{PRIVATE && <b style="align-self:center">Private copy</b>}</nav>
+    <nav aria-label="Hymnals"><a class="home" href="/" aria-label="All hymnals" title="All hymnals" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11 12 3.8l8.5 7.2M5.8 9.4V20h4.4v-5.6h3.6V20h4.4V9.4" /></svg></a>{BOOKS.map((b) => <a href={`/${b.id}/`} aria-current={b.id === book?.id ? 'true' : undefined}>{b.title}</a>)}{PRIVATE && <b style="align-self:center">Private copy</b>}</nav>
     <div class="icons"><button id="theme" type="button" aria-label="Switch between light and dark" title="Light or dark" onclick="toggleTheme()"></button><button id="find" type="button">Search <kbd>/</kbd></button></div>
   </header>
   <main class={wide ? 'wide' : ''}><slot /></main>

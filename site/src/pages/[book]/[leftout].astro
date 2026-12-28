@@ -5,7 +5,7 @@ import { BOOKS, load, leftOut } from '../../lib/books.js'
 export const getStaticPaths = () => BOOKS.flatMap((b) => leftOut(b.id).map((h) => ({ params: { book: b.id, leftout: String(h.number) }, props: { h } })))
 const { h } = Astro.props, book = load(Astro.params.book)
 const prev = book.hymns.findLast((x) => x.number != null && x.number < h.number), next = book.hymns.find((x) => x.number > h.number)
-const why = { 'Under copyright': 'This song is copyrighted, so its words and music are not shown here.', 'May be under copyright': 'This song is, or may be, copyrighted, so its words and music are not shown here.' }[h.why] || `${h.why}.`
+const why = { 'Under copyright': 'This song is copyrighted, so its words and music are not shown here.', 'May be under copyright': 'This song is, or may be, copyrighted, so its words and music are not shown here.', 'Scripture reading': 'This is a Scripture reading, in a copyrighted translation, so only its reference is given here.' }[h.why] || `${h.why}.`
 ---
 <Base title={`${h.number} ${h.name} · ${book.title}`} book={book} wide description={why}>
   <article>
