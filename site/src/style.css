@@ -7,7 +7,7 @@ body { --accent: light-dark(var(--accent-l, #333a48), var(--accent-d, #c9d1e0)) 
 body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.5 var(--sans) }
 a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px } :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .6rem clamp(1rem, 4vw, 2.5rem); border-top: 5px solid var(--accent); border-bottom: 1px solid var(--line) }
-.top nav { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem } .top a { color: var(--soft); text-decoration: none; padding: .3rem 0 } .top a:hover { color: var(--accent) } .top .home { display: flex; align-items: center; padding: .3rem .5rem; margin: 0 -.5rem } .top a[aria-current] { color: var(--ink); font-weight: 600 }
+.top nav { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem } .top a { color: var(--soft); text-decoration: none; padding: .3rem 0 } .top a:hover { color: var(--accent) } .top .home { display: flex; align-items: center; padding: .3rem .5rem; margin: 0 -.5rem } .top a[aria-current] { color: var(--ink); font-weight: 600 } .top .private { align-self: center } .top .private svg { display: none }
 button { font: inherit; color: var(--ink); background: var(--tint); border: 1px solid var(--line); border-radius: 6px; padding: .35rem .8rem; cursor: pointer; white-space: nowrap } button:hover { border-color: var(--accent) }
 kbd { font: .8em ui-monospace, monospace; border: 1px solid var(--line); border-radius: 4px; padding: 0 .35em; color: var(--soft) }
 main { max-width: 56rem; margin: 0 auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 5rem } main.wide { max-width: 86rem; padding-top: 1.2rem }
@@ -26,6 +26,8 @@ dialog { width: min(44rem, calc(100vw - 2rem)); max-height: 80vh; margin-top: 8v
 @media (max-width: 60rem) { .cols { grid-template-columns: minmax(0, 1fr); gap: 1.2rem } } @media (max-width: 46rem) { .list a { grid-template-columns: 2.6rem minmax(0, 1fr) } .list .sub { grid-column: 2 } }
 /* A phone: the number and the arrows share a line, and the title has the full width below them */
 @media (max-width: 46rem) { .hymn { display: grid; grid-template-columns: 1fr auto; gap: .5rem 1rem; align-items: center } .hymn > div { grid-column: 1 / -1; grid-row: 2 } .no { font-size: 2.2rem } .pn { align-self: center } .hymn .quiet { font-size: .94rem; margin-top: .3rem } .verse { margin-top: .4rem; font-size: .94rem } main.wide { padding-top: .8rem } .panels { margin-top: .7rem } .top { padding-block: .4rem } }
+/* and the header names only the hymnal being read, to stay on one line; the home icon leads to the others, and a lock marks the private copy */
+@media (max-width: 46rem) { .top { gap: .6rem } .top nav { column-gap: .6rem } .top nav a:not(.home, [aria-current]), .top .private span { display: none } .top .private svg { display: block } }
 @media (hover: none) { #find kbd { display: none } }
 @media print { .mix, .dock, .quick, .top, .turn, .pn, .panels, .panel, dialog { display: none } #p-words { display: block !important } }
 @font-face { font-family: Leland; src: url(/fonts/Leland.otf) format('opentype'); font-display: block }
