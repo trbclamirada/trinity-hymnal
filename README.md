@@ -11,7 +11,7 @@ left out are only named (`data/<id>/left-out.json`). `site/` is worked on here; 
 cd site
 npm ci
 npm run dev       # or: npm run build && npm run preview
-npm run deploy    # build and publish to Cloudflare (the church's account)
+npm run deploy    # build and publish by hand to Cloudflare (the church's account); a push to main does it too
 ```
 
 `npm run dev:private`, `build:private` and `preview:private` (port 4330) show `private/data/` instead of `data/`: every hymn, with the page
@@ -22,5 +22,6 @@ To try the private copy on a phone: `npm run build:private && npm run preview:pr
 (local network or Tailscale) on the phone. Anyone on those networks can open it while it runs. The download for offline use needs https,
 so it is not offered there.
 
-To publish on every push instead: Cloudflare → Workers & Pages → trbc-hymnal → Settings → Build → Connect this repository, with root
-directory `site`, build command `npm run build` and deploy command `npx wrangler deploy`. (Deploy once by hand first, so the Worker exists.)
+Every push to `main` is built and published by Cloudflare (Workers & Pages → trbc-hymnal → Settings → Build): root directory `site`, build
+command `npm run build`, deploy command `npx wrangler deploy`. Cloudflare's GitHub app must have access to this repository (GitHub →
+trbclamirada → Settings → GitHub Apps → Cloudflare Workers and Pages). `npm run deploy` still publishes by hand, until the next push replaces it.
