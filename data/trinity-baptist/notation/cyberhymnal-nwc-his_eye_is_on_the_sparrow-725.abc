@@ -1,0 +1,15 @@
+X:1
+T:HIS EYE IS ON THE SPARROW
+M:6/8
+L:1/4
+Q:1/4=100
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A/ B/ A/ F D/ | E/ F- F3/2 | G/ A/ B/ d (d/ | A3/2-) A z/ | A3/2- B F/ | A/ G- G3/2 | G/ F/ E/ (A A/) | F3/2- F A/ | d c/ (e/ d/) F/ | (A A-) A | d c/ (e/ d/) A/ | B3/2- B B/ | c c/ (c/ B/) c/ | d/ (A A) F/4 F/4 | A B/ A B/ | (A/- A-) A A/ | d d/ d d/ | d/ D- D D/4 D/4 | A F/ F/ E | D- D/- D |]
+[V:A] D3/2- D3/2 | C/ D/ (D/ D3/2) | D3/2- D3/2 | D E/ F z/ | F/ E/ ^D/ F3/2 | F/ E/ E/ E3/2 | E3/2 C3/2 | D D/ D F/ | F E/ (G/ F/) D/ | F F/ G/ G/ G/ | F F/ (G/ F/) F/ | (D ^D/) E3/2 | E c/ E E/ | D3/2 F D/ | G3/2- G3/2 | (A/- D/ E/) F F/ | F3/2- F3/2 | D3/2- D D/4 D/4 | D3/2 C3/2 | D- B,/ A, |]
+[V:T] F,/ G,/ F,/ A, F,/ | G,/ A,/ A,/ (A, =C/) | B,/ A,/ G,/ B, G,/ | F, G,/ A, z/ | B,3/2 B,3/2 | B, B,/ (B, B,/) | A,3/2 (E, A,/) | A, A,/ A, D/ | A,3/2- A,3/2 | (A, =C/) (^C/ C/) C/ | A,3/2 A,3/2 | G, F,/ E,3/2 | A,3/2 A,3/2 | A, D/ =C3/2 | C3/2 C3/2 | D/ F,/ G,/ A, D/ | A,3/2- A,3/2 | G,3/2 G,3/2 | F, A,/ A,/ G, | F, G,/ F, |]
+[V:B] D,3/2- D,3/2 | A,,/ D,/ D,/ D,3/2 | G,3/2 G, B,,/ | D,3/2- D, z/ | B,,3/2 ^D,3/2 | E, E,/ D,3/2 | C,3/2 A,,3/2 | D, D,/ D, D,/ | D,3/2- D,3/2 | (D, ^D,/) (E,/ E,/) A,/ | D,3/2 D,3/2 | G, F,/ E,3/2 | A,,3/2 G,3/2 | F,3/2 ^D,3/2 | E,3/2 A,,3/2 | D,3/2- D, D,/ | C,3/2- C,3/2 | B,,3/2 ^A,,3/2 | A,,3/2- A,,3/2 | D,3/2- D, |]

@@ -1,0 +1,16 @@
+X:1
+T:OSTEND
+%%metre CMD
+M:4/4
+L:1/4
+Q:1/4=113
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B | G3/2 A/ B B | c B B G | F3/2 G/ A B | G3 B | G3/2 A/ B B | c B B G | F3/2 F/ G F | E3 B | e3/2 B/ B e | e3/2 c/ c c | B3/2 F/ F A | G3/2 A/ B B | e3/2 B/ B e | e3/2 c/ c c | B3/2 F/ G F | E3 |]
+[V:A] E | E3/2 E/ E E | E E E E | D3/2 E/ F G | E3 E | E3/2 E/ E E | E E E E | E3/2 E/ D D | E3 E | E3/2 E/ E E | E3/2 A/ A A | F3/2 D/ D F | E3/2 F/ G E | E3/2 E/ E E | E3/2 A/ A A | F3/2 D/ D D | E3 |]
+[V:T] G, | E,3/2 F,/ G, G, | A, G, G, B, | B,3/2 B,/ B, B, | B,3 G, | E,3/2 F,/ G, G, | A, G, G, B, | B,3/2 B,/ B, A, | G,3 G, | G,3/2 G,/ G, G, | C3/2 E/ E E | D3/2 B,/ B, B, | B,3 G, | G,3/2 G,/ G, G, | C3/2 E/ E E | D3/2 B,/ B, A, | G,3 |]
+[V:B] E, | E,3/2 E,/ E, E, | E, E, E, E, | B,,3/2 B,,/ B,, B,, | E,3 E, | E,3/2 E,/ E, E, | E, E, E, E, | B,,3/2 B,,/ B,, B,, | E,3 E, | E,3/2 E,/ E, E, | A,3/2 A,/ A, A, | B,3/2 B,/ B, B,, | E,3 E, | E,3/2 E,/ E, E, | A,3/2 A,/ A, A, | B,3/2 B,/ B, B,, | E,3 |]

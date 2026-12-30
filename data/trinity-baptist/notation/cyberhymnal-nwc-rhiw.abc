@@ -1,0 +1,16 @@
+X:1
+T:RHIW
+%%metre SM
+M:4/4
+L:1/4
+Q:1/4=110
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | A A A G | c3 F | G G G (F/ G/) | A3 A | A A d c | A (G/ A/) B A | D F G G | F3 |]
+[V:A] C | C C F E | F3 F | D D E (D/ E/) | F3 C | C F A G | F E F C | D D E E | C3 |]
+[V:T] A, | F, A, C C | C3 A, | G, (B,/ A,/) G, C | C3 F, | A, C F C | C C (F,/ G,/) A, | B, (D/ C/) B, C | A,3 |]
+[V:B] F, | F, F, F, (C,/ B,,/) | A,,3 D, | B,, G,, C, C, | F,,3 F, | F, (F,/ E,/) D, E, | F, C, D, F, | B, (B,/ A,/) G, C, | F,3 |]

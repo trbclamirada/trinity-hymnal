@@ -1,0 +1,15 @@
+X:1
+T:CAIRNBROOK
+%%metre 8.5.8.3
+M:4/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B B d3/2 c/ | B A G F | G G F G | (B2 A2) || B B c B | A G F G | B3 A | G4 |]
+[V:A] D D D3/2 E/ | D D D C | D D D D | D4 || D D C D | E D C D | D2 C- C | B,4 |]
+[V:T] G, G, G,3/2 G,/ | G, F, G, A, | B, G, C B, | (G,2 F,2) || G, G, G, F, | A, B, C B, | G,2 F,- F, | G,4 |]
+[V:B] G,, G,, B,,3/2 C,/ | D, C, B,, A,, | G,, B,, A,, G,, | D,4 || G, F, E, D, | C, B,, A,, G,, | D,3 D, | G,,4 |]

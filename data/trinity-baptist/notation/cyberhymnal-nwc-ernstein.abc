@@ -1,0 +1,16 @@
+X:1
+T:ERNSTEIN
+%%metre 6.5.6.5
+M:4/4
+L:1/4
+Q:1/4=115
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E c c B | A2 E2 | F d d c | B4 | e A B c | d2 F2 | A G c B | A4 |]
+[V:A] C E D D | C2 C2 | D F F A | E4 | E E E E | D2 D2 | C B, E D | C4 |]
+[V:T] A, A, G, G, | A,2 A,2 | A, B, B, A, | G,4 | A, C B, A, | A,2 A,2 | A, B, G, G, | A,4 |]
+[V:B] A,, C, E, E, | A,2 A,,2 | D, B,, D, ^D, | E,4 | C, E, =G, G, | F,2 D,2 | E, E, E, E, | A,,4 |]

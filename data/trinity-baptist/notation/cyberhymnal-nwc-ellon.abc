@@ -1,0 +1,16 @@
+X:1
+T:ELLON
+%%metre 7.6.7.6 D
+M:4/4
+L:1/4
+Q:1/4=115
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] C | F F F F | (A3/2 G/) F F | G G F E | F3 F | A A A A | (c3/2 B/) A A | G c c =B | c3 c | d c B A | (c3/2 B/) G G | A F E F | G3 C | F F F F | (A3/2 G/) F F | G G F E | F3 |]
+[V:A] C | C D C F | E2 F C | D D C C | C3 F | F F F F | G2 F F | G (E/ F/) G F | E3 _E | D F G F | E2 E G | F C C F | E3 C | C D C F | E2 F C | D D C C | C3 |]
+[V:T] C | C B, C A, | (C3/2 B,/) A, F, | B, B, A, G, | A,3 A, | C C C C | C2 C C | C (C/ D/) E D | C3 A, | B, A, C C | C2 C C | C A, B, A, | C3 B, | A, B, C A, | (C3/2 B,/) A, F, | B, B, A, G, | A,3 |]
+[V:B] C | A, B, A, F, | C,2 F, A,, | B,, B,, C, C, | F,3 F, | F, C A, F, | E,2 F, F, | E, A, G, G, | C,3 F, | B,, F, E, F, | C,2 C, E, | F, A, G, F, | C,3 E, | F, B, A, D, | C,2 D, A,, | B,, B,, C, C, | F,3 |]

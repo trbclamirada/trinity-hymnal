@@ -1,0 +1,15 @@
+X:1
+T:LOBE DEN HERRN, IHR
+%%metre 8.7.8.7 D
+M:3/4
+L:1/4
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c c c | (A3/2 G/) F | (E F) D | C3 | c c A | (d3/2 c/) B | (A G2) | F2 z | c c c | (A3/2 G/) F | (E F) D | C3 | c c A | (d3/2 c/) B | (A G2) | F2 z | F F G | A2 c | B2 A | G3 | F G A | G2 F | E2 D | C3 | F A c | (B3/2 A/) G | F2 E | F3 |]
+[V:A] F F E | D2 C | C2 =B, | C3 | C F F | F2 D | C3 | A,2 z | F F E | D2 C | C2 =B, | C3 | C F F | F2 D | C3 | A,2 z | C D E | F2 F | F2 F | E3 | D C C | C2 D | (D C) =B, | C3 | C F F | F2 D | (C D C) | C3 |]
+[V:T] A, A, G, | (F,3/2 G,/) A, | (G, A,) G, | E,3 | A, A, C | B,3/2 C/ F, | F,2 E, | F,2 z | A, A, G, | F,3/2 G,/ A, | (G, A,) G, | E,3 | A, A, C | (B,3/2 C/) F, | F,2 E, | F,2 z | A, A, C | C2 C | D2 C | C3 | A, G, F, | E,2 A, | G,2 G, | E,3 | F, C C | (D3/2 C/) B, | (A, G,2) | A,3 |]
+[V:B] F, F, C, | (D,3/2 E,/) F, | (C, F,,) G,, | C,3 | F, F, F, | B,,3/2 A,,/ B,, | (F,, C,2 | F,,2) z | F, F, C, | D,3/2 E,/ F, | (C, F,,) G,, | C,3 | F, F, F, | (B,,3/2 A,,/) B,, | (F,, C,2 | F,,2) z | F, D, C, | F,,2 A,, | B,,2 F, | C,3 | D, E, F, | C,2 F,, | G,,2 G,, | C,3 | A,, F,, A,, | (B,,3/2 F,,/) G,, | (A,, B,, C,) | F,,3 |]

@@ -1,0 +1,16 @@
+X:1
+T:ADELAIDE
+%%metre 9.9.9.9
+M:9/4
+L:1/4
+Q:1/4=140
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G F G | A3 G3 E D E | F6 F =E F | G3 F3 F E D | E6 G F G | A3 G3 B =A B | c6 c d c | B3 G3 F E F | E6 |]
+[V:A] E E E | E3 E3 B, B, B, | D6 D D D | D3 D3 B, B, B, | B,6 E E E | E3 E3 _D C D | E6 E E E | E3 E3 B, B, D | B,6 |]
+[V:T] B, A, B, | C3 B,3 G, F, G, | B,6 A, G, A, | B,3 A,3 A, G, F, | G,6 B, A, B, | C3 B,3 G, G, G, | A,6 A, B, A, | G,3 B,3 A, G, A, | G,6 |]
+[V:B] E, E, E, | A,,3 E,3 E, E, E, | B,,6 B,, B,, B,, | B,,3 B,,3 B,, B,, B,, | E,6 E, E, E, | A,3 E,3 E, E, E, | A,,6 A,, A,, A,, | B,,3 B,,3 B,, B,, B,, | E,6 |]

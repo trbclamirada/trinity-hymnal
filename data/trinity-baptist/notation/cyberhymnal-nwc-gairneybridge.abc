@@ -1,0 +1,16 @@
+X:1
+T:GAIRNEY BRIDGE
+%%metre 8.8.8.8.8.8
+M:3/4
+L:1/4
+Q:1/4=90
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G/ F/ E/ | A3/2 A/ G/ F/ | B3/2 B/ c/ d/ | e B A/ G/ | F z/ G/ F/ E/ | A3/2 A/ G/ F/ | B3/2 B/ B/ c/ | d/ d/ e =A | B z/ B/ c/ d/ | e3/2 G/ A/ B/ | c3/2 F/ F/ F/ | G/ G/ A D | E3/2 |]
+[V:A] E/ D/ E/ | E3/2 E/ D/ D/ | E3/2 E/ A/ A/ | G E D/ E/ | D z/ E/ D/ E/ | E3/2 E/ D/ D/ | E3/2 E/ E/ =E/ | F/ F/ G E | D z/ F/ F/ F/ | E3/2 E/ F/ G/ | E3/2 E/ E/ E/ | E/ E/ D B, | B,3/2 |]
+[V:T] B,/ B,/ B,/ | C3/2 C/ B,/ B,/ | B,3/2 B,/ B,/ B,/ | B, B, B,/ B,/ | B, z/ B,/ B,/ B,/ | C3/2 C/ B,/ B,/ | B,3/2 B,/ B,/ B,/ | B,/ B,/ B, C | B, z/ D/ C/ _C/ | B,3/2 E/ D/ _D/ | C3/2 _C/ C/ C/ | B,/ B,/ F, A, | G,3/2 |]
+[V:B] E,/ A,/ G,/ | F,3/2 F,/ B,/ A,/ | G,3/2 G,/ F,/ F,/ | E, G, F,/ E,/ | B,, z/ E,/ A,/ G,/ | F,3/2 F,/ B,/ A,/ | G,3/2 G,/ _G,/ G,/ | F,/ F,/ F, F, | B, z/ B,/ =A,/ _A,/ | G,3/2 E,/ E,/ E,/ | A,3/2 A,/ A,/ A,/ | B,/ B,,/ B,, B,, | E,3/2 |]

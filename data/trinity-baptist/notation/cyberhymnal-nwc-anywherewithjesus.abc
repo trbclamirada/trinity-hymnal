@@ -1,0 +1,16 @@
+X:1
+T:ANYWHERE WITH JESUS
+%%metre 11.11.11.11. (with refrain)
+M:6/8
+L:1/4
+Q:1/4=135
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A A/ B B/ | A F/ D E/ | F3/2 G3/2 | A3 | G F/ E F/ | G A/ c B/ | A3/2 G3/2 | F3 | A A/ B B/ | A F/ D E/ | F3/2 G3/2 | A3 | d c/ d A/ | c B/ A G/ | F3/2 E3/2 | D3 || E F/ G3/2 | F G/ A3/2 | B B/ A ^G/ | A3 | d d/ d A/ | c B/ A G/ | F3/2 E3/2 | D3 |]
+[V:A] F F/ G G/ | F D/ D D/ | D3/2 E3/2 | F3 | E D/ C D/ | E E/ G G/ | F3/2 E3/2 | D3 | F F/ G G/ | F D/ D D/ | D3/2 E3/2 | F3 | F G/ A F/ | A G/ F E/ | D3/2 C3/2 | D3 || C D/ E3/2 | D E/ F3/2 | F F/ E D/ | C3 | F G/ A F/ | A G/ F E/ | D3/2 C3/2 | D3 |]
+[V:T] D D/ D D/ | D A,/ F, G,/ | A,3/2 A,3/2 | D3 | A, A,/ A, A,/ | A, C/ E C/ | D3/2 C3/2 | D3 | D D/ D D/ | D A,/ F, G,/ | A,3/2 A,3/2 | D3 | A, A,/ D D/ | D D/ D B,/ | A,3/2 G,3/2 | F,3 || A, A,/ A,3/2 | A, A,/ D3/2 | D D/ C B,/ | A,3 | A, A,/ D D/ | D D/ D C/ | A,3/2 G,3/2 | F,3 |]
+[V:B] D, D,/ D, D,/ | D, D,/ D, D,/ | D,3/2 D,3/2 | D,3 | A, A,/ A, A,/ | A, A,/ A, A,/ | A,,3/2 A,,3/2 | D,3 | D, D,/ D, D,/ | D, D,/ D, D,/ | D,3/2 D,3/2 | D,3 | D, E,/ F, D,/ | G, G,/ G, G,/ | A,3/2 A,,3/2 | D,3 || A,, A,,/ A,,3/2 | D, D,/ D,3/2 | B,, B,,/ E, E,/ | A,,3 | D, E,/ F, D,/ | G, G,/ G, G,/ | A,3/2 A,,3/2 | D,3 |]

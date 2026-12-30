@@ -1,0 +1,16 @@
+X:1
+T:NYLAND
+%%metre 7.6.7.6 D
+M:4/4
+L:1/4
+Q:1/4=115
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B | G F E (F/ E/) | C2 B, B | B c B A | G3 B | G F E (F/ E/) | C2 B, B, | E (F/ G/) (A/ G/) (F | E3) B | e d c B | B =A B B | c B A G | F3 B | G F E (F/ E/) | C2 B, B | E (F/ G/) (A/ G/) F | E3 |]
+[V:A] E | E (D/ C/) B, C | C2 B, D | E E E F | E3 F | E D E C | C2 B, B, | C E E z/ E/ | E3 E | E F (E/ F/) G | F2 F B, | (E/ F/) G (C/ D/) E | (E2 D) F | E (D/ C/) B, C | C2 B, D | E E E E/ D/ | E3 |]
+[V:T] G, | B, A, G, G, | A, G, F, A, | G, A, B, C | C3 B, | B, B, B, G, | A, G, F, G, | G, (C/ B,/) A, B, | G,3 G, | B, (A,/ B,/) (C/ D/) (E/ D/) | C2 D E/ D/ | (C/ D/) E A, B, | B,3 F, | B, A, G, G, | A, G, F, A, | G, (C/ B,/) A, B, | G,3 |]
+[V:B] E, | E, F, G, C, | F, E, D, F, | E, A, G, F, | C,3 D, | E, (B,/ A,/) G, C, | F, E, D, G,, | (C,/ B,,/) (A,,/ G,,/) F,, B,, | E,3 E, | G, (F,/ G,/) A, E, | F,2 B,, E, | A, G, F, E, | B,,3 D, | E, F, G, C, | F, E, D, B,, | (C,/ B,,/) (A,,/ G,,/) F,, B,, | E,3 |]

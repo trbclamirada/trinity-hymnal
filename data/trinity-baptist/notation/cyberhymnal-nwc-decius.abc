@@ -1,0 +1,16 @@
+X:1
+T:DECIUS
+%%metre 8.7.8.7.8.8.7
+M:4/4
+L:1/4
+Q:1/4=103
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] (F/ G/) | A B c B | A G A A | A (G/ A/) B G | F G F (F/ G/) | A B c B | A G A A | A (G/ A/) B G | F G F F | G A B A | G ^F G G | A B c B | A G A A | A (G/ A/) B G | (F G) F |]
+[V:A] F | F F E (F/ G/) | F (F/ E/) F F | (E/ F/) (G/ ^F/) G D | F E F F | F F (F/ E/) (F/ G/) | A E E F | (E/ F/) (G/ ^F/) G (D/ E/) | F E F F | F _E D C | _E D D (E/ D/) | C F F (F/ G/) | (G/ F/) E E F | (E/ F/) (G/ ^F/) G D | (F E) C |]
+[V:T] (A,/ B,/) | C B, (B,/ A,/) (D/ C/) | C C C D | ^C D D B, | A, B, A, (A,/ B,/) | C B, A, (D/ C/) | (C/ F/) (E/ D/) ^C D | ^C D D D | C (C/ B,/) A, F, | C C B, C | (C/ B,/) A, B, C | C B, A, (D/ C/) | C (E/ D/) ^C D | ^C D D (=C/ B,/) | (A, B,) A, |]
+[V:B] F, | (F,/ E,/) D, C, (D,/ E,/) | F, C, F, D, | A, (B,/ A,/) G, B,, | C,2 F, F, | E, D, C, (D,/ E,/) | F, B, A, (F,/ G,/) | A, (B,/ A,/) G, B,, | (A,,/ B,,/) C, F, D, | C, C, G, _E, | C, D, G, C, | (F,/ _E,/) D, D, (D,/ =E,/) | F, B, A, (F,/ G,/) | A, (B,/ A,/) G, B,, | C,2 F, |]

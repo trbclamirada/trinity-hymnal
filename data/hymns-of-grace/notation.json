@@ -80,6 +80,23 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "71|": {
+  "file": "cyberhymnal-nwc-so_nimm_denn_meine_hande.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-so_nimm_denn_meine_hande",
+  "name": "So Nimm denn Meine Hände",
+  "meter": "7.4.7.4 D",
+  "url": "http://hymntime.com/tch/nwc/s/o/n/i/So Nimm denn Meine Hande.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "The book's words did not fit the notes exactly: stanza 2, line 7: fewer syllables than notes (7 syllables, 8 notes): “And blindly trust Thy goodness”; stanza 3, line 7: fewer syllables than notes (7 syllables, 8 notes): “Until my journey endeth”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
  "118|": {
   "file": "openhymnal-313-hymns-of-grace-118.abc",
   "source": "openhymnal",

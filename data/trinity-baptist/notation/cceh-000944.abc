@@ -1,0 +1,16 @@
+X:1
+T:CHURCH TRIUMPHANT
+%%metre 8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=100
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B F d c | B G F (D/ E/) | F (G/ A/) B d | c3/2 B/ A F | G G A D | B B c F | d c e G | A3/2 c/ B |]
+[V:A] D | D D F E | D E D (B,/ C/) | D F D D | G =E/- E/ F C | C C C C | B, E E E | D F E E | F E/- E/ D |]
+[V:T] B, | F, B, D A, | B, B, B, F, | D C B, A, | G, C C A, | G, G, G, ^F, | D B, B, A, | B, B, B, C | C3/2 A,/ B, |]
+[V:B] B,, | B,, B,, B, F, | G, E, B,, B,, | B, A, G, F, | =E, C, F, F, | E, E, D, D, | G, G, F, F, | B,, _A, G, C, | F, F,,/- F,,/ B,, |]

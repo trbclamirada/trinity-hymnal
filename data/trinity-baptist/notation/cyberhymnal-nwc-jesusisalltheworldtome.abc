@@ -1,0 +1,16 @@
+X:1
+T:JESUS IS ALL THE WORLD TO ME
+%%metre 8. 6. 8. 6. 8. 8. 4. 4. 3.
+M:6/8
+L:1/4
+Q:1/4=100
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c3/4 B/4 A/ d c/ | c B/ A E/ | A A/ B B/ | c3/2- c e/ | e B/ B e/ | e c/ c c/ | B A/ (F/ G/) A/ | B3/2- B z/ | E/ F/ A/ F C/ | E F/ E3/2 | E/ F/ A/ F C/ | E F/ E3/2 | A/ A/ A/ A3/2 | A/ A/ A/ e3/2 | A3/2 B3/2 | A3 |]
+[V:A] E3/4 D/4 C/ F E/ | E D/ C C/ | E E/ E E/ | E3/2- E E/ | G G/ G G/ | A A/ A A/ | G F/ =D D/ | D3/2- D z/ | C/ C/ C/ C A,/ | C C/ C3/2 | C/ C/ C/ C A,/ | C C/ C3/2 | C/ C/ C/ =B,3/2 | C/ C/ E/ E3/2 | C3/2 D3/2 | C3 |]
+[V:T] A,3/4 A,/4 A,/ A, A,/ | A, E,/ E, A,/ | A, A,/ G, G,/ | A,3/2- A, C/ | B, E/ E B,/ | C E/ E E/ | E B,/ A, F,/ | G,3/2- G, z/ | A,/ A,/ E,/ A, A,/ | A, A,/ A,3/2 | A,/ A,/ E,/ A, A,/ | A, A,/ A,3/2 | A,/ A,/ A,/ A,3/2 | A,/ A,/ C/ A,3/2 | A,3/2 G,3/2 | E,3 |]
+[V:B] A,,3/4 A,,/4 A,,/ A,, A,,/ | E, E,/ A,, A,,/ | C, C,/ E, E,/ | A,,3/2- A,, A,/ | E, E,/ E, E,/ | A, A,/ A, A,/ | B, B,,/ B,, B,,/ | E,3/2- E, z/ | A,,/ A,,/ A,,/ A,, E,/ | A,, A,,/ A,,3/2 | A,,/ A,,/ A,,/ A,, E,/ | A,, A,,/ A,,3/2 | F,/ F,/ F,/ =E,3/2 | =E,/ E,/ E,/ C,3/2 | E,3/2 E,3/2 | A,,3 |]

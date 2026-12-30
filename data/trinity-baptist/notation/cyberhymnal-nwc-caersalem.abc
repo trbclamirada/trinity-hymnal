@@ -1,0 +1,16 @@
+X:1
+T:CAERSALEM
+%%metre 8.7.8.7.4.4.4.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G (D/ G/) B G | d (c/ B/) A G | B A G (c/ B/) | A (d/ ^c/) d2 | G (D/ G/) B (G/ B/) | d (c/ B/) A G | B A G (c/ B/) | A (d/ ^c/) d2 | B B B A | c c c B | G B B A | B A G c | B2 z F | G4 |]
+[V:A] D D G (G/ B/) | G G F G | G F G (A/ G/) | F E F2 | D D G G | G G F G | G F G (A/ G/) | F E F2 | D G G F | G G G G | D G G F | G F E (G/ A/) | (A G) (A2 | G4) |]
+[V:T] B, B, G, G, | G, E (A,/ C/) B, | D (D/ C/) B, D | D A, A,2 | B, B, G, G, | G, E (A,/ C/) B, | D (D/ C/) B, D | D A, A,2 | B, D D D | C E E D | B, D D D | D (D/ C/) B, E | E2 (D3/2 C/) | B,4 |]
+[V:B] G, G, E, E, | B,, B,, D, G,, | G, D, E, (F,/ G,/) | A, A,, D,2 | G, G, E, E, | B,, C, D, G,, | G, D, E, (F,/ G,/) | A, A,, D,2 | G,, B,, D, D, | E, C, G, G, | B, G, D, D, | G, D, E, C, | D,2 D,2 | G,,4 |]

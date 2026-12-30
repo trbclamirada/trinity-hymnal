@@ -1,0 +1,16 @@
+X:1
+T:JOANNA
+%%metre 11.11.11.11
+M:3/4
+L:1/4
+Q:1/4=130
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | F D B | G E A | c c B | A2 A | F D B | G E A | c c B | A2 A | c c e | c A G | c c e | B2 c | A F B | G E A | c c B | A2 |]
+[V:A] E | D D F | E E C | E E (E/ D/) | C2 E | D D F | E E C | E E (E/ D/) | C2 E | A A B | E E E | E F E | E2 E | F D F | E E C | E A G | E2 |]
+[V:T] C | A, F, D | B, G, A, | A, A, G, | A,2 C | A, F, D | B, G, A, | A, A, G, | A,2 C | E E B, | C C (E/ D/) | C A, A, | G,2 A, | A, A, D | B, G, A, | A, E (E/ D/) | C2 |]
+[V:B] A,, | D, D, B,, | E, E, F, | E, E, E, | A,,2 A,, | D, D, B,, | E, E, F, | E, E, E, | A,,2 A,, | A, A, G, | A, A, (C/ B,/) | A, F, (C,/ D,/) | E,2 A,, | D, D, B,, | E, E, F, | E, E, E, | A,,2 |]

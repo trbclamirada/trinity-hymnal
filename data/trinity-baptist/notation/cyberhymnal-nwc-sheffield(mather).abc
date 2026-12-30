@@ -1,0 +1,16 @@
+X:1
+T:SHEFFIELD (MATHER)
+%%metre CM
+M:4/4
+L:1/4
+Q:1/4=108
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | A c B d | c z/ D/ A (G/ A/) | (B/ G/) (F/ A/) G F | E3 (c/ d/) | e (B/ c/) d (A/ B/) | c (B/ A/) B (c/ d/) | (e/ c/) (B/ d/) c B | A3 |]
+[V:A] C | E E F D | E3/2 z/ C E | E E E ^D | E3 E | (E/ F/) E D E | E (E/ ^D/) E (E/ =D/) | (C/ E/) F E (E/ D/) | C3 |]
+[V:T] A, | A, A, F,3/2 G,/ | A, G, A, (B,/ A,/) | (G,/ B,/) C B, (B,/ A,/) | G,3 A, | A, (G,/ A,/) (F,/ G,/) (A,/ G,/) | A, (B,/ F,/) G, (A,/ G,/) | A, A, A, G, | A,3 |]
+[V:B] A,, | C, A,, D, (B,, | C,/ D,/) E, A,, (E,/ C,/) | G,, A,, B,, B,, | E,3 (A,/ F,/) | (C,/ D,/) (E,/ C,/) B,, (C,/ B,,/) | (A,,/ A,/) (G,/ F,/) (E,/ D,/) (C,/ B,,/) | A,, D, E, E, | A,,3 |]

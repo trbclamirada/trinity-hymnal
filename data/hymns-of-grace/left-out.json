@@ -608,25 +608,6 @@
   ]
  },
  {
-  "number": 52,
-  "name": "Dear Refuge of My Weary Soul",
-  "why": "Under copyright",
-  "type": "hymn",
-  "topic": null,
-  "section": "GOD THE FATHER",
-  "subsection": "DELIVERER, REFUGE AND PROVIDER",
-  "scripture_ref": null,
-  "settings": [
-   {
-    "tune": null,
-    "meter": null,
-    "key": "D major",
-    "author": "Anne Steele, 1716-1778",
-    "composer": "Matthew Merker"
-   }
-  ]
- },
- {
   "number": 54,
   "name": "My Lord, I Did Not Choose You",
   "why": "May be under copyright",
@@ -756,25 +737,6 @@
     "key": null,
     "author": null,
     "composer": null
-   }
-  ]
- },
- {
-  "number": 71,
-  "name": "Take Thou My Hand, O Father",
-  "why": "May be under copyright",
-  "type": "hymn",
-  "topic": null,
-  "section": "GOD THE FATHER",
-  "subsection": "CARE AND PRESENCE",
-  "scripture_ref": null,
-  "settings": [
-   {
-    "tune": "So Nimm Denn Meine Hande",
-    "meter": null,
-    "key": "D major",
-    "author": "J. V. Haussmann; tr, H. Brueckner",
-    "composer": "So Nimm Denn Meine Hande"
    }
   ]
  },
@@ -1349,25 +1311,6 @@
   ]
  },
  {
-  "number": 128,
-  "name": "Onward March, All-Conquering Jesus",
-  "why": "May be under copyright",
-  "type": "hymn",
-  "topic": null,
-  "section": "JESUS THE SON",
-  "subsection": "CHRIST OUR KING",
-  "scripture_ref": null,
-  "settings": [
-   {
-    "tune": null,
-    "meter": null,
-    "key": "Ab major",
-    "author": "William Williams; tr. William Howells",
-    "composer": "John Zundel"
-   }
-  ]
- },
- {
   "number": 132,
   "name": "1 Peter 2:18-25",
   "why": "Scripture reading",
@@ -1805,25 +1748,6 @@
   ]
  },
  {
-  "number": 175,
-  "name": "My Shepherd, You Supply My Need",
-  "why": "May be under copyright",
-  "type": "hymn",
-  "topic": null,
-  "section": "JESUS THE SON",
-  "subsection": "HIS PRESENCE AND LEADING",
-  "scripture_ref": null,
-  "settings": [
-   {
-    "tune": null,
-    "meter": null,
-    "key": "C major",
-    "author": "Isaac Watts",
-    "composer": "North American Traditional"
-   }
-  ]
- },
- {
   "number": 177,
   "name": "In Christ Alone",
   "why": "May be under copyright",
@@ -1938,25 +1862,6 @@
   ]
  },
  {
-  "number": 187,
-  "name": "Before the Throne of God Above",
-  "why": "Under copyright",
-  "type": "hymn",
-  "topic": null,
-  "section": "JESUS THE SON",
-  "subsection": "CHRIST OUR ATONEMENT",
-  "scripture_ref": null,
-  "settings": [
-   {
-    "tune": null,
-    "meter": null,
-    "key": "D major",
-    "author": "Vikki Cook and Charitie Lees Bancroft",
-    "composer": "Vikki Cook"
-   }
-  ]
- },
- {
   "number": 189,
   "name": "Depth of Mercy",
   "why": "Under copyright",
@@ -2029,25 +1934,6 @@
     "key": "F major",
     "author": "Stuart Townend",
     "composer": "Stuart Townend; arr. Mark Rice"
-   }
-  ]
- },
- {
-  "number": 194,
-  "name": "O Love Divine",
-  "why": "May be under copyright",
-  "type": "hymn",
-  "topic": null,
-  "section": "JESUS THE SON",
-  "subsection": "CHRIST AS REDEEMER AND SAVIOR",
-  "scripture_ref": null,
-  "settings": [
-   {
-    "tune": null,
-    "meter": null,
-    "key": "E minor",
-    "author": "Fanny Crosby",
-    "composer": "Traditional Irish Tune; arr. Ruth Coleman"
    }
   ]
  },

@@ -1,0 +1,15 @@
+X:1
+T:WONDERFUL LOVE (WATSON)
+M:6/4
+L:1/4
+Q:1/4=125
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G2 G/ G/ G E F | G E A G3 | G F C F3 | G F B, E3 | G2 G/ G/ G E F | G E A G3 | F2 G/ F/ F G F | (F3 B3) | B G c B3 | A F A G3 | G A B c d e | G G F E3 |]
+[V:A] E2 E/ E/ E E E | E E E E3 | E C C D3 | D B, B, B,3 | E2 E/ E/ E E E | E E E E3 | E2 E/ E/ E E E | D3- D3 | E E E E3 | D D D E3 | E D E E A G | E D D E3 |]
+[V:T] B,2 B,/ B,/ B, G, A, | B, G, C B,3 | =A, A, A, _A,3 | A, A, A, G,3 | B,2 B,/ B,/ B, G, A, | B, G, C B,3 | =A,2 A,/ A,/ A, A, A, | B,3- B,3 | B, B, A, B,3 | B, B, B, B,3 | B, B, E E F E | E B, A, G,3 |]
+[V:B] E,2 E,/ E,/ E, E, E, | E, E, E, E,3 | F, F, F, B,,3 | B,, D, D, E,3 | E,2 E,/ E,/ E, E, E, | E, E, E, E,3 | F,2 F,/ F,/ F, F, F, | B,3- A,3 | G, E, A, G,3 | F, B,, F, E,3 | E, F, G, A, F, C, | B,, B,, B,, E,3 |]

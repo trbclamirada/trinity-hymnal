@@ -1,0 +1,16 @@
+X:1
+T:THE KING’S BUSINESS
+%%metre 12.12.12.8. (with refrain)
+M:4/4
+L:1/4
+Q:1/4=95
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B,/ C/ E/ | G3/4 G/4 G3/2 G/ F/ E/ | A3/4 A/4 A3/2 A/ G/ F/ | A3/4 A/4 A3/2 A/ G/ F/ | B3/4 B/4 B3/2 B,/ C/ E/ | G3/4 G/4 G3/2 G/ F/ E/ | e3/4 e/4 e3/2 e/ d/ c/ | B/ c/ G2 F | E2- E/ B/ B/ B/ | d2- d/ d/ c/ B/ | e2- e/ G/ F/ G/ | A/ B/ d2 c | B2- B/ B/ B/ B/ | G3/4 G/4 G3/2 G/ F/ E/ | e3/4 e/4 e3/2 e/ d/ c/ | B/ c/ G2 F | E2- E/ |]
+[V:A] B,/ C/ B,/ | E3/4 E/4 E3/2 E/ B,/ B,/ | D3/4 D/4 D3/2 F/ E/ D/ | D3/4 D/4 D3/2 F/ E/ D/ | E3/4 D/4 E3/2 B,/ C/ B,/ | E3/4 E/4 E3/2 E/ D/ E/ | E3/4 E/4 E3/2 E/ E/ E/ | E/ D/ E2 D | B,2- B,/ G/ G/ G/ | A2- A/ A/ A/ F/ | E2- E/ E/ D/ E/ | D/ E/ F2 E | D2- D/ D/ E/ F/ | E3/4 E/4 E3/2 E/ D/ E/ | E3/4 E/4 E3/2 E/ E/ E/ | E/ D/ E2 D | B,2- B,/ |]
+[V:T] G,/ A,/ G,/ | B,3/4 B,/4 B,3/2 B,/ A,/ G,/ | B,3/4 B,/4 B,3/2 B,/ B,/ B,/ | B,3/4 B,/4 B,3/2 B,/ B,/ B,/ | B,3/4 A,/4 G,3/2 G,/ A,/ G,/ | B,3/4 B,/4 B,3/2 B,/ B,/ B,/ | C3/4 C/4 C3/2 C/ B,/ A,/ | G,/ A,/ B,2 A, | G,2- G,/ B,/ B,/ B,/ | B,2- B,/ B,/ B,/ B,/ | B,2- B,/ B,/ B,/ B,/ | B,/ B,/ B,2 =A, | B,2- B,/ B,/ B,/ B,/ | B,3/4 B,/4 B,3/2 B,/ B,/ _D/ | C3/4 C/4 C3/2 C/ B,/ A,/ | G,/ A,/ B,2 A, | G,2- G,/ |]
+[V:B] E,/ E,/ E,/ | E,3/4 E,/4 E,3/2 E,/ E,/ E,/ | B,,3/4 B,,/4 B,,3/2 B,,/ B,,/ B,,/ | B,,3/4 B,,/4 B,,3/2 B,,/ B,,/ A,/ | G,3/4 F,/4 E,3/2 E,/ E,/ E,/ | E,3/4 E,/4 E,3/2 B,/ A,/ G,/ | A,3/4 A,/4 A,3/2 A,,/ A,,/ A,,/ | B,,/ B,,/ B,,2 B,, | E,2- E,/ E,/ E,/ E,/ | B,,2- B,,/ B,,/ B,,/ A,/ | G,2- G,/ B,/ A,/ G,/ | F,/ G,/ F,2 F, | B,,2- B,,/ B,,/ C,/ D,/ | E,3/4 E,/4 E,3/2 B,/ A,/ G,/ | A,3/4 A,/4 A,3/2 A,,/ A,,/ A,,/ | B,,/ B,,/ B,,2 B,, | E,2- E,/ |]

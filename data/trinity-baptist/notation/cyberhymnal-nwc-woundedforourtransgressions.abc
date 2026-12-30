@@ -1,0 +1,16 @@
+X:1
+T:WOUNDED FOR OUR TRANSGRESSIONS
+%%metre 11.10.11.10.(with refrain)
+M:6/4
+L:1/4
+Q:1/4=125
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] e3 E2 G | B c B G F B, | e d c B =A B | (c3 D3) | d3 F2 G | A B c A G F | f e d c d3/2 c/ | (c3 B3) | (G3 G2 G) | G c d e d c | G G G G G G | (G3 g f e) | (G3 F2 F) | F =A c e d c | f e d c G A | B3- B2 B || B c B (G F) E | (G3 G3 | E) E E E (E A, | G3 F2 B) | B c B G F E | (G3 G3 | G) F E G F E | z (b c' d' c' b) | d c B A B3/2 A/ | G3 B3 | c =B c e d c | B6 | e e e e d c | B e e e2 e/ e/ | f e c (B g) f | e3- e3 |]
+[V:A] E3 E2 E | E E E B, A, A, | E E E E E E | z (F/ G/ A D3) | F3 F2 G | F G A A G F | d c B A B3/2 A/ | (^F3 G3) | z (B, B,) z =B, B, | C E F G F E | G =B, C D C B, | z (c d G3) | z (=A, A,) z A, A, | F F F G F E | F F F E E E | (D F E D D D) || E E E (B, A,) G, | z (B, B,) z (=B, B,) | E G, G, E (^F, F, | z G, G, z A, D) | E E E B, A, G, | z (B, B,) z (=B, B,) | =A, A, A, A, A, A, | (B3- B3) | B A G F G3/2 F/ | E3 G3 | A A A c B A | G6 | G G G ^F F F | G G G ^F2 =A/ A/ | B B A G2 A | (G G A G3) |]
+[V:T] E,2 B, C,2 C | G, A, G, E,3 | E,2 B, G, ^F, G, | (F,2 D B,,2 D) | F,2 D B,,2 D | F,2 D B,,2 D | (B,,2 D) (B,,2 D) | (E,2 E E,2 E) | E,3 D,3 | (C,2 C) (C,2 C) | z G, G, z G, G, | (C,2 C C,2 C) | C,3 F,3 | (C,2 E) (F,2 A,) | (F,2 D) (F,2 C) | (B,, D C B, A, F,) || E,3 B,,3 | E,3 D,3 | C,3 _C,3 | B,,3 B,,3 | (E,3 B,,3) | E,3 D,3 | C,3 F,3 | B,,3 B,,3 | B,,3 B,,3 | (E,3 E,3 | A,,3 A,,3 | E,3 E,3 | B,) B, B, C D E | E E E E2 E/ E/ | E E E E2 B, | B, C _C B,3 |]
+[V:B] G,,2 G, C,,2 G, | G,, A,, G,, E,,3 | E,,2 G, G,, ^F,, G,, | (F,,2 A, B,,,2 A,) | F,,2 A, B,,,2 A, | F,,2 A, B,,,2 A, | (B,,,2 A,) (B,,,2 A,) | (E,,2 ^F, E,,2 G,) | E,,3 E,,3 | (C,,2 G,) (C,,2 G,) | (G,,2 G,) (G,,2 G,) | (C,,2 G, C,,2 G,) | C,,3 F,,3 | (C,,2 F,) (F,,2 F,) | (F,,2 F,) (F,,2 F,) | (B,,, D, C, B,, A,, F,,) || E,,3 B,,,3 | E,,3 D,,3 | C,,3 _C,,3 | B,,,3 B,,,3 | (E,,3 B,,,3) | E,,3 D,,3 | C,,3 F,,3 | B,,,3 B,,,3 | B,,,3 B,,,3 | (E,,3 E,,3 | C,,3 C,,3 | E,,3 E,,3 | E,) E, E, =A, A, A, | B, B, B, _C2 C/ C/ | B, G, A, B,2 B,, | E,3- E,3 |]

@@ -1,0 +1,16 @@
+X:1
+T:SO NIMM DENN MEINE HÄNDE
+%%metre 7.4.7.4 D
+M:4/4
+L:1/4
+Q:1/4=115
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A | B A G F | F2 E F | G2 A2 | F3 A | B A G F | F2 E F | G2 A2 | F3 F | E A ^G B | A3/2 B/ c d | c2 z D | A3 A | d (c/ B/) A A | B2 A G | F z2 E | D3 |]
+[V:A] D | D D (D/ C/) D | D2 C D | D2 E2 | D3 D | D D (D/ C/) D | D2 C D | D2 E2 | D3 D | E E E E | E2 E D | E3 z | C3 C | D E E D | D2 D C | D2 (C2 | D3) |]
+[V:T] F, | G, A, A, A, | (A, B,) C A, | B,2 A,2 | A,3 F, | G, A, A, A, | (A, B,) C A, | B,2 A,2 | A,3 A, | A, C B, ^G, | A,3/2 ^G,/ A, F, | A,2 ^G,2 | A,3 A, | A, G, A, F, | G,2 F, G, | A, G, (A, G,) | F,3 |]
+[V:B] D, | G, F, E, D, | (F,, ^G,,) A,, D, | B,,2 C,2 | D,3 D, | G, F, E, D, | (F,, ^G,,) A,, D, | B,,2 C,2 | D,3 D, | C, A,, E, D, | C,3/2 B,,/ A,, B,, | C, D, E,2 | A,,3 G, | F, E, C, D, | (G,, B,,) D, E, | D, B,, A,,2 | D,3 |]

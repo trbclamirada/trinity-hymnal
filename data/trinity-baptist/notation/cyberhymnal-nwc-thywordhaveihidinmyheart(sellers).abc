@@ -1,0 +1,16 @@
+X:1
+T:THY WORD HAVE I HID IN MY HEART
+%%metre 8. 7. 8. 7. (with refrain)
+M:6/8
+L:1/4
+Q:1/4=100
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B,/ | E/ E/ E/ G/ F/ E/ | B3/2- B A/ | G/ F/ E/ F F/ | G3/2- G/ z/ B,/ | E/ E/ E/ G/ F/ E/ | B3/2- B G/ | F/ F/ e/ d c/ | (B3/2 B) (B/4 A/4) | G/ G/ G/ G/ F/ G/ | A3/2- A A/ | A/ A/ A/ A3/4 c/4 B/ | G3/2- G B/ | e/ e/ e/ d G/ | c/ c/ c/ B E/ | F/ G/ A/ G3/4 A/4 F/ | E3/2- E/ z/ |]
+[V:A] B,/ | B,/ B,/ B,/ E/ E/ E/ | E3/2- E E/ | E/ D/ C/ D D/ | E3/2- E/ z/ B,/ | B,/ B,/ B,/ E/ E/ E/ | E3/2- E E/ | D/ D/ F/ F E/ | (D3/2 A) (G/4 E/4) | E/ E/ E/ E/ E/ E/ | (D/ F/ E/ D) D/ | D/ D/ D/ D3/4 D/4 D/ | (E/ D/ C/ B,) E/ | G/ G/ G/ G D/ | D/ D/ D/ E E/ | E/ E/ F/ E3/4 F/4 D/ | E3/2- E/ z/ |]
+[V:T] G,/ | G,/ G,/ G,/ B,/ A,/ G,/ | G,3/2- G, C/ | B,/ A,/ G,/ B, B,/ | B,3/2- B,/ z/ G,/ | G,/ G,/ G,/ B,/ A,/ G,/ | G,3/2- G, B,/ | B,/ B,/ =A,/ A, A,/ | (B,3/2 D) (E/4 C/4) | B,/ B,/ B,/ B,/ A,/ B,/ | B,3/2 B, B,/ | B,/ B,/ B,/ B,3/4 B,/4 B,/ | B,3/2- B, B,/ | B,/ B,/ B,/ B, B,/ | B,/ B,/ B,/ B, B,/ | C/ C/ C/ B,3/4 B,/4 A,/ | G,3/2- G,/ z/ |]
+[V:B] E,/ | E,/ E,/ E,/ E,/ E,/ E,/ | E,3/2- E, E,/ | E,/ B,,/ C,/ B,, B,,/ | E,3/2- E,/ z/ E,/ | E,/ E,/ E,/ E,/ E,/ E,/ | E,3/2- E, E,/ | F,/ F,/ F,/ F, F,/ | (B,,3/2 B,,) E,/ | E,/ E,/ E,/ E,/ E,/ E,/ | F,3/2 B,, B,,/ | B,,/ B,,/ B,,/ B,,3/4 B,,/4 B,,/ | E,3/2- E, G,/ | E,/ G,/ B,/ F, B,,/ | A,/ A,/ A,/ G, G,/ | A,/ G,/ F,/ B,3/4 B,,/4 B,,/ | E,3/2- E,/ z/ |]

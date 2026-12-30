@@ -1,0 +1,16 @@
+X:1
+T:JESUS, I COME
+%%metre 9.8.9.6.9.9.9.6.
+M:6/4
+L:1/4
+Q:1/4=124
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E3/2 ^D/ E c2 B | A3/2 G/ F E3 | A3/2 G/ A B3 | B3/2 A/ B c3 | E3/2 ^D/ E c2 B | A3/2 G/ F E3 | A3/2 G/ A c2 B | A3- A2 z | A3/2 G/ A d2 F | E3/2 ^D/ E c3 | B3/2 ^A/ B e2 (G/ G/) | B3/2 A/ F E3 | E3/2 ^D/ E c2 B | A3/2 G/ F E3 | A3/2 G/ A c2 B | A3- A2 z |]
+[V:A] C3/2 ^B,/ C E2 E | F3/2 E/ D C3 | C3/2 B,/ C D3 | D3/2 C/ D E3 | C3/2 ^B,/ C E2 E | F3/2 E/ D C3 | C3/2 B,/ C E2 D | C3- C2 z | F3/2 ^E/ F F2 D | C3/2 ^B,/ C E3 | E3/2 E/ E G2 (E/ E/) | ^D3/2 D/ D z2 =D | C3/2 ^B,/ C E2 E | F3/2 E/ D C3 | C3/2 B,/ C E2 D | C3- C2 z |]
+[V:T] A,3/2 A,/ A, A,2 A, | A,3/2 A,/ A, A,3 | A,3/2 E,/ A, G,3 | G,3/2 E,/ G, A,3 | A,3/2 A,/ A, A,2 A, | A,3/2 A,/ A, A,3 | A,3/2 E,/ A, A,2 G, | A,3- A,2 z | A,3/2 B,/ A, A,2 A, | A,3/2 A,/ A, A,3 | G,3/2 ^^F,/ G, B,2 (B,/ B,/) | A,3/2 F,/ A, G,3 | A,3/2 A,/ A, A,2 A, | A,3/2 A,/ A, A,3 | A,3/2 E,/ A, A,2 G, | A,3- A,2 z |]
+[V:B] A,,3/2 A,,/ A,, A,,2 C, | D,3/2 D,/ D, A,,3 | E,3/2 E,/ E, E,3 | E,3/2 E,/ E, A,,3 | A,,3/2 A,,/ A,, A,,2 C, | D,3/2 D,/ D, A,,3 | E,3/2 E,/ E, E,2 E, | A,,3- A,,2 z | D,3/2 D,/ D, D,2 D, | A,,3/2 A,,/ A,, A,,3 | E,3/2 E,/ E, E,2 (E,/ E,/) | B,,3/2 B,,/ B,, E,3 | A,,3/2 A,,/ A,, A,,2 C, | D,3/2 D,/ D, A,,3 | E,3/2 E,/ E, E,2 E, | A,,3- A,,2 z |]

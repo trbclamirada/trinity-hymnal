@@ -1,0 +1,16 @@
+X:1
+T:VATER UNSER
+%%metre 8.8.8.8.8.8
+M:4/4
+L:1/4
+Q:1/4=105
+K:Cm
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | G E F G | E D C G | G F B G | E F G G | B (c/ d/) e d | c =B c c | d c B =A | G ^F G c | B =A B G | G F E G | A (G/ F/) E F | E D C |]
+[V:A] E | D C (C/ D/) E | C =B, C E | E (D/ E/) F E | C C D E | D (E/ F/) G F | (E/ F/) G =E F | F ^F G (G/ F/) | G D D F | F E D (E/ D/) | C D E C | F (E/ D/) C D | C =B, C |]
+[V:T] C | G, G, A, C | G, G, E, C | B, B, B, B, | C C =B, C | B, A, G, (=A,/ =B,/) | C D C =A, | B, C D (E/ D/) | (D/ C/) =A, B, A, | B, C F, E, | E, B, G, C | C =B, (C/ _B,/) A, | G, (G,/ F,/) =E, |]
+[V:B] C, | =B,, C, F, (E,/ F,/) | G, G,, C, C | (G,/ A,/) B, D, E, | A, A,, G,, C, | G, F, E, (F,/ G,/) | A, G, C, F, | B, =A, G, (C,/ D,/) | E, D, G, F, | D, C, B,, (C,/ B,,/) | A,, B,, E, =E, | F, G, (A,/ G,/) F, | G, G,, C, |]

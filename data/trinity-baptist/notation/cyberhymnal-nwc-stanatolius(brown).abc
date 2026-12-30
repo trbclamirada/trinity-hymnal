@@ -1,0 +1,16 @@
+X:1
+T:ST. ANATOLIUS (BROWN)
+%%metre 7.6.7.6.8.8
+M:4/4
+L:1/4
+Q:1/4=115
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B | c B E A | G2 F E | F G A c | B3 B | c B E A | G2 F E | F A G F | E3 e | d c B c | d (c B) B | A G F E | E D E |]
+[V:A] E | E B, C F | E2 D E | C =E F G | F3 E | E B, C F | E2 D E | C F E D | E3 G | ^F F G G | F3/2 E/ D _D | C E F C | B, B, B, |]
+[V:T] G, | A, G, G, C | B,2 B, G, | A, B, C G, | B,3 G, | A, G, G, C | B,2 B, G, | A, C B, A, | G,3 C | =A, A, G, G, | B, =A, B, G, | A, B, C (A,/ G,/) | (F,/ G,/) A, G, |]
+[V:B] E, | E, E, C, A,, | B,,2 B,, C, | A, G, F, E, | D,3 E, | E, E, C, A,, | B,,2 B,, C, | A,, F,, (G,,/ A,,/) B,, | E,3 C, | D, D, E, =E, | F, F, B,, E, | F, G, A, A,, | B,, B,, E, |]

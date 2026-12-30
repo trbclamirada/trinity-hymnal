@@ -1,0 +1,16 @@
+X:1
+T:EMMELAR
+%%metre 8.7.8.7 D
+M:3/2
+L:1/4
+Q:1/4=145
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A B | c3 c d3/2 c/ | c2 A2 A A | c3 G ^F G | A4 A B | c3 c d3/2 c/ | c2 A2 A A | c3 G B3/2 A/ | F4 F F | d3 d e3/2 d/ | d2 c2 F F | F3 F E F | A2 G2 A B | c3 c d3/2 c/ | c2 A2 A A | c3 G B3/2 A/ | F4 |]
+[V:A] F G | F3 F F3/2 F/ | F2 F2 F F | E3 E ^D E | C4 F E | F3 F F3/2 F/ | F2 F2 F F | E3 E F3/2 E/ | C4 F F | F3 F G3/2 F/ | F2 F2 C C | =B,3 B, C D | F2 E2 F E | F3 F F3/2 F/ | F2 F2 F F | E3 E F3/2 E/ | C4 |]
+[V:T] C B, | A,3 A, B,3/2 A,/ | A,2 C2 C C | B,3 B, A, B, | A,4 C B, | A,3 A, B,3/2 A,/ | A,2 C2 C C | C3 C D3/2 C/ | A,4 A, A, | B,3 B, B,3/2 B,/ | A,2 A,2 A, A, | G,3 G, G, =B, | C4 C B, | A,3 A, B,3/2 A,/ | A,2 C2 C C | C3 C D3/2 C/ | A,4 |]
+[V:B] F, F, | F,3 F, F,3/2 F,/ | F,2 F,2 F, F, | C,3 C, C, C, | F,4 F, G, | A,3 F, F,3/2 F,/ | F,2 F,2 F, F, | C,3 C, C,3/2 C,/ | F,4 A, A, | B,3 B, B,3/2 B,/ | A,2 A,2 A, A, | G,3 G, G, =B, | C4 F, G, | A,3 F, F,3/2 F,/ | F,2 F,2 F, F, | C,3 C, C,3/2 C,/ | F,4 |]

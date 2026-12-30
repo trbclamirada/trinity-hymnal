@@ -1,0 +1,15 @@
+X:1
+T:NAME OF JESUS (LORENZ)
+%%metre 8.8.8.7+7.7.7.7
+M:3/4
+L:1/4
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G | c/ B/ A3/2 E/ | G/ ^F/ =F B | d/ c/ B3/2 F/ | A/ G/ G c | e/ d/ c3/2 B/ | B/ A/ A/ A/ B/ c/ | d2 e | d G3/2 z/ | c G A/ G/ | G/ F/ F z | d B c/ B/ | A/ G/ G z | e c d/ c/ | B/ A/ A/ A/ B/ c/ | e2 c | d c |]
+[V:A] E | E/ E/ E3/2 E/ | E/ ^D/ =D F | F/ E/ F3/2 F/ | F/ E/ E E | G/ F/ E3/2 D/ | D/ C/ F/ A/ B/ F/ | ^F/ G/ A F | F F3/2 z/ | E E F/ E/ | E/ D/ D z | F F F/ F/ | F/ E/ E z | G E F/ E/ | D/ C/ F/ A/ B/ A/ | G/ c/ G E | F E |]
+[V:T] G, | G,/ ^G,/ A,3/2 A,/ | B,/ B,/ B, D | B,/ C/ D3/2 C/ | C/ C/ C G, | C/ G,/ G,3/2 ^G,/ | ^G,/ A,/ C z/ A,/ | A,/ B,/ C C | B, B,3/2 z/ | G, C C/ C/ | B,/ B,/ B, z | B, D D/ D/ | C/ C/ C z | C G, G,/ G,/ | ^G,/ A,/ C z/ C/ | C/ C/ C C | B, G, |]
+[V:B] C, | C,/ C,/ C,3/2 C,/ | G,,/ G,,/ G,, G, | G,/ G,/ G,3/2 A,/ | C,/ C,/ C, C, | C,/ C,/ C,3/2 E,/ | F,/ F,/ F, z/ F,/ | D,/ D,/ D, D, | G, G,3/2 z/ | C, C, C,/ C,/ | G,/ G,/ G, z | G, G, G,/ G,/ | C,/ C,/ C, z | C, C, C,/ C,/ | E,/ F,/ F, z/ F,/ | G,/ G,/ G, G, | G, C, |]

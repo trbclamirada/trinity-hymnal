@@ -1,0 +1,16 @@
+X:1
+T:O DASS ICH TAUSEN ZUNGEN
+%%metre 9.8.9.8.8.8
+M:4/4
+L:1/4
+Q:1/4=110
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] z c A c | d c B A | G2 F A | G F G A | B A G2- | G c A c | d c B A | G2 F A | G F G A | B A G2- | G G G G | A c c =B | c3 c | A F d B | A G F2 |]
+[V:A] z F F F | F F (D/ E/) F | (F E) F F | E D C F | F F E2- | E F F F | F F (D/ E/) F | (F E) F F | E D C F | F F E2- | E E D C | F E F D | E3 C | C D F G | F E C2 |]
+[V:T] z A, C C | B, A, B, C | C2 A, C | C A, G, C | D C C2- | C A, C C | B, A, B, C | C2 A, C | C A, G, C | D C C2- | C C =B, G, | C C A, G, | G,3 G, | F, A, B, D | C C A,2 |]
+[V:B] z F, F, A, | B, F, G, F, | C,2 F, F, | C, D, E, F, | B,, F, C,2- | C, F, F, A, | B, F, G, F, | C,2 F, F, | C, D, E, F, | B,, F, C,2- | C, C, G, E, | F, A, F, G, | C,3 E, | F, D, B,, G,, | A,, C, F,,2 |]

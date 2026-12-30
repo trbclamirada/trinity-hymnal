@@ -1,0 +1,16 @@
+X:1
+T:THOUGH YOUR SINS BE AS SCARLET
+%%metre 7. 7. 7. 7. 7. 5. 7. 7. 7. 7.
+M:3/4
+L:1/4
+Q:1/4=95
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E3/4 E/4 | E2 (3 (C/ D/) E/ | F E E3/4 A/4 | G3/4 A/4 G F | E2 E3/4 E/4 | E2 (3 (C/ D/) E/ | F E E3/4 A/4 | G3/4 A/4 G B | A2 (3 E/ F/ E/ | (B2- (3 B/) c/ B/ | A A A/ B/ | c2 C | F2 E3/4 E/4 | E2 (3 (C/ D/) E/ | F E c3/4 c/4 | c2 (3 (A/ B/) c/ | d c B/ A/ | A3/2 G/ A3/4 F/4 | E2 E/ E/ | E3/2 E/ E3/4 E/4 | E2 |]
+[V:A] E3/4 E/4 | E2 (3 (C/ D/) E/ | F E E3/4 A/4 | G3/4 A/4 G F | E2 E3/4 E/4 | E2 (3 (C/ D/) E/ | F E E3/4 A/4 | G3/4 A/4 G B | A2 (3 D/ D/ D/ | (D2- (3 D/) E/ D/ | C C A/ B/ | c2 C | C2 E3/4 E/4 | E2 (3 (C/ D/) E/ | F E E3/4 E/4 | E2 (3 (C/ D/) E/ | F E E/ E/ | F3/2 =E/ F3/4 D/4 | C2 C/ C/ | B,3/2 C/ D3/4 B,/4 | C2 |]
+[V:T] C3/4 C/4 | C2 (3 (A,/- B,/) C/ | D C C3/4 C/4 | B,3/4 C/4 B, D | C2 C3/4 C/4 | C2 (3 (A,/- B,/) C/ | D C C3/4 C/4 | B,3/4 C/4 B, D | C2 (3 G,/ A,/ G,/ | G,2- (3:2:2 G, F,/ | A, A, A,/ B,/ | C2 B, | A,2 D3/4 D/4 | C2 (3 (A,/- B,/) C/ | D C A,3/4 A,/4 | A,2 (3:2:2 A, A,/ | A, A, A,/ A,/ | A,3/2 A,/ A,3/4 A,/4 | A,2 A,/ A,/ | G,3/2 A,/ B,3/4 G,/4 | A,2 |]
+[V:B] A,3/4 A,/4 | A,2 (3 (A,/- A,/) A,/ | A, A, A,,3/4 A,,/4 | E,3/4 E,/4 E, E, | A,2 A,3/4 A,/4 | A,2 (3 (A,/- A,/) A,/ | A, A, A,,3/4 A,,/4 | E,3/4 E,/4 E, E, | A,,2 (3 E,/ E,/ E,/ | (E, (3 E,/ E,/ E,/ (3:2:2 E,) D,/ | A,, A,, A,,/ B,,/ | C,2 C, | F,2 G,3/4 G,/4 | A,2 (3 (A,/- A,/) A,/ | A, A, A,,3/4 A,,/4 | A,,2 (3:2:2 A,, A,,/ | A,, A,, C,/ C,/ | D,3/2 D,/ D,3/4 D,/4 | A,,2 A,,/ A,,/ | E,3/2 E,/ E,3/4 E,/4 | A,,2 |]

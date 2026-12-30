@@ -1,0 +1,16 @@
+X:1
+T:TRUSTING JESUS
+%%metre 7.7.7.7
+M:6/8
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B A/ c B/ | B A/ G3/2 | G E/ G E/ | (D/ G/) B/ A3/2 | B A/ c B/ | A G/ E3/2 | (D/ G/) B/ d B/ | B A/ G3/2 | d B/ d B/ | B A/ A3/2 | B F/ G G/ | A E/ F3/2 | G G/ A A/ | B B/ c3/2 | d e/ (d/ B/) G/ | B A/ G3/2 |]
+[V:A] D C/ E D/ | D C/ B,3/2 | E C/ E C/ | B, D/ D3/2 | D C/ E D/ | E E/ C3/2 | B, D/ G D/ | D C/ B,3/2 | G D/ G D/ | D D/ D3/2 | ^D D/ E E/ | ^C C/ D3/2 | D B,/ D D/ | D =F/ E3/2 | D G/ G G/ | G F/ D3/2 |]
+[V:T] G, G,/ G, G,/ | F, F,/ G,3/2 | G, G,/ G, G,/ | G, G,/ F,3/2 | G, G,/ G, G,/ | G, G,/ G,3/2 | (G,/ D,/) G,/ B, G,/ | F, F,/ G,3/2 | B, G,/ B, G,/ | G, F,/ F,3/2 | F, B,/ B, B,/ | A, A,/ A,3/2 | G, G,/ F, F,/ | G, G,/ G,3/2 | G, G,/ (B,/ D/) B,/ | D C/ B,3/2 |]
+[V:B] G,, G,,/ G,, G,,/ | D, D,/ G,,3/2 | C, C,/ C, C,/ | G,, G,,/ D,3/2 | G,, G,,/ G,, G,,/ | C, C,/ C,3/2 | G,, G,,/ G, G,/ | D, D,/ G,,3/2 | G, G,/ G, G,,/ | D, D,/ D,3/2 | B,, B,,/ E, E,/ | A,, A,,/ (D, C,/) | B,, G,,/ D, D,/ | G, G,,/ C,3/2 | B,, C,/ D, E,/ | D, D,/ G,,3/2 |]

@@ -1,0 +1,16 @@
+X:1
+T:SHEPHERD
+%%metre 8.8.8.8+3.3.8.3.3.8
+M:4/4
+L:1/4
+Q:1/4=132
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E E3/4 F/4 E c | c B B3/2 z/ | E E3/4 F/4 E B | B A A2 | E E3/4 F/4 E c | c B d3/2 z/ | d c3/4 B/4 A E | c3/2 B/ A2 | c E c2 | d F d2 | c c (c/ B/) A/ c/ | B B B2 | c E c2 | d F d2 | c c c/ B/ A/ c/ | B2 A2 |]
+[V:A] C C3/4 D/4 C E | E E E3/2 z/ | D D3/4 D/4 D D | D C C2 | C C3/4 D/4 C E | F F F3/2 z/ | F F3/4 F/4 E E | E3/2 D/ C2 | E C E2 | F D F2 | E E (E/ E/) E/ E/ | E =D E2 | E C E2 | F D F2 | E E E/ E/ E/ E/ | D2 C2 |]
+[V:T] A, A,3/4 A,/4 A, A, | A, G, G,3/2 z/ | G, G,3/4 G,/4 G, E, | E, A, A,2 | A, A,3/4 A,/4 A, A, | A, A, B,3/2 z/ | B, =A,3/4 B,/4 C C | A,3/2 G,/ A,2 | A, A, A,2 | A, A, A,2 | A, A, (A,/ G,/) A,/ A,/ | G, F, G,2 | A, A, A,2 | A, A, A,2 | A, A, A,/ G,/ A,/ A,/ | G,2 E,2 |]
+[V:B] A,, A,,3/4 A,,/4 A,, A,, | E, E, E,3/2 z/ | E, E,3/4 E,/4 E, E, | A,, A,, A,,2 | A,, A,,3/4 A,,/4 A,, A,, | D, D, B,,3/2 z/ | B,, C,3/4 D,/4 E, E, | E,3/2 E,/ A,,2 | A,, A,, A,,2 | D, D, D,2 | A,, A,, (A,,/ B,,/) C,/ A,,/ | E, B,, E,2 | A,, A,, A,,2 | D, D, D,2 | A,, A,, A,,/ B,,/ C,/ A,,/ | E,2 A,,2 |]

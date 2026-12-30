@@ -1,0 +1,16 @@
+X:1
+T:TRANQUILITY
+%%metre 8. 7. 8. 5. D. with refrain
+M:4/4
+L:1/4
+Q:1/4=110
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D3/2 D/ E D | E F F G | D3/2 D/ E D | F G A2 | B3/2 A/ c B | A G G E | D G G F | G4 | A3/2 A/ ^G A | B A A G | F3/2 F/ E c | B A G F | F3/2 F/ G A | B c d B | D G G F | G4 D3/2 D/ E D | E F F G | D3/2 D/ E D | F G A2 | B3/2 A/ c B | A G G E | D G G F | G4 |]
+[V:A] B,3/2 B,/ C B, | C C D D | D3/2 D/ C D | C B, D2 | D3/2 D/ G G | F E E C | D B, D D | D4 | F3/2 F/ ^E F | F F D D | ^D3/2 D/ E E | E E D2 | D3/2 D/ D D | D D D D | B, D C D | D4 B,3/2 B,/ C B, | C C D D | D3/2 D/ C D | C B, D2 | D3/2 D/ G G | F E E C | D B, D D | D4 |]
+[V:T] G,3/2 G,/ G, G, | G, A, A, B, | G,3/2 G,/ G, G, | D, D, F,2 | G,3/2 A,/ G, D | C B, C G, | G, G, B, A, | B,4 | C3/2 C/ B, C | D C C B, | A,3/2 A,/ G, A, | ^G, A, B, A, | A,3/2 A,/ G, F, | G, F, G, G, | G, B, A, C | B,4 G,3/2 G,/ G, G, | G, A, A, B, | G,3/2 G,/ G, G, | D, D, F,2 | G,3/2 A,/ G, D | C B, C G, | G, G, B, A, | B,4 |]
+[V:B] G,,3/2 G,,/ G,, G,, | C, A,, D, G, | B,,3/2 B,,/ C, B,, | A,, G,, D,2 | G,3/2 F,/ E, D, | ^D, E, C, C, | B,, G,, D, D, | G,,4 | D,3/2 D,/ D, D, | D, D, G, G, | B,,3/2 B,,/ C, A,, | B,, C, D,2 | C,3/2 C,/ B,, A,, | G,, A,, B,, G,, | D, D, D, D, | G,4 G,,3/2 G,,/ G,, G,, | C, A,, D, G, | B,,3/2 B,,/ C, B,, | A,, G,, D,2 | G,3/2 F,/ E, D, | ^D, E, C, C, | B,, G,, D, D, | G,,4 |]

@@ -40,6 +40,39 @@
   "confident": true,
   "notes": []
  },
+ "3|SECOND TUNE": {
+  "file": "cceh-000009.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000009",
+  "name": "LASST UNS ERFREUEN",
+  "meter": "8.8.4.4.8.8.4.4+4.4.4",
+  "url": "https://www.ccel.org/cceh/0000/x000009.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 2, line 2: more syllables than notes (8 syllables, 7 notes): “Eternal truth attends thy Word:”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "4|": {
+  "file": "cyberhymnal-nwc-lobedenherrnihr.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-lobedenherrnihr",
+  "name": "Lobe den Herrn, Ihr",
+  "meter": "8.7.8.7 D",
+  "url": "http://hymntime.com/tch/nwc/l/o/b/e/LobeDenHerrnIhr.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Lobe den Herrn, Ihr.",
+   "The book's words did not fit the notes exactly: stanza 3, line 2: fewer syllables than notes (7 syllables, 8 notes): “Lord God, O, hear my calling!”; stanza 5, line 2: fewer syllables than notes (7 syllables, 8 notes): “To God give praise and glory!”; stanza 6, line 2: fewer syllables than notes (7 syllables, 8 notes): “And banish fear and sadness;”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "5|": {
   "file": "cyberhymnal-nwc-alleluia(lowe).abc",
   "source": "cyberhymnal",
@@ -84,6 +117,22 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "11|": {
+  "file": "cyberhymnal-nwc-odassichtausendzungen.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-odassichtausendzungen",
+  "name": "O dass ich tausen Zungen",
+  "meter": "9.8.9.8.8.8",
+  "url": "http://hymntime.com/tch/nwc/o/d/a/s/ODassIchTausendZungen.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls O dass ich tausen Zungen.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "12|": {
@@ -224,6 +273,22 @@
   "confident": true,
   "notes": []
  },
+ "23|": {
+  "file": "cyberhymnal-nwc-waverton.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-waverton",
+  "name": "Waverton",
+  "meter": "6.6.6.6.8.8",
+  "url": "http://hymntime.com/tch/nwc/w/a/v/e/Waverton.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 1: fewer syllables than notes (6 syllables, 7 notes): “O Light that knew no dawn,”; stanza 2, line 1: fewer syllables than notes (6 syllables, 7 notes): “Thy grace, O Father, give,”; stanza 5, line 1: fewer syllables than notes (6 syllables, 7 notes): “Thy grace, O Father, give,”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "24|": {
   "file": "cyberhymnal-nwc-schubert.abc",
   "source": "cyberhymnal",
@@ -284,6 +349,19 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "27|": {
+  "file": "hymnshare-lB6DiCc23F-M.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "lB6DiCc23F-M",
+  "name": "Faithfulness",
+  "meter": "11.10.11.10 with refrain",
+  "url": "https://hymnshare.org/tune/lB6DiCc23F-M/faithfulness",
+  "key": "D major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "28|": {
   "file": "hymnshare-XOkqJloOgrwL.musicxml",
   "source": "hymnshare",
@@ -340,6 +418,35 @@
   "confident": true,
   "notes": []
  },
+ "32|": {
+  "file": "cceh-000025.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000025",
+  "name": "LEONI",
+  "meter": "6.6.8.4",
+  "url": "https://www.ccel.org/cceh/0000/x000025.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 1: more syllables than notes (7 syllables, 6 notes): “The God of Abraham praise,”; stanza 2, line 1: more syllables than notes (7 syllables, 6 notes): “The God of Abraham praise,”; stanza 6, line 5: more syllables than notes (7 syllables, 6 notes): “Hail, Abraham's God and mine!”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "33|": {
+  "file": "hymnshare-BcybFLwOxE_0.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "BcybFLwOxE_0",
+  "name": "Soldau",
+  "meter": "L.M.",
+  "url": "https://hymnshare.org/tune/BcybFLwOxE_0/soldau",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "34|": {
   "file": "hymnshare-H69C_9HvuvbP.musicxml",
   "source": "hymnshare",
@@ -352,6 +459,21 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "35|": {
+  "file": "cceh-000032.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000032",
+  "name": "JOANNA",
+  "meter": "11.11.11.11",
+  "url": "https://www.ccel.org/cceh/0000/x000032.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
  },
  "36|": {
   "file": "hymnshare-u4TCVFzx3VPo.musicxml",
@@ -383,6 +505,51 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "38|": {
+  "file": "cyberhymnal-nwc-sheffield(mather).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-sheffield(mather)",
+  "name": "Sheffield (Mather)",
+  "meter": "CM",
+  "url": "http://hymntime.com/tch/nwc/s/h/e/f/Sheffield(Mather).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "39|": {
+  "file": "cyberhymnal-nwc-abschied.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-abschied",
+  "name": "Abschied",
+  "meter": "LM",
+  "url": "http://hymntime.com/tch/nwc/a/b/s/c/Abschied.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "40|": {
+  "file": "cyberhymnal-nwc-frances.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-frances",
+  "name": "Frances",
+  "meter": "8.8.6.8.8.6",
+  "url": "http://hymntime.com/tch/nwc/f/r/a/n/Frances.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "41|": {
   "file": "hymnshare-uHZgJzsC2SiA.musicxml",
   "source": "hymnshare",
@@ -395,6 +562,21 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "42|": {
+  "file": "cceh-000340.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000340",
+  "name": "EBENEZER",
+  "meter": "8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0003/x000340.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
  },
  "43|": {
   "file": "cyberhymnal-nwc-ardudwy.abc",
@@ -427,6 +609,19 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "45|": {
+  "file": "hymnshare-LUVD8KCPcnwV.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "LUVD8KCPcnwV",
+  "name": "Colwyn Bay",
+  "meter": "8.8.6 D.",
+  "url": "https://hymnshare.org/tune/LUVD8KCPcnwV/colwyn-bay",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "46|": {
   "file": "cyberhymnal-nwc-beloit.abc",
   "source": "cyberhymnal",
@@ -456,6 +651,22 @@
   "confident": true,
   "notes": [
    "The book's words did not fit the notes exactly: stanza 1, line 3: fewer syllables than notes (7 syllables, 8 notes): “Hear my cry, my King, my God,”; stanza 1, line 5: fewer syllables than notes (7 syllables, 8 notes): “With the morning light, O Lord,”; stanza 1, line 7: fewer syllables than notes (7 syllables, 8 notes): “And expectant I will bring”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "48|": {
+  "file": "cyberhymnal-nwc-aylesbury(camp).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-aylesbury(camp)",
+  "name": "Aylesbury",
+  "meter": "CM",
+  "url": "http://hymntime.com/tch/nwc/a/y/l/e/Aylesbury(Camp).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -579,6 +790,21 @@
   "name": "ST. MATTHEW",
   "meter": "8.6.8.6",
   "url": "https://www.ccel.org/cceh/0009/x000978.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "58|": {
+  "file": "cceh-000944.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000944",
+  "name": "CHURCH TRIUMPHANT",
+  "meter": "8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0009/x000944.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
   "confident": true,
@@ -713,6 +939,21 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "68|": {
+  "file": "cyberhymnal-nwc-gairneybridge.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-gairneybridge",
+  "name": "Gairney Bridge",
+  "meter": "8.8.8.8.8.8",
+  "url": "http://hymntime.com/tch/nwc/g/a/i/r/GairneyBridge.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "69|": {
   "file": "openhymnal-259.abc",
   "source": "openhymnal",
@@ -739,6 +980,21 @@
   "confident": true,
   "notes": []
  },
+ "71|": {
+  "file": "cceh-000768.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000768",
+  "name": "PATER OMNIUM",
+  "meter": "8.8.8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0007/x000768.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "72|": {
   "file": "hymnshare-kRZqXmg3sTp4.musicxml",
   "source": "hymnshare",
@@ -762,6 +1018,34 @@
   "name": "BROOKFIELD",
   "meter": "8.8.8.8",
   "url": "https://www.ccel.org/cceh/0008/x000814.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "74|": {
+  "file": "hymnshare-K0HKxlNlD_KN.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "K0HKxlNlD_KN",
+  "name": "Uxbridge",
+  "meter": "L.M.",
+  "url": "https://hymnshare.org/tune/K0HKxlNlD_KN/uxbridge",
+  "key": "E major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "75|": {
+  "file": "cceh-001192.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001192",
+  "name": "LLEF",
+  "meter": "8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0011/x001192.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
   "confident": true,
@@ -813,6 +1097,19 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "77|THIRD TUNE": {
+  "file": "hymnshare-aZkmW4OPFuiE.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "aZkmW4OPFuiE",
+  "name": "Crimond",
+  "meter": "C.M.",
+  "url": "https://hymnshare.org/tune/aZkmW4OPFuiE/crimond",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "77|FOURTH TUNE": {
   "file": "cyberhymnal-nwc-wiltshire.abc",
   "source": "cyberhymnal",
@@ -842,6 +1139,21 @@
   "notes": [
    "Checked against the scanned page: this is the tune printed there.",
    "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (72 syllables, 73 notes in all): “No evil can betide thee.”"
+  ]
+ },
+ "79|": {
+  "file": "cceh-000032.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000032",
+  "name": "JOANNA",
+  "meter": "11.11.11.11",
+  "url": "https://www.ccel.org/cceh/0000/x000032.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
   ]
  },
  "80|": {
@@ -884,6 +1196,53 @@
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": true,
   "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "83|": {
+  "file": "hymnshare-Fp3Wd55inCCl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "Fp3Wd55inCCl",
+  "name": "Kremser",
+  "meter": "12.11.12.11",
+  "url": "https://hymnshare.org/tune/Fp3Wd55inCCl/kremser",
+  "key": "D major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "84|": {
+  "file": "cyberhymnal-nwc-goshen(gawler).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-goshen(gawler)",
+  "name": "Goshen (Gawler)",
+  "meter": "CMD",
+  "url": "http://hymntime.com/tch/nwc/g/o/s/h/Goshen(Gawler).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune: no open source has the book's tune NEWELL (William B. Bradbury, 1816-1868), so this is the tune the Cyber Hymnal uses for “O praise the Lord, for he is good”: Goshen (Gawler) (From Psalms and Hymns, by William Gawler, 1789).",
+   "Unsure: a stanza has 34 syllables but the tune has 53 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 5: too few syllables for the tune (34 syllables, 53 notes in all): “From all their foes secure.”; stanza 2, line 5: too few syllables for the tune (34 syllables, 53 notes in all): “No city found for rest.”; stanza 3, line 5: too few syllables for the tune (34 syllables, 53 notes in all): “He saved them from distress.”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "85|": {
+  "file": "cyberhymnal-nwc-avondale(gabriel).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-avondale(gabriel)",
+  "name": "Avondale (Gabriel)",
+  "meter": "CM",
+  "url": "http://hymntime.com/tch/nwc/a/v/o/n/Avondale(Gabriel).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 4, line 4: fewer syllables than notes (5 syllables, 6 notes): “And revere his Name.”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -971,6 +1330,23 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "92|": {
+  "file": "cyberhymnal-nwc-decius.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-decius",
+  "name": "Decius",
+  "meter": "8.7.8.7.8.8.7",
+  "url": "http://hymntime.com/tch/nwc/d/e/c/i/Decius.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Decius.",
+   "The book's words did not fit the notes exactly: stanza 2, line 2: fewer syllables than notes (7 syllables, 8 notes): “And give thee thanks forever,”; stanza 2, line 4: fewer syllables than notes (7 syllables, 8 notes): “And wise, and changes never;”; stanza 3, line 2: fewer syllables than notes (7 syllables, 8 notes): “Son of the Heav'nly Father,”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "93|": {
   "file": "cceh-000276.abc",
   "source": "cceh",
@@ -984,6 +1360,37 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "94|": {
+  "file": "cceh-001252.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001252",
+  "name": "WAS GOTT TUT",
+  "meter": "8.7.8.7.4.4.8.8",
+  "url": "https://www.ccel.org/cceh/0012/x001252.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
+ "95|": {
+  "file": "cceh-000978.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000978",
+  "name": "ST. MATTHEW",
+  "meter": "8.6.8.6",
+  "url": "https://www.ccel.org/cceh/0009/x000978.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "96|": {
@@ -1009,6 +1416,21 @@
   "name": "ST. NICHOLAS (GREENE)",
   "meter": "8.6.8.6",
   "url": "https://www.ccel.org/cceh/0013/x001353.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "98|": {
+  "file": "cceh-001224.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001224",
+  "name": "CREDITON",
+  "meter": "8.6.8.6",
+  "url": "https://www.ccel.org/cceh/0012/x001224.htm",
   "key": null,
   "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
   "confident": true,
@@ -1155,6 +1577,21 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "109|": {
+  "file": "cyberhymnal-nwc-terrabeata.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-terrabeata",
+  "name": "Terra Beata",
+  "meter": "SMD",
+  "url": "http://hymntime.com/tch/nwc/t/e/r/r/TerraBeata.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "110|": {
   "file": "cyberhymnal-nwc-houghton.abc",
   "source": "cyberhymnal",
@@ -1267,6 +1704,32 @@
   "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
+ },
+ "118|": {
+  "file": "hymnshare-mUrmcxDeHCYl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "mUrmcxDeHCYl",
+  "name": "Meirionydd",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/mUrmcxDeHCYl/meirionydd",
+  "key": "E♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "119|": {
+  "file": "hymnshare-88lS_lIwZ6Ox.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "88lS_lIwZ6Ox",
+  "name": "St. Theodulph",
+  "meter": "7.6.7.6 with refrain",
+  "url": "https://hymnshare.org/tune/88lS_lIwZ6Ox/st-theodulph",
+  "key": "C major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
  },
  "120|": {
   "file": "cceh-000836.abc",
@@ -1503,6 +1966,25 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "139|": {
+  "file": "cyberhymnal-nwc-tranquility(mountain).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-tranquility(mountain)",
+  "name": "Tranquility",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/t/r/a/n/Tranquility(Mountain).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Jesus, I am resting, resting” to Tranquility, which the book calls RESTING; the composer (James Mountain, 1876) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Unsure: a stanza has 83 syllables but the tune has 85 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 12: too few syllables for the tune (83 syllables, 85 notes in all): “Of thy loving heart.”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
  "140|": {
   "file": "cceh-000753.abc",
   "source": "cceh",
@@ -1623,6 +2105,22 @@
   "confident": true,
   "notes": []
  },
+ "148|": {
+  "file": "cyberhymnal-nwc-genevan42.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-genevan42",
+  "name": "Genevan 42",
+  "meter": "8.7.8.7.7.7.8.8",
+  "url": "http://hymntime.com/tch/nwc/g/e/n/e/Genevan42.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Genevan 42.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "149|": {
   "file": "hymnshare-s8RMEFi8U5mt.musicxml",
   "source": "hymnshare",
@@ -1680,6 +2178,19 @@
   "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
+ },
+ "153|": {
+  "file": "openhymnal-53.abc",
+  "source": "openhymnal",
+  "from": null,
+  "id": "53",
+  "name": "Es Ist Ein Ros Entsprungen (Rhythmic)",
+  "meter": "7.6.7.6.6.7.6",
+  "url": "https://openhymnal.org/",
+  "key": null,
+  "license": "Public domain (Open Hymnal Project; terms in the ABC file: public domain.  This score is a part of the Open Hymnal Project, 2010 Revision.)",
+  "confident": true,
+  "notes": []
  },
  "154|": {
   "file": "commontune-dix-77-77-77.abc",
@@ -1760,6 +2271,52 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SB) were split from the chords on each staff; it is a melody with keyboard accompaniment, shown here as the melody over the accompaniment's bass line."
   ]
  },
+ "159|": {
+  "file": "hymnshare-XQ74ApPJMN1a.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "XQ74ApPJMN1a",
+  "name": "In Dulci Jubilo",
+  "meter": "6.6.7.7.7.8.5.5",
+  "url": "https://hymnshare.org/tune/XQ74ApPJMN1a/in-dulci-jubilo",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "160|": {
+  "file": "cyberhymnal-nwc-godrestyemerrygentlemen.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-godrestyemerrygentlemen",
+  "name": "God Rest Ye Merry, Gentlemen",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/g/o/d/r/GodRestYeMerryGentlemen.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal files it under God Rest Ye Merry, Gentlemen, which the book calls GOD REST YOU MERRY; the composer (Traditional English Carol) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "161|": {
+  "file": "hymnshare-0--UFekWDX_-.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "0--UFekWDX_-",
+  "name": "Stille Nacht",
+  "meter": "Irregular",
+  "url": "https://hymnshare.org/tune/0--UFekWDX_-/stille-nacht",
+  "key": "B♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": false,
+  "notes": [
+   "Unsure: a stanza has 39 syllables but the tune has 43 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 6: too few syllables for the tune (39 syllables, 43 notes in all): “Sleep in heavenly peace.”; stanza 2, line 6: too few syllables for the tune (39 syllables, 43 notes in all): “Christ, the Saviour, is born!”; stanza 3, line 6: too few syllables for the tune (40 syllables, 43 notes in all): “Jesus, Lord, at thy birth.”"
+  ]
+ },
  "162|": {
   "file": "cyberhymnal-nwc-stsaviour(baker).abc",
   "source": "cyberhymnal",
@@ -1827,6 +2384,19 @@
   "meter": "11.10.11.10",
   "url": "https://hymnshare.org/tune/P2msL6C1BmLe/morning-star",
   "key": "A♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "168|": {
+  "file": "hymnshare-hdexHz--68Tm.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "hdexHz--68Tm",
+  "name": "Mendelssohn",
+  "meter": "7.7.7.7 D. with refrain",
+  "url": "https://hymnshare.org/tune/hdexHz--68Tm/mendelssohn",
+  "key": "F major",
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
@@ -1907,6 +2477,23 @@
   "confident": true,
   "notes": []
  },
+ "174|": {
+  "file": "cceh-001240.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001240",
+  "name": "UPP, MIN TUNGA",
+  "meter": "8.7.8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0012/x001240.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": false,
+  "notes": [
+   "Unsure: the source gives meter 8.7.8.7.8.7, the book 4. 4. 7. 4. 4. 7. 4. 4. 7.; a different tune of the same name is possible.",
+   "The book's words did not fit the notes exactly: stanza 1, line 7: more syllables than notes (5 syllables, 4 notes): “Victory gaining,”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
  "175|": {
   "file": "hymnshare-xUjadAaebYsJ.musicxml",
   "source": "hymnshare",
@@ -1965,6 +2552,32 @@
   "confident": true,
   "notes": []
  },
+ "179|FIRST TUNE": {
+  "file": "openhymnal-251.abc",
+  "source": "openhymnal",
+  "from": null,
+  "id": "251",
+  "name": "Iste Confessor",
+  "meter": "11.11.11.5",
+  "url": "https://openhymnal.org/",
+  "key": null,
+  "license": "Public domain (Open Hymnal Project; terms in the ABC file: public domain.  This score is a part of the Open Hymnal Project, 2014 Revision.)",
+  "confident": true,
+  "notes": []
+ },
+ "179|SECOND TUNE": {
+  "file": "hymnshare-G6PHTraixxjy.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "G6PHTraixxjy",
+  "name": "Flemming",
+  "meter": "11.11.11.5",
+  "url": "https://hymnshare.org/tune/G6PHTraixxjy/flemming",
+  "key": "A♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "180|": {
   "file": "cyberhymnal-nwc-elmhurst.abc",
   "source": "cyberhymnal",
@@ -2006,6 +2619,21 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "183|": {
+  "file": "cceh-000669.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000669",
+  "name": "ARFON",
+  "meter": "7.7.7.7.7.7",
+  "url": "https://www.ccel.org/cceh/0006/x000669.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "184|": {
   "file": "cceh-000998.abc",
@@ -2141,6 +2769,34 @@
   "confident": true,
   "notes": []
  },
+ "193|": {
+  "file": "hymnshare-mUrmcxDeHCYl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "mUrmcxDeHCYl",
+  "name": "Meirionydd",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/mUrmcxDeHCYl/meirionydd",
+  "key": "E♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "194|": {
+  "file": "cyberhymnal-nwc-ardudwy.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-ardudwy",
+  "name": "Ardudwy",
+  "meter": "8.7.8.7.8.7",
+  "url": "http://hymntime.com/tch/nwc/a/r/d/u/Ardudwy.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "195|": {
   "file": "hymnshare-FBhjtSMnquZm.musicxml",
   "source": "hymnshare",
@@ -2208,6 +2864,23 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "201|": {
+  "file": "cyberhymnal-nwc-victory(palestrina)-201.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-victory(palestrina)",
+  "name": "Victory (Palestrina)",
+  "meter": "8.8.8 alleluias",
+  "url": "http://hymntime.com/tch/nwc/v/i/c/t/o/r/y/Victory(Palestrina).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Victory (Palestrina).",
+   "The page's three opening Alleluias aren't in the words, so their notes, which the source has after the verse, are left out.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "202|": {
   "file": "hymnshare-d2zFl2qguB13.musicxml",
   "source": "hymnshare",
@@ -2237,6 +2910,47 @@
    "Converted from MIDI: the voices were split from two staves, the barlines placed by rhythm (pickup 0 quarters) and accidentals spelled from the key signature; slurs (which notes share a syllable) were guessed from the meter, so the words may sit on the wrong notes."
   ]
  },
+ "204|": {
+  "file": "cceh-000340.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000340",
+  "name": "EBENEZER",
+  "meter": "8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0003/x000340.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
+ "205|": {
+  "file": "hymnshare-gGBkGQx3DmDT.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "gGBkGQx3DmDT",
+  "name": "Llanfair",
+  "meter": "7.7.7.7 with alleluias",
+  "url": "https://hymnshare.org/tune/gGBkGQx3DmDT/llanfair",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "206|": {
+  "file": "hymnshare-EkVoX9wXwWSz.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "EkVoX9wXwWSz",
+  "name": "Christ Arose",
+  "meter": "11.10 with refrain",
+  "url": "https://hymnshare.org/tune/EkVoX9wXwWSz/christ-arose",
+  "key": "C major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "207|": {
   "file": "cyberhymnal-nwc-christlagintodesbanden(walther).abc",
   "source": "cyberhymnal",
@@ -2252,6 +2966,23 @@
    "Checked against the scanned page: this is the tune printed there.",
    "The book's words did not fit the notes exactly: stanza 1, line 6: fewer syllables than notes (8 syllables, 9 notes): “And sing to God right thankfully”; stanza 3, line 6: fewer syllables than notes (8 syllables, 9 notes): “Faith points to it, death passes o'er,”; stanza 4, line 6: fewer syllables than notes (8 syllables, 9 notes): “Eternal sunshine to the heart;”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
+ "208|": {
+  "file": "cyberhymnal-nwc-kirkland.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-kirkland",
+  "name": "Kirkland",
+  "meter": "LMD",
+  "url": "http://hymntime.com/tch/nwc/k/i/r/k/Kirkland.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune of the same name: its melody is not the one on the scanned page, and no open source has that one.",
+   "The book's words did not fit the notes exactly: stanza 1, line 1: fewer syllables than notes (6 syllables, 8 notes): “Jesus, Lord, Redeemer,”; stanza 1, line 2: fewer syllables than notes (5 syllables, 8 notes): “Once for sinners slain,”; stanza 1, line 3: fewer syllables than notes (6 syllables, 8 notes): “Crucified in weakness,”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "209|": {
@@ -2299,6 +3030,22 @@
   "confident": true,
   "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "212|": {
+  "file": "cceh-000009.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000009",
+  "name": "LASST UNS ERFREUEN",
+  "meter": "8.8.4.4.8.8.4.4+4.4.4",
+  "url": "https://www.ccel.org/cceh/0000/x000009.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 2, line 2: more syllables than notes (8 syllables, 7 notes): “Upon the Mount of Olives stand;”; stanza 4, line 2: more syllables than notes (8 syllables, 7 notes): “As ye today have seen him go,”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "213|": {
@@ -2398,6 +3145,54 @@
   "notes": [
    "Checked against the scanned page: this is the tune printed there.",
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "218|THIRD TUNE": {
+  "file": "cceh-000041-218-third-tune.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000041",
+  "name": "DIADEM",
+  "meter": "8.6.8.6+i",
+  "url": "https://www.ccel.org/cceh/0000/x000041.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "The refrain's top voice was set as on the page.",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "219|": {
+  "file": "cceh-000939.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000939",
+  "name": "O QUANTA QUALIA",
+  "meter": "10.10.10.10d",
+  "url": "https://www.ccel.org/cceh/0009/x000939.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 2, line 1: fewer syllables than notes (10 syllables, 11 notes): “Sounding the heav'n of the heav'ns with his Name;”; stanza 4, line 1: fewer syllables than notes (10 syllables, 11 notes): “Give we the glory and praise to the Lamb;”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "220|": {
+  "file": "hymnshare-NVdCfE7OXu6b.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "NVdCfE7OXu6b",
+  "name": "Liebster Jesu Wir Sind Hier",
+  "meter": "7.8.7.8.8.8",
+  "url": "https://hymnshare.org/tune/NVdCfE7OXu6b/liebster-jesu-wir-sind-hier",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Liebster Jesu Wir Sind Hier."
   ]
  },
  "221|": {
@@ -2513,6 +3308,38 @@
    "The book's words did not fit the notes exactly: stanza 2, line 2: more syllables than notes (8 syllables, 7 notes): “Travelling onward in his might;”"
   ]
  },
+ "229|": {
+  "file": "cyberhymnal-nwc-lordofmight.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-lordofmight",
+  "name": "Lord of Might",
+  "meter": "8.7.8.7.8.8.7",
+  "url": "http://hymntime.com/tch/nwc/l/o/r/d/o/LordOfMight.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 3, line 5: more syllables than notes (8 syllables, 7 notes): “He, swiftly marching in his wrath,”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "230|": {
+  "file": "cyberhymnal-nwc-ostend.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-ostend",
+  "name": "Ostend",
+  "meter": "CMD",
+  "url": "http://hymntime.com/tch/nwc/o/s/t/e/Ostend.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 2, line 2: fewer syllables than notes (6 syllables, 7 notes): “The needy's children bless;”; stanza 2, line 7: fewer syllables than notes (8 syllables, 9 notes): “And while the moon endures he shall”; stanza 3, line 2: fewer syllables than notes (6 syllables, 7 notes): “From sea to sea extend;”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "231|": {
   "file": "hymnshare-bMKQKTPPI1jj.musicxml",
   "source": "hymnshare",
@@ -2585,6 +3412,19 @@
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
+ },
+ "236|": {
+  "file": "hymnshare-6jEE7kXxq7gL.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "6jEE7kXxq7gL",
+  "name": "St. Stephen",
+  "meter": "C.M.",
+  "url": "https://hymnshare.org/tune/6jEE7kXxq7gL/st-stephen",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
  },
  "237|": {
   "file": "cceh-000638.abc",
@@ -2792,6 +3632,22 @@
   "confident": true,
   "notes": []
  },
+ "251|": {
+  "file": "cceh-000305.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000305",
+  "name": "GRACE CHURCH",
+  "meter": "8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0003/x000305.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 6, line 2: more syllables than notes (9 syllables, 8 notes): “Help us to know th' Eternal Son;”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "252|": {
   "file": "cyberhymnal-nwc-strotolf.abc",
   "source": "cyberhymnal",
@@ -2836,6 +3692,19 @@
    "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Come, Holy Spirit, come” to Cambridge (Harrison), which the book calls CAMBERWELL; the composer (Ralph Harrison, 1784; arr by S. S. Wesley, 1872) agrees.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
+ },
+ "255|": {
+  "file": "hymnshare-BcybFLwOxE_0.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "BcybFLwOxE_0",
+  "name": "Soldau",
+  "meter": "L.M.",
+  "url": "https://hymnshare.org/tune/BcybFLwOxE_0/soldau",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
  },
  "256|": {
   "file": "cceh-000138.abc",
@@ -3051,6 +3920,22 @@
    "The book's words did not fit the notes exactly: stanza 3, line 3: fewer syllables than notes (6 syllables, 7 notes): “By schisms rent asunder,”"
   ]
  },
+ "271|": {
+  "file": "cyberhymnal-nwc-stcolumba.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-stcolumba",
+  "name": "St. Columba",
+  "meter": "CM",
+  "url": "http://hymntime.com/tch/nwc/s/t/c/o/StColumba.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 3: fewer syllables than notes (8 syllables, 9 notes): “While everlasting love displays”; stanza 1, line 4: fewer syllables than notes (6 syllables, 7 notes): “The choicest of her stores.”; stanza 2, line 3: fewer syllables than notes (8 syllables, 9 notes): “Each of us cry, with thankful tongues,”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "272|": {
   "file": "commontune-glasgow-272.abc",
   "source": "commontune",
@@ -3066,6 +3951,23 @@
    "Checked against the scanned page: this is the tune printed there.",
    "Slurs were added to the source as the page has them, so each syllable is under its note.",
    "Converted from Common Tune's LilyPond."
+  ]
+ },
+ "273|": {
+  "file": "cyberhymnal-nwc-leighton.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-leighton",
+  "name": "Leighton",
+  "meter": "LM",
+  "url": "http://hymntime.com/tch/nwc/l/e/i/g/Leighton.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: a stanza has 32 syllables but the tune has 36 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 4: too few syllables for the tune (32 syllables, 36 notes in all): “From out the world's wide wilderness.”; stanza 2, line 4: too few syllables for the tune (32 syllables, 36 notes in all): “To feed their beauty where they grow.”; stanza 3, line 4: too few syllables for the tune (32 syllables, 36 notes in all): “Till the beloved Master come:”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "274|": {
@@ -3170,6 +4072,24 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "281|": {
+  "file": "cyberhymnal-nwc-sinenomine.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-sinenomine",
+  "name": "Sine Nomine",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/s/i/n/e/SineNomine.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Unsure: a stanza has 38 syllables but the tune has 44 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 5: too few syllables for the tune (38 syllables, 44 notes in all): “Alleluia!”; stanza 2, line 5: too few syllables for the tune (38 syllables, 44 notes in all): “Alleluia!”; stanza 3, line 5: too few syllables for the tune (38 syllables, 44 notes in all): “Alleluia!”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.05): notes, barlines, ties and slurs as written there; the voices (SB) were split from the chords on each staff; it is a melody with keyboard accompaniment, shown here as the melody over the accompaniment's bass line."
+  ]
+ },
  "282|": {
   "file": "cyberhymnal-nwc-stfrances.abc",
   "source": "cyberhymnal",
@@ -3242,6 +4162,19 @@
   "confident": true,
   "notes": []
  },
+ "286|": {
+  "file": "hymnshare-Fp3Wd55inCCl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "Fp3Wd55inCCl",
+  "name": "Kremser",
+  "meter": "12.11.12.11",
+  "url": "https://hymnshare.org/tune/Fp3Wd55inCCl/kremser",
+  "key": "D major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "287|": {
   "file": "cyberhymnal-nwc-goldenchain.abc",
   "source": "cyberhymnal",
@@ -3250,6 +4183,34 @@
   "name": "Golden Chain",
   "meter": "8.7.8.7.8.8.7",
   "url": "http://hymntime.com/tch/nwc/g/o/l/d/GoldenChain.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "288|": {
+  "file": "hymnshare-7IX8fKCYzyTo.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "7IX8fKCYzyTo",
+  "name": "Laudate Dominum",
+  "meter": "10.10.11.11",
+  "url": "https://hymnshare.org/tune/7IX8fKCYzyTo/laudate-dominum",
+  "key": "B♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "289|": {
+  "file": "cyberhymnal-nwc-shortle.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-shortle",
+  "name": "Shortle",
+  "meter": "8.8.6 D repeat",
+  "url": "http://hymntime.com/tch/nwc/s/h/o/r/Shortle.nwc",
   "key": null,
   "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
   "confident": true,
@@ -3354,6 +4315,21 @@
   "confident": true,
   "notes": []
  },
+ "297|": {
+  "file": "cyberhymnal-nwc-holy_rood.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-holy_rood",
+  "name": "Holy Rood",
+  "meter": "SM",
+  "url": "http://hymntime.com/tch/nwc/h/o/l/y/r/Holy Rood.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "298|": {
   "file": "cceh-000992.abc",
   "source": "cceh",
@@ -3456,6 +4432,21 @@
   "notes": [
    "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Open now thy gates of beauty” to Unser Herrscher, which the book calls NEANDER; the composer (Joachim Neander, 1680) agrees.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
+ "306|": {
+  "file": "cyberhymnal-nwc-nyland.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-nyland",
+  "name": "Nyland",
+  "meter": "7.6.7.6 D",
+  "url": "http://hymntime.com/tch/nwc/n/y/l/Nyland.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "307|": {
@@ -3611,6 +4602,21 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "317|": {
+  "file": "cceh-001068.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001068",
+  "name": "DUNFERMLINE",
+  "meter": "8.6.8.6",
+  "url": "https://www.ccel.org/cceh/0010/x001068.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "318|": {
   "file": "cceh-000135.abc",
   "source": "cceh",
@@ -3624,6 +4630,22 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "319|": {
+  "file": "cceh-000633.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000633",
+  "name": "SICILIAN MARINERS'",
+  "meter": "8.7.8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0006/x000633.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 5: fewer syllables than notes (4 syllables, 8 notes): “O refresh us,”; stanza 2, line 5: fewer syllables than notes (4 syllables, 8 notes): “Ever faithful”; stanza 3, line 5: fewer syllables than notes (4 syllables, 8 notes): “May we ever”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
   ]
  },
  "320|": {
@@ -3753,6 +4775,21 @@
   "notes": [
    "The book's words did not fit the notes exactly: stanza 1, line 4: more syllables than notes (7 syllables, 4 notes): “Tribute with the early day:”; stanza 2, line 4: more syllables than notes (7 syllables, 4 notes): “Lifts the burden from the breast;”; stanza 3, line 4: more syllables than notes (7 syllables, 4 notes): “And the tempter's pow'r within,”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "329|": {
+  "file": "cceh-000291.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000291",
+  "name": "INNOCENTS",
+  "meter": "7.7.7.7",
+  "url": "https://www.ccel.org/cceh/0002/x000291.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "330|": {
@@ -3931,6 +4968,37 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "342|": {
+  "file": "cyberhymnal-nwc-stanatolius(brown).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-stanatolius(brown)",
+  "name": "St. Anatolius (Brown)",
+  "meter": "7.6.7.6.8.8",
+  "url": "http://hymntime.com/tch/nwc/s/t/a/n/a/StAnatolius(Brown).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "343|": {
+  "file": "cceh-000553.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000553",
+  "name": "EVENING PRAISE",
+  "meter": "7.7.7.7.4+i",
+  "url": "https://www.ccel.org/cceh/0005/x000553.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "344|": {
   "file": "cyberhymnal-nwc-wynnstay.abc",
   "source": "cyberhymnal",
@@ -3988,6 +5056,21 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "348|": {
+  "file": "hymnshare-ES_tWXhwfPEL.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "ES_tWXhwfPEL",
+  "name": "Old 100th",
+  "meter": "L.M.",
+  "url": "https://hymnshare.org/tune/ES_tWXhwfPEL/old-100th",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there."
+  ]
  },
  "349|": {
   "file": "hymnshare-xFVkHhOUYNw7.musicxml",
@@ -4112,6 +5195,22 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "362|": {
+  "file": "cyberhymnal-nwc-luise.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-luise",
+  "name": "Luise",
+  "meter": "7.8.7.8.7.7",
+  "url": "http://hymntime.com/tch/nwc/l/u/i/Luise.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Luise.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "363|": {
   "file": "hymnshare-LshzvDd59k1A.musicxml",
   "source": "hymnshare",
@@ -4194,6 +5293,21 @@
   "notes": [
    "The book's words did not fit the notes exactly: stanza 3, line 2: fewer syllables than notes (6 syllables, 7 notes): “May we heed thy church's call;”",
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "369|": {
+  "file": "cyberhymnal-nwc-caersalem.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-caersalem",
+  "name": "Caersalem",
+  "meter": "8.7.8.7.4.4.4.7",
+  "url": "http://hymntime.com/tch/nwc/c/a/e/r/Caersalem.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "370|": {
@@ -4281,6 +5395,21 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "376|": {
+  "file": "cceh-001158.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001158",
+  "name": "DENBIGH",
+  "meter": "6.6.4.6.6.6.4",
+  "url": "https://www.ccel.org/cceh/0011/x001158.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "377|": {
   "file": "cceh-000555.abc",
@@ -4403,6 +5532,19 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "385|": {
+  "file": "hymnshare-mUrmcxDeHCYl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "mUrmcxDeHCYl",
+  "name": "Meirionydd",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/mUrmcxDeHCYl/meirionydd",
+  "key": "E♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "386|": {
   "file": "cceh-000815.abc",
   "source": "cceh",
@@ -4521,6 +5663,37 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "393|": {
+  "file": "cyberhymnal-nwc-caersalem.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-caersalem",
+  "name": "Caersalem",
+  "meter": "8.7.8.7.4.4.4.7",
+  "url": "http://hymntime.com/tch/nwc/c/a/e/r/Caersalem.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "394|": {
+  "file": "cyberhymnal-nwc-meinemjesumlassichnicht.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-meinemjesumlassichnicht",
+  "name": "Meinem Jesum lass ich nicht",
+  "meter": "7.8.7.8.7.7",
+  "url": "http://hymntime.com/tch/nwc/m/e/i/n/MeinemJesumLassIchNicht.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune: no open source has the book's tune JESUS NIMMT DIE SÜNDER AN (Erdmann Neumeister, 1718; Harmonized by Esther J. Roskamp, 1960), so this is the tune the Cyber Hymnal uses for “\"Jesus sinners doth receive:\" Word of surest consolation”: Meinem Jesum lass ich nicht (Neuverfertiges Gesanbguch (Darmstadt: 1699)).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "395|": {
   "file": "cyberhymnal-nwc-invitation(maker).abc",
@@ -4667,6 +5840,21 @@
    "The book's words did not fit the notes exactly: stanza 1, line 3: fewer syllables than notes (6 syllables, 7 notes): “When Saul, the church's spoiler,”; stanza 1, line 5: more syllables than notes (8 syllables, 7 notes): “The ravening wolf rushed forward”"
   ]
  },
+ "405|": {
+  "file": "hymnshare-qxd_H-L9N3BL.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "qxd_H-L9N3BL",
+  "name": "Llangloffan",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/qxd_H-L9N3BL/llangloffan",
+  "key": "G minor",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 4, line 1: fewer syllables than notes (6 syllables, 7 notes): “\"And whosoever cometh”"
+  ]
+ },
  "406|": {
   "file": "cceh-000175.abc",
   "source": "cceh",
@@ -4680,6 +5868,53 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "407|": {
+  "file": "cyberhymnal-nwc-avondale(gabriel).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-avondale(gabriel)",
+  "name": "Avondale (Gabriel)",
+  "meter": "CM",
+  "url": "http://hymntime.com/tch/nwc/a/v/o/n/Avondale(Gabriel).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "408|": {
+  "file": "cyberhymnal-nwc-alice.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-alice",
+  "name": "Alice",
+  "meter": "8.7.8.7",
+  "url": "http://hymntime.com/tch/nwc/a/l/i/c/Alice.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 1: fewer syllables than notes (8 syllables, 9 notes): “In thy wrath and hot displeasure,”; stanza 1, line 3: fewer syllables than notes (8 syllables, 9 notes): “Let thy mercy, without measure,”; stanza 1, line 4: fewer syllables than notes (7 syllables, 8 notes): “Help and peace to me afford.”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "409|": {
+  "file": "cyberhymnal-nwc-vaterunser.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-vaterunser",
+  "name": "Vater unser",
+  "meter": "8.8.8.8.8.8",
+  "url": "http://hymntime.com/tch/nwc/v/a/t/v/VaterUnser.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Vater unser.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "410|": {
@@ -4815,6 +6050,34 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "419|": {
+  "file": "hymnshare-mUrmcxDeHCYl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "mUrmcxDeHCYl",
+  "name": "Meirionydd",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/mUrmcxDeHCYl/meirionydd",
+  "key": "E♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
+ "420|": {
+  "file": "cceh-000121.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000121",
+  "name": "BRYN CALFARIA",
+  "meter": "8.7.8.7.4.4.4.7.7",
+  "url": "https://www.ccel.org/cceh/0001/x000121.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
  "421|FIRST TUNE": {
   "file": "hymnshare-p4XC-kSZQU5v.musicxml",
   "source": "hymnshare",
@@ -4904,6 +6167,19 @@
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
+ },
+ "426|": {
+  "file": "hymnshare-k2FRn5f56eL_.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "k2FRn5f56eL_",
+  "name": "Stella",
+  "meter": "8.8.8.8.8.8",
+  "url": "https://hymnshare.org/tune/k2FRn5f56eL_/stella",
+  "key": "E♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
  },
  "427|FIRST TUNE": {
   "file": "cceh-000020.abc",
@@ -5004,6 +6280,37 @@
   "confident": true,
   "notes": []
  },
+ "431|SECOND TUNE": {
+  "file": "cyberhymnal-nwc-woodworth.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-woodworth",
+  "name": "Woodworth",
+  "meter": "LM",
+  "url": "http://hymntime.com/tch/nwc/w/o/o/d/Woodworth.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune: no open source has the book's tune GWYNETH (John Price (Beulah), b. 1857), so this is the tune the Cyber Hymnal uses for “Just as I am, without one plea”: Woodworth (William Batchelder Bradbury, 1849).",
+   "Unsure: the source gives meter LM, the book 8. 8. 8. 6.; a different tune of the same name is possible.",
+   "The book's words did not fit the notes exactly: stanza 1, line 4: fewer syllables than notes (6 syllables, 8 notes): “O Lamb of God, I come.”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "432|": {
+  "file": "hymnshare-vFSvs_8L0Rrc.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "vFSvs_8L0Rrc",
+  "name": "Hyfrydol",
+  "meter": "8.7.8.7 D.",
+  "url": "https://hymnshare.org/tune/vFSvs_8L0Rrc/hyfrydol",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "433|": {
   "file": "cceh-000945.abc",
   "source": "cceh",
@@ -5017,6 +6324,22 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "434|": {
+  "file": "cyberhymnal-nwc-omorningstar.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-omorningstar",
+  "name": "O Morning Star",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/o/m/o/r/OMorningStar.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls O Morning Star.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "436|": {
@@ -5048,6 +6371,21 @@
   "confident": true,
   "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "438|": {
+  "file": "hymnshare-FSXZ3fSZVnis.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "FSXZ3fSZVnis",
+  "name": "Trentham",
+  "meter": "S.M.",
+  "url": "https://hymnshare.org/tune/FSXZ3fSZVnis/trentham",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 2: fewer syllables than notes (5 syllables, 6 notes): “The loveliest and best;”"
   ]
  },
  "439|": {
@@ -5258,6 +6596,21 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "453|": {
+  "file": "cceh-000340.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000340",
+  "name": "EBENEZER",
+  "meter": "8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0003/x000340.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
  "454|": {
   "file": "hymnshare-eNq_7GOAridp.musicxml",
   "source": "hymnshare",
@@ -5313,6 +6666,21 @@
   "confident": true,
   "notes": []
  },
+ "458|": {
+  "file": "cyberhymnal-nwc-idobelieve.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-idobelieve",
+  "name": "I Do Believe",
+  "meter": "CM",
+  "url": "http://hymntime.com/tch/nwc/i/d/o/b/IDoBelieve.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "459|": {
   "file": "hymnshare-T4B2i-aoRzpp.musicxml",
   "source": "hymnshare",
@@ -5357,6 +6725,23 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "461|": {
+  "file": "cyberhymnal-nwc-decius.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-decius",
+  "name": "Decius",
+  "meter": "8.7.8.7.8.8.7",
+  "url": "http://hymntime.com/tch/nwc/d/e/c/i/Decius.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Decius.",
+   "The book's words did not fit the notes exactly: stanza 2, line 3: fewer syllables than notes (8 syllables, 9 notes): “Our works, alas! are all in vain;”; stanza 2, line 4: fewer syllables than notes (7 syllables, 8 notes): “In much the best life faileth:”; stanza 3, line 3: fewer syllables than notes (8 syllables, 9 notes): “On him my soul shall rest, his Word”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "462|": {
   "file": "cyberhymnal-nwc-prysgol.abc",
   "source": "cyberhymnal",
@@ -5385,6 +6770,24 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "465|": {
+  "file": "cyberhymnal-nwc-thoughyoursinsbeasscarlet.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-thoughyoursinsbeasscarlet",
+  "name": "Though Your Sins Be as Scarlet",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/t/h/o/u/ThoughYourSinsBeAsScarlet.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “\"Though your sins be as scarlet” to Though Your Sins Be as Scarlet, which the book calls COMPASSION; the composer (William Howard Doane) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "The book's words did not fit the notes exactly: stanza 1, line 5: fewer syllables than notes (7 syllables, 8 notes): “Though they be red like crimson,”; stanza 3, line 5: fewer syllables than notes (7 syllables, 8 notes): ““Look unto me, ye people,””",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "466|": {
   "file": "cyberhymnal-nwc-eternity(wesley).abc",
@@ -5656,6 +7059,21 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "484|": {
+  "file": "hymnshare-Grja8WZLawCz.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "Grja8WZLawCz",
+  "name": "Mozart",
+  "meter": "7.7.7.7",
+  "url": "https://hymnshare.org/tune/Grja8WZLawCz/mozart",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 1: more syllables than notes (8 syllables, 7 notes): “Fight the good fight With all thy might;”; stanza 2, line 1: more syllables than notes (8 syllables, 7 notes): “Run the straight race Through God's good grace,”; stanza 4, line 1: more syllables than notes (8 syllables, 7 notes): “Faint not, nor fear, His arms are near;”"
+  ]
+ },
  "485|": {
   "file": "cyberhymnal-nwc-nuremberg.abc",
   "source": "cyberhymnal",
@@ -5816,6 +7234,22 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "496|": {
+  "file": "cceh-000394.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000394",
+  "name": "PENTECOST (BOYD)",
+  "meter": "8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0003/x000394.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 2, line 4: fewer syllables than notes (7 syllables, 8 notes): “The Master praises:—what are men?”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "497|": {
   "file": "cceh-000765.abc",
   "source": "cceh",
@@ -5861,6 +7295,34 @@
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
+ },
+ "500|": {
+  "file": "cceh-000218.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000218",
+  "name": "HE LEADETH ME",
+  "meter": "8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0002/x000218.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "501|": {
+  "file": "hymnshare-QxFIZVPpMuyV.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "QxFIZVPpMuyV",
+  "name": "Cwm Rhondda",
+  "meter": "8.7.8.7.8.7.7",
+  "url": "https://hymnshare.org/tune/QxFIZVPpMuyV/cwm-rhondda",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
  },
  "502|": {
   "file": "cceh-000028.abc",
@@ -5952,6 +7414,22 @@
   "confident": true,
   "notes": []
  },
+ "508|": {
+  "file": "cyberhymnal-nwc-rhodes(jordan).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-rhodes(jordan)",
+  "name": "Rhodes (Jordan)",
+  "meter": "SM",
+  "url": "http://hymntime.com/tch/nwc/r/h/o/d/Rhodes(Jordan).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Rhodes (Jordan).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "509|": {
   "file": "cyberhymnal-nwc-rockingham(miller).abc",
   "source": "cyberhymnal",
@@ -5981,6 +7459,38 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "511|": {
+  "file": "cyberhymnal-nwc-oescaviatorum.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-oescaviatorum",
+  "name": "O Esca Viatorum",
+  "meter": "7.7.6.7.7.6",
+  "url": "http://hymntime.com/tch/nwc/o/e/s/c/OEscaViatorum.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls O Esca Viatorum.",
+   "The melody is the same, but the rhythm and the placing of the words differ from the page.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "512|": {
+  "file": "cyberhymnal-nwc-rendezadieu.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-rendezadieu",
+  "name": "Rendez à Dieu",
+  "meter": "9.8.9.8 D",
+  "url": "http://hymntime.com/tch/nwc/r/e/n/d/RendezADieu.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "513|": {
@@ -6361,6 +7871,22 @@
    "The book's words did not fit the notes exactly: stanza 1, line 2: fewer syllables than notes (3 syllables, 4 notes): “Thou gav'st me,”"
   ]
  },
+ "539|": {
+  "file": "cceh-000811.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000811",
+  "name": "BLAENHAFREN",
+  "meter": "8.7.8.7",
+  "url": "https://www.ccel.org/cceh/0008/x000811.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 2, line 1: fewer syllables than notes (7 syllables, 8 notes): “For my Strength, my God, thou art:”; stanza 2, line 3: fewer syllables than notes (7 syllables, 9 notes): “In the sorrow of my heart,”; stanza 3, line 3: fewer syllables than notes (8 syllables, 9 notes): “Harp and voice, in worship blending,”",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "540|": {
   "file": "cceh-000768.abc",
   "source": "cceh",
@@ -6590,6 +8116,37 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "555|": {
+  "file": "cyberhymnal-nwc-rhiw.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-rhiw",
+  "name": "Rhiw",
+  "meter": "SM",
+  "url": "http://hymntime.com/tch/nwc/r/h/i/Rhiw.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "556|": {
+  "file": "cyberhymnal-nwc-sarratt.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-sarratt",
+  "name": "Sarratt (LM)",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/s/a/r/r/Sarratt.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "557|": {
@@ -6843,6 +8400,22 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "574|": {
+  "file": "cyberhymnal-nwc-adelaide.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-adelaide",
+  "name": "Adelaide",
+  "meter": "9.9.9.9",
+  "url": "http://hymntime.com/tch/nwc/a/d/e/l/Adelaide.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Have thine own way, Lord” to Adelaide, which the book calls HOLY DESIRE; the composer (George Coles Stebbins, 1907) agrees.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "575|": {
   "file": "cceh-000754.abc",
   "source": "cceh",
@@ -6906,6 +8479,19 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "579|": {
+  "file": "hymnshare-K2Ndg3pT6wrW.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "K2Ndg3pT6wrW",
+  "name": "Finlandia",
+  "meter": "10.10.10.10.10.10",
+  "url": "https://hymnshare.org/tune/K2Ndg3pT6wrW/finlandia",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "580|": {
   "file": "cyberhymnal-nwc-villedehavre-580.abc",
   "source": "cyberhymnal",
@@ -6964,6 +8550,21 @@
   "confident": true,
   "notes": []
  },
+ "584|": {
+  "file": "cceh-000203.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000203",
+  "name": "NEUMARK",
+  "meter": "9.8.9.8.8.8",
+  "url": "https://www.ccel.org/cceh/0002/x000203.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "585|": {
   "file": "cyberhymnal-nwc-standrew(tansur).abc",
   "source": "cyberhymnal",
@@ -6992,6 +8593,21 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "587|": {
+  "file": "hymnshare-s7sCmgzzU-Co.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "s7sCmgzzU-Co",
+  "name": "Wye Valley",
+  "meter": "11.11.11 D.",
+  "url": "https://hymnshare.org/tune/s7sCmgzzU-Co/wye-valley",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Wye Valley."
   ]
  },
  "588|": {
@@ -7147,6 +8763,21 @@
   "notes": [
    "The book's words did not fit the notes exactly: stanza 4, line 1: more syllables than notes (9 syllables, 8 notes): “But timorous mortals start and shrink”",
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "598|": {
+  "file": "hymnshare-FSXZ3fSZVnis.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "FSXZ3fSZVnis",
+  "name": "Trentham",
+  "meter": "S.M.",
+  "url": "https://hymnshare.org/tune/FSXZ3fSZVnis/trentham",
+  "key": "F major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 3: fewer syllables than notes (7 syllables, 8 notes): “Work never brings weariness,”"
   ]
  },
  "599|": {
@@ -7461,6 +9092,21 @@
   "confident": true,
   "notes": []
  },
+ "620|": {
+  "file": "cyberhymnal-nwc-rhuddlan.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-rhuddlan",
+  "name": "Rhuddlan",
+  "meter": "8.7.8.7.8.7",
+  "url": "http://hymntime.com/tch/nwc/r/h/u/Rhuddlan.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "621|": {
   "file": "hymnshare-k_TcOfzRyBOV.musicxml",
   "source": "hymnshare",
@@ -7593,6 +9239,36 @@
    "The book's words did not fit the notes exactly: stanza 4, line 4: fewer syllables than notes (7 syllables, 8 notes): “Protect them wheresoe'er they go;”"
   ]
  },
+ "630|": {
+  "file": "cceh-001310.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001310",
+  "name": "CAIRNBROOK",
+  "meter": "8.5.8.3",
+  "url": "https://www.ccel.org/cceh/0013/x001310.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "631|": {
+  "file": "cceh-000025.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000025",
+  "name": "LEONI",
+  "meter": "6.6.8.4",
+  "url": "https://www.ccel.org/cceh/0000/x000025.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "632|": {
   "file": "cceh-000261.abc",
   "source": "cceh",
@@ -7621,6 +9297,21 @@
   "confident": true,
   "notes": []
  },
+ "634|": {
+  "file": "hymnshare-MkiEMXEvS9Tl.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "MkiEMXEvS9Tl",
+  "name": "Revive Us Again",
+  "meter": "11.11 with refrain",
+  "url": "https://hymnshare.org/tune/MkiEMXEvS9Tl/revive-us-again",
+  "key": "G major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Revive Us Again."
+  ]
+ },
  "635|": {
   "file": "cyberhymnal-nwc-providence(straub).abc",
   "source": "cyberhymnal",
@@ -7634,6 +9325,53 @@
   "confident": false,
   "notes": [
    "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "636|": {
+  "file": "cyberhymnal-nwc-royaloak.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-royaloak",
+  "name": "Royal Oak",
+  "meter": "7.6.7.6 D",
+  "url": "http://hymntime.com/tch/nwc/r/o/y/a/RoyalOak.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune: no open source has the book's tune ALL THINGS BRIGHT AND BEAUTIFUL (Adapted from a Danish folk song), so this is the tune the Cyber Hymnal uses for “the tune name Royal Oak”: Royal Oak (17th Century English tune, arr. by Martin Shaw).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "637|": {
+  "file": "cyberhymnal-nwc-sommerlied.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-sommerlied",
+  "name": "Sommerlied",
+  "meter": "5.6.6.4",
+  "url": "http://hymntime.com/tch/nwc/s/o/m/m/Sommerlied.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 1, line 3: more syllables than notes (6 syllables, 5 notes): “Who gave the light its birth,”; stanza 4, line 3: more syllables than notes (6 syllables, 5 notes): “Who changing seasons brings,”; stanza 6, line 3: more syllables than notes (6 syllables, 5 notes): “I'll sing with that blest band,”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "638|": {
+  "file": "cyberhymnal-nwc-ernstein.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-ernstein",
+  "name": "Ernstein",
+  "meter": "6.5.6.5",
+  "url": "http://hymntime.com/tch/nwc/e/r/n/s/Ernstein.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -7651,6 +9389,19 @@
   "notes": [
    "The book's words did not fit the notes exactly: stanza 2, line 5: more syllables than notes (8 syllables, 7 notes): “With the poor, and mean, and lowly,”"
   ]
+ },
+ "640|": {
+  "file": "hymnshare-OBw_oAiLwqpB.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "OBw_oAiLwqpB",
+  "name": "Tempus Adest Floridum",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/OBw_oAiLwqpB/tempus-adest-floridum",
+  "key": "A major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
  },
  "641|": {
   "file": "hymnshare-gneUukKSA-21.musicxml",
@@ -7693,6 +9444,23 @@
   "confident": true,
   "notes": [
    "Checked against the scanned page: this is the tune printed there, which the source calls Bradbury."
+  ]
+ },
+ "645|": {
+  "file": "cyberhymnal-nwc-thanksgiving(bassford).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-thanksgiving(bassford)",
+  "name": "Thanksgiving (Bassford)",
+  "meter": "7.7.7.7.7.7 refrain",
+  "url": "http://hymntime.com/tch/nwc/t/h/a/n/Thanksgiving(Bassford).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "The book's words did not fit the notes exactly: stanza 1, line 9: too few syllables for the tune (59 syllables, 61 notes in all): “Father in heav'n, we thank thee!”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "646|": {
@@ -7740,6 +9508,21 @@
   "notes": [
    "Unsure: a stanza has 41 syllables but the tune has 42 notes, so this may be a different tune of the same name.",
    "The book's words did not fit the notes exactly: stanza 1, line 5: too few syllables for the tune (41 syllables, 42 notes in all): “Singing, \"Glory, glory, glory be to God on high.\"”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "649|": {
+  "file": "cyberhymnal-nwc-dedication(mcgranahan).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-dedication(mcgranahan)",
+  "name": "Dedication (McGranahan)",
+  "meter": "6.5.7.5",
+  "url": "http://hymntime.com/tch/nwc/d/e/d/i/Dedication(McGranahan).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -7836,6 +9619,21 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "657|": {
+  "file": "cyberhymnal-nwc-ellon.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-ellon",
+  "name": "Ellon",
+  "meter": "7.6.7.6 D",
+  "url": "http://hymntime.com/tch/nwc/e/l/l/o/Ellon.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "658|": {
   "file": "hymnshare-CaEwPOZWOypd.musicxml",
   "source": "hymnshare",
@@ -7926,6 +9724,23 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "664|": {
+  "file": "cyberhymnal-nwc-jesusisalltheworldtome.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-jesusisalltheworldtome",
+  "name": "Jesus Is All the World to Me",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/j/e/s/u/s/i/s/a/JesusIsAlltheWorldToMe.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Jesus Is All the World to Me” to Jesus Is All the World to Me, which the book calls He's My Friend; the composer (Will Lamartine Thompson) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "665|": {
   "file": "cyberhymnal-nwc-conqueringnowandstilltoconquer.abc",
   "source": "cyberhymnal",
@@ -7973,6 +9788,105 @@
   "notes": [
    "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “To God Be the Glory” to To God Be the Glory, which the book calls Praise the Lord; the composer (William Howard Doane) agrees.",
    "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "668|": {
+  "file": "cyberhymnal-nwc-farandnear(clemm).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-farandnear(clemm)",
+  "name": "Far and Near",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/f/a/r/a/FarAndNear(Clemm).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal files it under FarAndNear(Clemm), which the book calls Clemm; the composer ( James Bowman Overton Clemm) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "669|": {
+  "file": "cyberhymnal-nwc-wonderfullove(watson)-669.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-wonderfullove(watson)",
+  "name": "Wonderful Love (Watson)",
+  "meter": "10.8.10.7.8.10",
+  "url": "http://hymntime.com/tch/nwc/w/o/n/d/e/r/WonderfulLove(Watson).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs were added to the source as the page has them, so each syllable is under its note.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "670|": {
+  "file": "cceh-001059.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001059",
+  "name": "THY GOD REIGNETH*",
+  "meter": "7.4.7.4.7.7.7.4.4",
+  "url": "https://www.ccel.org/cceh/0010/x001059.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "671|": {
+  "file": "cyberhymnal-nwc-thywordhaveihidinmyheart(sellers).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-thywordhaveihidinmyheart(sellers)",
+  "name": "Thy Word Have I Hid in My Heart",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/t/h/y/w/ThyWordHaveIHidInMyHeart(Sellers).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "672|": {
+  "file": "cceh-000426.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000426",
+  "name": "HE LIFTED ME",
+  "meter": "8.8.8.6+8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0004/x000426.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "673|": {
+  "file": "cyberhymnal-nwc-woundedforourtransgressions.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-woundedforourtransgressions",
+  "name": "Wounded for Our Transgressions",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/w/o/u/n/WoundedForOurTransgressions.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "A different tune: no open source has the book's tune He Was Wounded for Our Transgressions (Richard J. Oliver), so this is the tune the Cyber Hymnal uses for “the tune name Wounded for Our Transgressions”: Wounded for Our Transgressions (Lelia Naylor Morris).",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Unsure: a stanza has 78 syllables but the tune has 117 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (78 syllables, 117 notes in all): “And with his stripes we are healed.”",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -8069,6 +9983,23 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "680|": {
+  "file": "cyberhymnal-nwc-anywherewithjesus.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-anywherewithjesus",
+  "name": "Anywhere with Jesus",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/a/n/y/w/AnywhereWithJesus.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Anywhere with Jesus” to Anywhere with Jesus, which the book calls Anywhere; the composer (Daniel Brink Towner, 1887) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "681|": {
   "file": "hymnshare-qAe-d3w7BLbd.musicxml",
   "source": "hymnshare",
@@ -8081,6 +10012,52 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "682|": {
+  "file": "cceh-000441.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000441",
+  "name": "TRUSTING JESUS",
+  "meter": "7.7.7.7",
+  "url": "https://www.ccel.org/cceh/0004/x000441.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "683|": {
+  "file": "hymnshare-Au0i1LflT_WY.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "Au0i1LflT_WY",
+  "name": "Joyful Song",
+  "meter": "12.10.12.10.11.10 with refrain",
+  "url": "https://hymnshare.org/tune/Au0i1LflT_WY/joyful-song",
+  "key": "A♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Joyful Song."
+  ]
+ },
+ "684|": {
+  "file": "cceh-000522.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000522",
+  "name": "SHEPHERD",
+  "meter": "8.8.8.8+3.3.8.3.3.8",
+  "url": "https://www.ccel.org/cceh/0005/x000522.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls SHEPHERD.",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "685|": {
   "file": "cyberhymnal-nwc-tellmethestoryofjesus(crosby).abc",
@@ -8113,6 +10090,72 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "687|": {
+  "file": "cyberhymnal-nwc-heiscomingagain(camp).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-heiscomingagain(camp)",
+  "name": "He Is Coming Again",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/h/e/i/s/c/HeIsComingAgain(Camp).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "688|": {
+  "file": "cyberhymnal-nwc-emmelar.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-emmelar",
+  "name": "Emmelar",
+  "meter": "8.7.8.7 D",
+  "url": "http://hymntime.com/tch/nwc/e/m/m/e/Emmelar.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Yes, For Me He Careth” to Emmelar, which the book calls Richards; the composer (Henry Brinley Richards (1817–1885)) agrees.",
+   "Unsure: a stanza has 60 syllables but the tune has 61 notes, so this may be a different tune of the same name.",
+   "The book's words did not fit the notes exactly: stanza 1, line 8: too few syllables for the tune (60 syllables, 61 notes in all): “From the perils of the way.”; stanza 2, line 8: too few syllables for the tune (60 syllables, 61 notes in all): “Here and through eternity.”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "689|": {
+  "file": "cyberhymnal-nwc-oneday.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-oneday",
+  "name": "One Day",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/o/n/e/d/OneDay.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "690|": {
+  "file": "cyberhymnal-nwc-jesuspaiditall(hall).abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-jesuspaiditall(hall)",
+  "name": "Jesus Paid It All",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/j/e/s/u/s/p/JesusPaidItAll(Hall).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "691|": {
   "file": "hymnshare-ud2f1Q_AWsdA.musicxml",
   "source": "hymnshare",
@@ -8126,6 +10169,22 @@
   "confident": true,
   "notes": [
    "Checked against the scanned page: this is the tune printed there, which the source calls Ellesdie."
+  ]
+ },
+ "692|": {
+  "file": "cyberhymnal-nwc-is_it_the_crowning_day.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-is_it_the_crowning_day",
+  "name": "Is It the Crowning Day?",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/i/s/i/Is It the Crowning Day.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "693|": {
@@ -8158,6 +10217,39 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "695|": {
+  "file": "cyberhymnal-nwc-thekingsbusiness.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-thekingsbusiness",
+  "name": "The King’s Business",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/k/i/n/g/s/TheKingsBusiness.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "696|": {
+  "file": "cyberhymnal-nwc-godwilltakecareofyou.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-godwilltakecareofyou",
+  "name": "God Will Take Care of You",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/g/o/d/w/GodWillTakeCareOfYou.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “God Will Take Care of You” to God Will Take Care of You, which the book calls God Will Take Care; the composer (Walter Stillman Martin) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "697|": {
   "file": "cceh-000188.abc",
   "source": "cceh",
@@ -8175,6 +10267,37 @@
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "698|": {
+  "file": "cceh-000933.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000933",
+  "name": "ONLY A SINNER",
+  "meter": "10.10.9.9+8.8.11.8",
+  "url": "https://www.ccel.org/cceh/0009/x000933.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "699|": {
+  "file": "cyberhymnal-nwc-tis_so_sweet_to_trust_in_jesus.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-tis_so_sweet_to_trust_in_jesus",
+  "name": "’Tis So Sweet to Trust in Jesus",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/t/i/s/s/Tis So Sweet to Trust in Jesus.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "700|": {
   "file": "hymnshare-B439zL9toLXa.musicxml",
   "source": "hymnshare",
@@ -8188,6 +10311,56 @@
   "confident": true,
   "notes": []
  },
+ "701|": {
+  "file": "cceh-000757.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000757",
+  "name": "PEACE, BE STILL",
+  "meter": "",
+  "url": "https://www.ccel.org/cceh/0007/x000757.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "702|": {
+  "file": "cyberhymnal-nwc-wonderfulgraceofjesus-702.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-wonderfulgraceofjesus",
+  "name": "Wonderful Grace of Jesus",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/w/o/n/d/e/r/WonderfulGraceOfJesus.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Three bars of the refrain were set as on the page, and a slur in the verse that the page doesn't have was taken out.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "703|": {
+  "file": "cyberhymnal-nwc-everydaywilliblessthee.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-everydaywilliblessthee",
+  "name": "Every Day Will I Bless Thee",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/e/v/e/r/y/EveryDayWillIBlessThee.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Every Day Will I Bless Thee” to Every Day Will I Bless Thee, which the book calls Every Day; the composer (James McGranahan, 1883) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "704|": {
   "file": "hymnshare-eNLRtCFYNsIa.musicxml",
   "source": "hymnshare",
@@ -8200,6 +10373,22 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "705|": {
+  "file": "cyberhymnal-nwc-gracegreaterthanoursin.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-gracegreaterthanoursin",
+  "name": "Grace Greater Than Our Sin",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/g/r/a/c/GraceGreaterThanOurSin.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls Grace Greater Than Our Sin.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "706|": {
   "file": "cceh-000706.abc",
@@ -8230,6 +10419,38 @@
   "confident": true,
   "notes": []
  },
+ "708|": {
+  "file": "cyberhymnal-nwc-whittle.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-whittle",
+  "name": "Whittle",
+  "meter": "10.10.10.D",
+  "url": "http://hymntime.com/tch/nwc/w/h/i/t/Whittle.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Moment by Moment” to Whittle, which the book calls Moment by Moment; the composer (May Whittle Moody, 1893) agrees.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "709|": {
+  "file": "cyberhymnal-nwc-iwillsingthewondrousstory.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-iwillsingthewondrousstory",
+  "name": "I Will Sing the Wondrous Story",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/i/w/i/l/IWillSingTheWondrousStory.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "710|": {
   "file": "cceh-000379.abc",
   "source": "cceh",
@@ -8243,6 +10464,21 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "711|": {
+  "file": "cceh-000678.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000678",
+  "name": "NAME OF JESUS (LORENZ)",
+  "meter": "8.8.8.7+7.7.7.7",
+  "url": "https://www.ccel.org/cceh/0006/x000678.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "712|": {
@@ -8294,6 +10530,22 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "715|": {
+  "file": "cyberhymnal-nwc-jesusicome.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-jesusicome",
+  "name": "Jesus, I Come",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/j/e/s/u/s/i/c/JesusICome.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "716|": {
   "file": "hymnshare-nOxFF1fdhWdJ.musicxml",
   "source": "hymnshare",
@@ -8306,6 +10558,85 @@
   "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
   "confident": true,
   "notes": []
+ },
+ "717|": {
+  "file": "cceh-000899.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000899",
+  "name": "MY ANCHOR HOLDS",
+  "meter": "7.7.7.7.7.7+7.7.7.7.8",
+  "url": "https://www.ccel.org/cceh/0008/x000899.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "718|": {
+  "file": "cyberhymnal-nwc-leaningontheeverlastingarms.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-leaningontheeverlastingarms",
+  "name": "Leaning on the Everlasting Arms",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/l/e/a/n/LeaningOnTheEverlastingArms.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "719|": {
+  "file": "cyberhymnal-nwc-ashelterinthetimeofstorm.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-ashelterinthetimeofstorm",
+  "name": "A Shelter in the Time of Storm",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/s/h/e/l/AShelterInTheTimeOfStorm.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "720|": {
+  "file": "cyberhymnal-nwc-achildoftheking.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-achildoftheking",
+  "name": "A Child of the King",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/c/h/i/l/d/AChildOfTheKing.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there, which the source calls A Child of the King.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "721|": {
+  "file": "cyberhymnal-nwc-nor_silver_nor_gold.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-nor_silver_nor_gold",
+  "name": "Nor Silver Nor Gold",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/n/o/r/s/Nor Silver Nor Gold.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
  },
  "722|": {
   "file": "hymnshare-585cN8WFZwIi.musicxml",
@@ -8351,6 +10682,55 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "725|": {
+  "file": "cyberhymnal-nwc-his_eye_is_on_the_sparrow-725.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-his_eye_is_on_the_sparrow",
+  "name": "His Eye Is on the Sparrow",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/h/i/s/e/His Eye Is on the Sparrow.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "The source goes on to a chorus that the book doesn't have; it is left out.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "726|": {
+  "file": "cceh-001154.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "001154",
+  "name": "SAVED BY GRACE*",
+  "meter": "8.8.8.8",
+  "url": "https://www.ccel.org/cceh/0011/x001154.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "727|": {
+  "file": "cyberhymnal-nwc-whentherolliscalledupyonder.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-whentherolliscalledupyonder",
+  "name": "When the Roll Is Called Up Yonder",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/w/h/e/n/r/WhenTheRollIsCalledUpYonder.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “When the Roll Is Called Up Yonder” to When the Roll Is Called Up Yonder, which the book calls When the Roll Is Called; the composer (James Milton Black) agrees.",
+   "Unsure: the source gives no meter, so the match could not be checked by meter.",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
  "728|": {
   "file": "cceh-000675.abc",
   "source": "cceh",
@@ -8364,6 +10744,40 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.70): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "729|": {
+  "file": "cyberhymnal-nwc-homeofthesoul(gates)-729.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-homeofthesoul(gates)",
+  "name": "Home of the Soul",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/h/o/m/e/HomeOfTheSoul(Gates).nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Checked against the scanned page: this is the tune printed there.",
+   "Slurs that only some verses need were taken out, so that verse 1 has a note for each syllable.",
+   "The book's words did not fit the notes exactly: stanza 2, line 4: fewer syllables than notes (8 syllables, 9 notes): “Between the fair city and me,”; stanza 2, line 5: fewer syllables than notes (8 syllables, 9 notes): “Between the fair city and me;”; stanza 2, line 7: fewer syllables than notes (8 syllables, 9 notes): “Between the fair city and me.”",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "730|": {
+  "file": "cyberhymnal-nwc-no_night_there.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-no_night_there",
+  "name": "No Night There",
+  "meter": "",
+  "url": "http://hymntime.com/tch/nwc/n/o/n/No Night There.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": false,
+  "notes": [
+   "Unsure: matched by tune name only (the source gives no meter).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "731|": {
@@ -8396,6 +10810,21 @@
   "confident": false,
   "notes": [
    "A different tune: no open source has the book's tune EMS (Companion Tunes to Gadsby's Hymnbook (1927)), so this is the tune the Cyber Hymnal uses for “Jehovah, my God, on Thy help I depend”: Paulina (Arranged from Gaetano Donizetti (1797-1848)).",
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "742|": {
+  "file": "cyberhymnal-nwc-dedekam.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-dedekam",
+  "name": "Dedekam",
+  "meter": "CMD",
+  "url": "http://hymntime.com/tch/nwc/d/e/d/e/Dedekam.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
@@ -8459,6 +10888,21 @@
   "confident": true,
   "notes": [
    "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
+  ]
+ },
+ "760|FIRST TUNE": {
+  "file": "cyberhymnal-nwc-repentance.abc",
+  "source": "cyberhymnal",
+  "from": "nwc",
+  "id": "nwc-repentance",
+  "name": "Repentance",
+  "meter": "LM",
+  "url": "http://hymntime.com/tch/nwc/r/e/p/e/Repentance.nwc",
+  "key": null,
+  "license": "Public domain to the best of the Cyber Hymnal's knowledge; credit the Cyber Hymnal™ and link hymntime.com",
+  "confident": true,
+  "notes": [
+   "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
  "760|SECOND TUNE": {

@@ -1,0 +1,16 @@
+X:1
+T:SAVED BY GRACE*
+%%metre 8.8.8.8
+M:3/4
+L:1/4
+Q:1/4=95
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A/ A/ B/ | A3/2 G/ C/ G/ | F3/2 F/ E/ F/ | B3/2 A/ G3/4 D/4 | G3/2 A/ A/ B/ | A3/2 G/ C/ G/ | F3/2 A/ G/ A/ | c/ B/ A3/2 G/ | F3/2 A/ A/ c/ | c3/2 d/ A/ c/ | c3/2 c/ c/ B/ | B/ c/ e3/2 d/ | c3/2 A/ A/ c/ | c3/2 d/ A/ c/ | c3/2 c/ c/ F/ | F/ B/ A3/2 G/ | F3/2 |]
+[V:A] F/ F/ F/ | F3/2 E/ C/ C/ | C3/2 C/ C/ C/ | F3/2 F/ F3/4 =B,/4 | C3/2 F/ F/ F/ | F3/2 E/ C/ C/ | C3/2 F/ E/ _E/ | D/ F/ F3/2 E/ | C3/2 F/ F/ A/ | A3/2 A/ F/ A/ | B3/2 A/ A/ G/ | G/ A/ B3/2 B/ | A3/2 F/ F/ A/ | A3/2 A/ F/ F/ | E3/2 E/ _E/ E/ | D/ D/ (C/ F/ E/) C/ | C3/2 |]
+[V:T] C/ C/ D/ | C3/2 B,/ B,/ B,/ | A,3/2 A,/ B,/ A,/ | D3/2 C/ =B,3/4 B,/4 | B,3/2 C/ C/ D/ | C3/2 B,/ B,/ B,/ | A,3/2 C/ B,/ C/ | D/ _D/ C3/2 B,/ | A,3/2 C/ C/ F/ | F3/2 F/ C/ F/ | E3/2 C/ C/ C/ | C/ C/ C3/2 E/ | F3/2 C/ C/ F/ | F3/2 F/ C/ A,/ | B,3/2 B,/ A,/ C/ | B,/ F,/ (F,/ A,/ C/) B,/ | A,3/2 |]
+[V:B] F,/ F,/ F,/ | F,3/2 C,/ E,/ C,/ | F,3/2 F,/ G,/ F,/ | B,,3/2 F,/ G,3/4 F,/4 | E,3/2 F,/ F,/ F,/ | F,3/2 C,/ E,/ C,/ | F,3/2 F,/ C,/ F,/ | B,,/ B,,/ C,3/2 C,/ | F,,3/2 F,/ F,/ F,/ | F,/ C,/ F,/ F,/ F,/ F,/ | G,/ C,/ G,/ F,/ C,/ C,/ | C,/ C,/ C,3/2 C,/ | F,3/2 F,/ F,/ F,/ | F,/ C,/ F,/ F,/ F,/ F,/ | G,/ C,/ G,/ G,/ F,/ A,,/ | B,,/ B,,/ C,3/2 C,/ | F,3/2 |]

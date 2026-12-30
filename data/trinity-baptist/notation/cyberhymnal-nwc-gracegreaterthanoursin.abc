@@ -1,0 +1,15 @@
+X:1
+T:GRACE GREATER THAN OUR SIN
+%%metre 9.9.9.9. (with refrain)
+M:3/4
+L:1/4
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G3/2 F/ G | A G A | B2 A | G3 | F F G | A2 F | G G A | B3 | G3/2 F/ G | A G A | B2 A | G3 | A3/2 A/ B | c B A | G2 F | G3 || B3 | G3 | c3 | B3 | A3/2 A/ A | A B A | G2 c | B3 | B3 | G3 | c3 | B3 | A3/2 A/ B | c B A | G2 F | G3 |]
+[V:A] D3/2 D/ D | F E D | D2 D | D3 | D D D | F2 D | D D D | G3 | D3/2 D/ D | F E D | D2 F | E3 | E3/2 E/ ^G | A ^G E | D2 D | D3 || G3 | D3 | G3 | G3 | F3/2 F/ F | F F D | D2 G | G3 | G3 | D3 | G3 | G3 | E3/2 E/ ^G | A ^G E | D2 D | D3 |]
+[V:T] B,3/2 A,/ B, | C B, A, | G,2 C | B,3 | A, A, B, | C2 A, | B, B, C | D3 | B,3/2 A,/ B, | C B, A, | G,2 C | B,3 | C3/2 C/ D | E D C | B,2 A, | B,3 || D3 | B,3 | E3 | D3 | C3/2 C/ C | C D C | B,2 E | D3 | D3 | B,3 | E3 | D3 | C3/2 C/ D | E D C | B,2 A, | B,3 |]
+[V:B] G,3/2 G,/ G, | D, E, F, | G,2 D, | G,3 | D, D, D, | D,2 D, | G, G, G, | G,3 | G,3/2 G,/ G, | D, E, F, | G,2 D, | E,3 | C,3/2 C,/ B,, | A,, B,, C, | D,2 D, | G,3 || G,3 | G,3 | G,3 | G,3 | D,3/2 D,/ D, | D, D, D, | G,2 G, | G,3 | G,3 | G,3 | G,3 | G,3 | C,3/2 C,/ B,, | A,, B,, C, | D,2 D, | G,3 |]

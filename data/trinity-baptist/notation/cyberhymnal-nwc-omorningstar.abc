@@ -1,0 +1,16 @@
+X:1
+T:O MORNING STAR
+%%metre 8. 8. 7. 8. 8. 7. 4. 4. 4. 4. 8.
+M:4/4
+L:1/4
+Q:1/4=103
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D | A F D A | B B A A | B c d c | B B A F | B A G F | E2 D D | A F D A | B B A A | B c d c | B B A F | B A G F | E2 D2 | A2 F2 | A2 F2 | F F E E | F F E F | G F E2 D2 d c | B A G F | E2 D4 |]
+[V:A] A, | A, A, B, C | F E E F | G G F (E/ A/) | A ^G E D | D D (D/ C/) D | (D C) A, A, | A, A, B, C | F E E F | G G F (E/ A/) | A ^G E D | D D (D/ C/) D | (D C) A,2 | E2 D2 | E2 D2 | D D C C | D D C ^D | E (D/ C/) B, C A,2 F (F/ E/) | (D/ E/) F (E/ E/) (E/ D/) | (D C) A,4 |]
+[V:T] F, | E, D, (F,/ ^G,/) A, | A, ^G, C D | D E (A,/ B,/) C | (F,/ F/) (E/ D/) C A, | G, A, (B,/ G,/) A, | (A,3/2 G,/) F, F, | E, (D,/ E,/) (F,/ ^G,/) A, | A, ^G, C D | C E (A,/ B,/) C | (F,/ F/) (E/ D/) C A, | G, A, (B,/ G,/) A, | (A,3/2 G,/) F,2 | A,2 A,2 | C2 A,2 | A, A, (A,/ B,/) (A,/ G,/) | A, A, A, A, | (B,/ C/) D D (A,/ G,/) F,2 (F,/ ^G,/) ^A, | B, C (D/ E/) A, | B, (A,/ G,/) F,4 |]
+[V:B] D, | C, D, B,, (F,/ E,/) | D, E, A,, D, | G, (F,/ E,/) (F,/ ^G,/) A, | D, E, A,, D, | G, F, E, D, | A,,2 D, D, | C, (D,/ E,/) B,, F,/ E,/ | D, E, A,, D, | G, (F,/ E,/) (F,/ ^G,/) A, | D, E, A,, D, | G, F, E, D, | A,,2 D,2 | C,2 D,2 | A,,2 D,2 | (D,/ E,/) (F,/ G,/) (A,/ B,/) (A,/ G,/) | (F,/ E,/) (F,/ D,/) (A,,/ A,/) (G,/ F,/) | E, (B,/ A,/) G, (A,/ G,/) D,2 B,, F,, | G,, A,, (B,,/ C,/) D, | G,, A,, D,,4 |]

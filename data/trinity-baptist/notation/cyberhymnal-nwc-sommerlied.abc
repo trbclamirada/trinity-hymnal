@@ -1,0 +1,16 @@
+X:1
+T:SOMMERLIED
+%%metre 5.6.6.4
+M:4/4
+L:1/4
+Q:1/4=115
+K:G
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B G F G | z3 E | c A F G | F3 z | G A B d | c2 B2 | A2 E F | G4 |]
+[V:A] D D D D | (E3 z | C) E D ^C | D2 z D | D F G =F | E2 D2 | ^C2 C =C | B,4 |]
+[V:T] G, B, C G, | G,2 ^G,2 | A, C A, A, | A,2 F,2 | G, D D G, | G,4 | G,2 A, A, | G,4 |]
+[V:B] G,, G,, A,, B,, | C,2 B,,2 | A,, A,, D, E, | D,2 C,2 | B,, D, G, B,, | C,2 D,2 | E,2 A,, D, | G,,4 |]

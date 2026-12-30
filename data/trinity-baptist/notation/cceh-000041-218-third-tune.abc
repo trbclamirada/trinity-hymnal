@@ -1,0 +1,14 @@
+X:1
+T:DIADEM
+M:3/4
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F | B2 c | (d3/4 e/4 f) B | (c B) A | B2 (A/ G/) | F3/2 F/ G/ G/ | (F B) B | (G e) e | d2 c | B2 (B/ c/) | d2 d | (d c) B | (c B) A | (B3/4 c/4 d) f | (e3/2 d/ c/ e/ | d3/2 c/ B/ d/ | c3/2 B/ A/ c/ | B) B z | e e z | c c z | d d f | (B3/4 c/4 d) e | d2 c | B2 |]
+[V:A] D | F2 F | F2 (F/ _A/) | (G F) F | F2 F | F3/2 D/ E/ E/ | D2 F | (E G) G | F2 E | D2 F | F2 F | F2 (F/ _A/) | G F F | F2 F | G G/- (G/ c/ e/ | F) F/- (F/ B/ d/ | F) F/- (F/ A/ c/ | F) F (E/ D/) | G3/2 F/ (E/ D/) | F3 | F F F | F2 G | B2 (A/ F/) | F2 |]
+[V:T] B, | (D B,) A, | (B,3/4 C/4 D) D | (E D) C | D2 (C/ B,/) | B,3/2 B,/ B,/ B,/ | B,2 B, | B,2 B, | B,2 A, | B,2 (B,/ A,/) | B,2 B, | (B, C) D | E D C | (D3/4 E/4 F) B, | C3/2 (B,/ A,/ C/ | B,3/2 E/ D/ B,/ | A,3/2 D/ C/ E/ | D D/-) D/ G,/ F,/ | C C/- C/ C,/ B,,/ | (A,3/2 B,/ C/ A,/) | B, B, D | D3/4 C/4 B,/- B,/ B, | (B,/ D/ F) E | D2 |]
+[V:B] B,, | (B,, D,) F, | B,2 B, | (E, F,) F, | B,,2 B,, | B,,3/2 B,,/ B,,/ B,,/ | B,,2 D, | E,2 C, | F,2 F, | B,,2 (D,/ F,/) | B,2 B, | (B, A,) B, | E, F, F, | B,,2 B,, | E, E,/- (E,/ A,/ C/ | B,,) B,,/- (B,,/ D/ B,/ | F,) F,/- (F,/ C/ E/ | B,3/2 _A,/ G,/ F,/ | E,3/2 D,/ C,/ B,,/ | F,3/2 G,/ A,/ F,/) | B, B, D | D3/4 C/4 B,/- B,/ E,/ E,/ | F,2 F, | B,,2 |]

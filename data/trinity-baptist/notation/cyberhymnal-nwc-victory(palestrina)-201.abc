@@ -1,0 +1,14 @@
+X:1
+T:VICTORY (PALESTRINA)
+M:3/4
+L:1/4
+K:D
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A A A | B2 A | (A G) F | A3 | F F F | F2 F | (F E) D | E3 | A A A | B2 A | (A G) F | A3 | z A d | c3 | d3 |]
+[V:A] F F F | G2 F | (F B,) D | E3 | D D D | D2 C | (D B,) B, | C3 | C F F | G2 F | (F B,) D | E3 | z D F | E3 | F3 |]
+[V:T] D D D | D2 D | (C E) D | C3 | A, A, A, | B,2 A, | (A, G,) F, | A,3 | A, D D | D2 D | (C E) D | C3 | z D A, | A,3 | A,3 |]
+[V:B] D, D, D, | G,2 D, | (F, E,) B, | A,3 | D, D, D, | B,,2 F, | (D, E,) B,, | A,,3 | F, D, D, | G,2 D, | (F, E,) B, | A,3 | z F, D, | A,,3 | F,3 |]

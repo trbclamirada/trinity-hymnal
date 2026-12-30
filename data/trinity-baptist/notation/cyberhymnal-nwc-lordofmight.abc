@@ -1,0 +1,16 @@
+X:1
+T:LORD OF MIGHT
+%%metre 8.7.8.7.8.8.7
+M:4/4
+L:1/4
+Q:1/4=110
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | A (G/ F/) E A | c3/2 z/ A B | c c d c | B2 A E | A (G/ F/) E A | c3/2 z/ B B | e B A G | F2 E A | G3/2 F/ E A | G3/2 F/ E E | A A B B | c3/2 d/ e A | d3/2 d/ c A | B2 A |]
+[V:A] C | E D C (C/ =D/) | (E/ A/) z/ B/ A G | A A A A | A G A C | (C/ F/) (E/ D/) C (D/ =D/) | E z/ B/ G (G/ A/) | B (G/ F/) E E | E =D E E | D3/2 D/ D C | D3/2 D/ D D | C A A G | A3/2 A/ A E | A3/2 A/ A A | A G A |]
+[V:T] A, | C (B,/ G,/) A, A, | A, D C E | E E D C | D (E/ D/) C (C/ B,/) | A, B, C A, | A, (C/ =D/) E B, | B, B, C C | (F,/ G,/) A, G, C | B,3/2 z/ G, A, | B,3/2 z/ G, G, | A, C E E | E3/2 F/ C C | D D E C | (D/ B,/) (E/ D/) C |]
+[V:B] A,, | A,, B,, C, F, | E, E, A,, E, | A, _G, F, E, | D, E, A,, (A,/ G,/) | F, G, A, F, | E, E, E, (E,/ F,/) | G, (E,/ =D,/) C, A,, | B,,2 E, E, | E, z/ A,/ E, E, | E, z/ A,/ E, E, | F, F, E, E, | A,3/2 A,/ A, _G, | F, _F, E, E, | E,2 A,, |]

@@ -1,0 +1,15 @@
+X:1
+T:EBENEZER
+%%metre 8.7.8.7
+M:4/4
+L:1/4
+K:Fm
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F (3 (F/ G/ A/) G F | G (3 (G/ A/ B/) (A3/4 G/4) F | c (3 (B/ c/ d/) (c3/4 B/4) A | (B3/4 A/4) G F2 | F (3 (F/ G/ A/) G F | G (3 (G/ A/ B/) (A3/4 G/4) F | c (3 (B/ c/ d/) (c3/4 B/4) A | (B3/4 A/4) G F2 | c (3 (A/ B/ c/) B B | A (3 (F/ G/ A/) G G | F (3 (F/ G/ A/) B B | A (3 (B/ A/ B/) c2 | F (3 (F/ G/ A/) G F | G (3 (G/ A/ B/) (A3/4 G/4) F | c (3 (B/ c/ d/) (c3/4 B/4) A | (B3/4 A/4) G F2 |]
+[V:A] C C =E F | F =E F C | C (3:2:2 E F/ G F | F =E F2 | C C =E F | F =E F C | C (3:2:2 E F/ G F | F =E F2 | E E E E | C F F =E | C C F E | C F =E2 | A, C =E F | F =E F C | C (3:2:2 E F/ G F | F =E F2 |]
+[V:T] A, C C A, | D C (C3/4 B,/4) A, | E (3 (B,/ C/ D/) C C | (D3/4 C/4) B, A,2 | A, C C A, | D C (C3/4 B,/4) A, | E (3 (B,/ C/ D/) C C | (D3/4 C/4) B, A,2 | A, A, A, G, | A, C C C | A, A, A, G, | A, F, G,2 | F, C C A, | D C (C3/4 B,/4) A, | E (3 (B,/ C/ D/) C C | (D3/4 C/4) B, A,2 |]
+[V:B] F, A,, C, D, | B,, C, F, F, | A, G, =E, F, | B,, C, F,2 | F, A,, C, D, | B,, C, F, F, | A, G, =E, F, | B,, C, F,2 | A,, C, E, E, | F, A,, C, C, | F, E, D, E, | (F,/ E,/) D, C,2 | D, A,, C, D, | B,, C, F, F, | A, G, =E, F, | B,, C, F,2 |]

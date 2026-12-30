@@ -1,0 +1,16 @@
+X:1
+T:I DO BELIEVE
+%%metre CM
+M:3/2
+L:1/4
+Q:1/4=150
+K:F
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F2 | E G G2 G2 | F A A2 A2 | G A B2 d2 | c4 (A c) | c B B2 (G B) | B A A2 (F A) | A G B2 (E G) | F4 |]
+[V:A] C2 | C E E2 E2 | F F F2 F2 | E F F2 F2 | F4 (F A) | A G G2 (E G) | G F F2 (C F) | D D D2 C2 | F4 |]
+[V:T] A,2 | G, B, B,2 B,2 | A, C C2 C2 | C C B,2 B,2 | A,4 C2 | C C C2 C2 | C C C2 (A, C) | B, B, B,2 (G, B,) | A,4 |]
+[V:B] F,2 | C, C, C,2 C,2 | F, F, F,2 F,2 | C, F, D,2 B,,2 | F,4 F,2 | C, C, C,2 C,2 | F, F, F,2 F,2 | B,, B,, B,,2 C,2 | F,4 |]

@@ -1,0 +1,15 @@
+X:1
+T:ST. COLUMBA
+%%metre CM
+M:3/4
+L:1/4
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] (E/ F/) | G2 A | B2 (A/ B/) | G2 F | E2 (E/ F/) | G2 A | B2 (A/ B/) | B3 | B2 B | e2 c | B2 A | G2 F | E2 G | B2 A | G2 F | (E2- E) | E2 |]
+[V:A] B, | E2 E | D2 (E/ F/) | E2 D | B,2 (E/ F/) | E2 E | E2 C | (E2 F) | G2 (G/ F/) | E2 F | G2 F | E2 D | C2 D | E2 E | E2 D | (E2- C) | B,2 |]
+[V:T] (G,/ A,/) | B,2 A, | F,2 (E,/ B,/) | B,2 (B,/ A,/) | G,2 (G,/ A,/) | B,2 C | B,2 E, | (G,2 A,) | B,2 B, | C2 A, | G,2 C | B,3/2 C/ D | E2 D | B,2 C | B,2 A, | (G,2 A,) | G,2 |]
+[V:B] E, | E, D, C, | D,2 (C,/ D,/) | (E, G,,) B,, | E,2 C, | B,,2 A,, | G,,2 A,, | E,3 | E,2 (E,/ D,/) | C,2 D, | E,2 F, | G,3/2 A,/ B, | C2 B, | (G, G,,) A,, | B,,2 B,, | E,3 | E,2 |]

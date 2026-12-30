@@ -1,0 +1,15 @@
+X:1
+T:MY ANCHOR HOLDS
+%%metre 7.7.7.7.7.7+7.7.7.7.8
+M:4/4
+L:1/4
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G3/4 G/4 | c3/2 G/ E F | G3 G3/4 G/4 | A3/2 A/ A A | G3 G3/4 G/4 | B3/2 B/ A G | c3 c3/4 c/4 | c3/2 c/ A d | d3 G3/4 G/4 | c3/2 c/ d d | e3 d3/4 d/4 | c3/2 d/ c B | c3 G3/4 G/4 | c3/2 c/ c c | c3 G3/4 G/4 | d3/2 d/ d d | d3 G3/4 G/4 | c3/2 c/ c _B | A3 A3/4 A/4 | d3/2 e/ d c | B3 G3/4 G/4 | c2 c2 | c3 d | e2 d2 | c3 |]
+[V:A] G3/4 G/4 | c3/2 G/ E F | G3 E3/4 E/4 | F3/2 F/ F F | E3 E3/4 E/4 | F3/2 F/ F F | E3 G3/4 G/4 | ^F3/2 F/ F F | G3 F3/4 F/4 | E3/2 E/ G G | G3 F3/4 F/4 | E3/2 F/ E D | E3 F3/4 F/4 | E3/2 F/ G A | (G F E) G3/4 G/4 | G3/2 G/ G G | G3 F3/4 F/4 | E3/2 F/ G G | F3 F3/4 F/4 | ^F3/2 F/ F F | G3 F3/4 F/4 | E F G F | E G E F | G2 F2 | E3 |]
+[V:T] G,3/4 G,/4 | C3/2 G,/ E, F, | G,3 C3/4 C/4 | C3/2 C/ C C | C3 C3/4 C/4 | G,3/2 G,/ B, B, | C3 C3/4 C/4 | A,3/2 A,/ C C | B,3 B,3/4 B,/4 | C3/2 C/ B, B, | C3 A,3/4 A,/4 | G,3/2 G,/ G, G, | G,3 B,3/4 B,/4 | C3/2 C/ C C | G,3 C3/4 C/4 | B, C D C | B, B, B, G,3/4 G,/4 | G,3/2 G,/ C C | C3 C3/4 C/4 | C3/2 B,/ A, A, | G,3 B,3/4 B,/4 | C2 C2 | E3 D | C2 B,2 | C3 |]
+[V:B] G,3/4 G,/4 | C3/2 G,/ E, F, | G,3 C,3/4 C,/4 | F,3/2 F,/ F, F, | C,3 C,3/4 C,/4 | G,3/2 G,/ G, G, | C,3 E,3/4 E,/4 | D,3/2 D,/ D, D, | G,3 G,3/4 G,/4 | C,3/2 C,/ G, G, | C3 F,3/4 F,/4 | G,3/2 G,/ G, G,, | C,3 G,3/4 G,/4 | C,3/2 D,/ E, F, | (E, D, C,) E,3/4 E,/4 | G, A, B, A, | G, F, D, B,,3/4 B,,/4 | C,3/2 D,/ E, E, | F,3 F,3/4 E,/4 | D,3/2 D,/ D, D, | G,,3 G,3/4 G,/4 | C, D, E, D, | C, E, A, ^G, | G,2 G,2 | C,3 |]

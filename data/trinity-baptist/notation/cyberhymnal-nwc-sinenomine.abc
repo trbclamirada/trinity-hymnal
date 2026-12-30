@@ -1,0 +1,11 @@
+X:1
+T:SINE NOMINE
+%%metre 10. 10. 10. 4. 4.
+M:4/4
+L:1/4
+K:G
+V:S clef=treble
+V:B clef=bass
+%%score S B
+[V:S] z d B A | G3 D | E G A D | B3 B | A3 G | F2 F2 | G A F E | D3 D | G2 G2 | d3 d | c d c/ B/ A/ G/ | A2 d2 | e d/ c/ d2 | G3 A/ B/ | c B A2 | G4 |]
+[V:B] G,, B,, C, D, | E, D, C, B,, | C, B,, A,, D, | G, B, A, G, | F, G, F, E, | D, E, D, ^C, | B,, F,, G,, A,, | D, E, D, C, | B,, C, B,, A,, | G,, A,, G,, F,, | E,, F,, G,, A,, | D, C, B,, G,, | C, A,, B,, C,/ D,/ | E, D, C, B,, | A,, B,,/ C,/ D, D,, | G,,4 |]

@@ -1,0 +1,16 @@
+X:1
+T:FRANCES
+%%metre 8.8.6.8.8.6
+M:4/4
+L:1/4
+Q:1/4=110
+K:A
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] E | A3/2 B/ A E | C D E A | c3/2 d/ c E | F G A c | c3/2 B/ B ^D | E3 E | B3/2 A/ G A | B c d E | c3/2 B/ A B | c d e E | F d c B | A3 |]
+[V:A] E | A3/2 B/ A E | A, B, C C | E3/2 F/ E E | D D C E | ^D3/2 D/ D B, | B,3 E | E3/2 E/ E C | E E E E | E3/2 E/ E E | E G A E | D F E D | C3 |]
+[V:T] E, | A,3/2 B,/ A, E, | E, A, A, E, | A,3/2 A,/ A, A, | A, E, E, A, | A,3/2 A,/ A, A, | G,3 E, | D3/2 C/ B, A, | G, A, B, E, | E3/2 D/ C G, | A, A, C A, | A, A, A, G, | A,3 |]
+[V:B] E, | A,3/2 B,/ A, E, | A,, A,, A,, A,, | A,,3/2 A,,/ A,, C, | D, B,, A,, A,, | B,,3/2 B,,/ B,, B,, | E,3 E, | E,3/2 E,/ E, E, | E, E, E, E, | A,3/2 G,/ A, E, | A, A, C C, | D, B,, E, E, | A,,3 |]

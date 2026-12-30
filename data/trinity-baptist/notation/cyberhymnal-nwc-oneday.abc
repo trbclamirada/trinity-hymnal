@@ -1,0 +1,16 @@
+X:1
+T:ONE DAY
+%%metre 11.10.11.10.(with refrain)
+M:9/4
+L:1/4
+Q:1/4=190
+K:Db
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] A F G A3 B2 c | d c B A3 F3 | G E F G3 F2 G | A A G F6 | A F G A3 B2 c d c B A3 F3 | E A B c3 B2 A | B E B (A3 A3) || d B d c3 G3 | B c B A3 F3 | A G F B3 B2 B | d c B (e3 e3) | d B d c2 G G3 B c e d3 A3 | B B B e3 B2 d | c A e d6 |]
+[V:A] F D E F3 F2 F | F F F F3 D3 | C C D E3 D2 E | C D E D6 | F D E F3 F2 F F F F F3 D3 | C E E E3 E2 E | D D D (C3 G3) || F F F G3 C3 | C C C D3 D3 | D C D D3 =D2 D | F E E (E3 G3) | F F F G2 E E3 G G G F3 F3 | G G A =G3 G2 G | G G G F6 |]
+[V:T] A, A, A, D3 D2 A, | A, A, A, D3 A,3 | A, A, A, A,3 A,2 A, | A, A, A, A,6 | A, A, A, D3 D2 A, A, A, A, D3 A,3 | A, A, =G, A,3 G,2 A, | =G, G, G, (A,3 A,3) || A, A, A, A,3 A,3 | G, A, G, F,3 A,3 | A, A, A, G,3 A,2 A, | =G, A, G, (A,3 A,3) | A, A, A, A,2 C C3 C E C D3 D3 | D D =D E3 E2 D | D C C D6 |]
+[V:B] D, D, D, D,3 D,2 D, | D, D, D, D,3 D,3 | A,, A,, A,, C,3 A,,2 A,, | A,, B,, C, D,6 | D, D, D, D,3 D,2 D, D, D, D, D,3 D,3 | E, C, B,, A,,3 B,,2 C, | E, E, E, (A,,3 C,3) || D, D, D, E,3 A,,3 | A,, A,, A,, D,3 D,3 | F, E, D, G,3 F,2 B,, | E, E, D, (C,3 A,,3) | D, D, D, E,2 A, A,3 A, A, A, D,3 D,3 | G, G, F, E,3 E,2 E, | A, A, A, D,6 |]

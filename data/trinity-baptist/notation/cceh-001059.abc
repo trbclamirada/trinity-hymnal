@@ -1,0 +1,15 @@
+X:1
+T:THY GOD REIGNETH*
+%%metre 7.4.7.4.7.7.7.4.4
+M:4/4
+L:1/4
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] F =E F3/2 D/ | (E/ F/) (G/ A/) B2 | B2 G2 | F F z2 | F =E F3/2 F/ | (G/ A/) (B/ c/) d2 | c2 B2 | A F z2 | F A c3/2 c/ | (B/ A/) (G/ A/) B2 | F A c3/2 c/ | (d/ c) =E/ F2 | F =E F3/2 F/ | (G/ A/) (B/ c/) d2 | d2 d2 | e e z2 | e2 A2 | B B |]
+[V:A] D ^C D3/2 D/ | (E/ F/) (G/ A/) B2 | G2 E2 | D C z2 | D ^C D3/2 D/ | (E/ F/) (G/ A/) B2 | A2 G2 | F F z2 | E E E3/2 E/ | D E D2 | C F F3/2 F/ | =E3/2 C/ (C3/2 _E/) | D ^C D3/2 D/ | (E/ F/) G _G2 | G2 _A2 | A G z2 | G2 F2 | F F |]
+[V:T] B, G, F,3/2 D,/ | (E,/ F,/) (G,/ A,/) B,2 | z4 | B, C B, A, | B, G, F,3/2 F,/ | (G,/ A,/) (B,/ C/) D2 | z4 | C D C B, | A, C A,3/2 F,/ | F, G, F,2 | A, C A,3/2 A,/ | B,3/2 B,/ A,2 | B, G, F,3/2 F,/ | (G,/ A,/) (B,/ A,/) (A, C) | =B,2 B,2 | C C z2 | A,2 E2 | D D |]
+[V:B] B,, B,, B,,3/2 D,/ | (E,/ F,/) (G,/ A,/) B,2 | z4 | B,, E, D, C, | B,, B,, B,,3/2 B,,/ | (E,/ F,/) (G,/ A,/) B,2 | z4 | F, B, A, G, | F, F, F,3/2 F,/ | B,, B,, B,,2 | F, F, F,3/2 F,/ | G, C,/- C,/ (F,/ E,/ D,/ C,/) | B,, B,, B,,3/2 D,/ | E, E, D,2 | G,2 F,2 | E, E, z2 | F,2 F,2 | B,, B,, |]

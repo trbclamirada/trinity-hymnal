@@ -1,0 +1,16 @@
+X:1
+T:I WILL SING THE WONDROUS STORY
+%%metre 8. 7. 8. 7. (with refrain)
+M:3/4
+L:1/4
+Q:1/4=94
+K:Eb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] G3/4 A/4 | B3/2 B/ c3/4 B/4 | e B B3/4 B/4 | B3/2 B/ c3/4 B/4 | B2 G3/4 A/4 | B3/2 B/ c3/4 B/4 | e B B3/4 e/4 | d3/2 B/ A3/4 F/4 | E2 (3 (B/ c/) d/ | e2- e3/4 e/4 d3/4 c/4 | B2 G B3/4 B/4 | B2- B3/4 B/4 c3/4 B/4 | B2- B/ z/ (B/ c/) d/ | e2- e3/4 e/4 d3/4 c/4 | B2 G B3/4 e/4 | d2- d3/4 B/4 A3/4 F/4 | E2- E |]
+[V:A] E3/4 F/4 | G3/2 G/ A3/4 G/4 | G G G3/4 G/4 | A3/2 A/ A3/4 A/4 | G2 E3/4 F/4 | G3/2 G/ A3/4 G/4 | G G G3/4 G/4 | F3/2 D/ D3/4 D/4 | E2 (3 (B/ =A/) _A/ | G2- G3/4 G/4 B3/4 A/4 | G2 E G3/4 G/4 | (A A3/4 A/4 A3/4) A/4 A3/4 A/4 | (G3/4 G/4 G3/4 G/4 G/) z/ (B/ =A/) _A/ | G2- G3/4 G/4 B3/4 A/4 | G2 E G3/4 G/4 | F2- F3/4 D/4 D3/4 D/4 | (B,3/4 B,/4 C3/4 C/4 B,) |]
+[V:T] B,3/4 B,/4 | E3/2 E/ E3/4 E/4 | B, E E3/4 E/4 | D3/2 D/ D3/4 D/4 | E2 B,3/4 B,/4 | E3/2 E/ E3/4 E/4 | B, E E3/4 B,/4 | B,3/2 B,/ F,3/4 A,/4 | G,2 z | z (B,3/4 B,/4 B,3/4) z/4 z | z3/4 (E/4 E3/4 E/4) (B,3/4 B,/4) z | (D3/4 D/4 D3/4) z/4 z z | z3/4 (E/4 E3/4 E/4 E) z3/2 | z (B,3/4 B,/4 B,3/4) z/4 z | z3/4 (E/4 E3/4 E/4) (B,3/4 B,/4) z | z (B,3/4 B,/4 B,3/4) B,/4 F,3/4 A,/4 | (G,3/4 G,/4 A,3/4 A,/4 G,) |]
+[V:B] E,3/4 E,/4 | E,3/2 E,/ E,3/4 E,/4 | E, E, E,3/4 E,/4 | F,3/2 F,/ B,,3/4 B,,/4 | E,2 E,3/4 E,/4 | E,3/2 E,/ E,3/4 E,/4 | E, E, E,3/4 E,/4 | B,,3/2 B,,/ B,,3/4 B,,/4 | E,2 z | z (E,3/4 E,/4 E,3/4) z/4 z | z3/4 (E,/4 E,3/4 E,/4) (E,3/4 E,/4) z | (B,,3/4 B,,/4 B,,3/4) z/4 z z | z3/4 (E,/4 E,3/4 E,/4 E,) z3/2 | z (E,3/4 E,/4 E,3/4) z/4 z | z3/4 (E,/4 E,3/4 E,/4) (E,3/4 E,/4) z | z (B,,3/4 B,,/4 B,,3/4) B,,/4 A,,3/4 A,,/4 | E,2- E, |]

@@ -1,0 +1,16 @@
+X:1
+T:SHORTLE
+%%metre 8.8.6 D repeat
+M:4/4
+L:1/4
+Q:1/4=110
+K:C
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] (C/ E/) | G G A B | c3/2 G/ G (E/ G/) | A A B c | d3/2 G/ G c | B G A3/2 B/ | G3 (G/ E/) | C E G ^G | B3/2 A/ A (A/ F/) | D F A d | e3/2 d/ d B | c G B A | G C G F | E2 D2 | C3 |]
+[V:A] (C/ E/) | G C F F | E3/2 E/ E (E/ G/) | A D F E | F3/2 D/ D G | G D E (^F | G3) (G/ E/) | C C C E | F3/2 F/ F (A/ F/) | D D D F | F3/2 F/ F G | G G F F | D C D D | C2 (C B,) | C3 |]
+[V:T] (C,/ E,/) | G, G, G, G, | G,3/2 C/ C (E,/ G,/) | A, A, G, G, | G,3/2 B,/ B, C | D B, C (D | B,3) (G,/ E,/) | C, C C C | C3/2 C/ C (A,/ F,/) | D, D D A, | B,3/2 B,/ B, D | C C C C | B, G, A, A, | G,2 (G, F,) | E,3 |]
+[V:B] (C,/ E,/) | G, E, D, G,, | C,3/2 C,/ C, (E,/ G,/) | A, F, D, C, | B,,3/2 F,/ F, E, | D, D, D,3/2 D,/ | G,3 (G,/ E,/) | C, G, E, C, | F,3/2 F,/ F, (A,/ F,/) | D, A, F, D, | G,3/2 G,/ G, F, | E, E, F, F, | F, E, D, F, | G,2 G,,2 | C,3 |]

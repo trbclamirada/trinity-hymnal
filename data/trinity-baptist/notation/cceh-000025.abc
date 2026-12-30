@@ -1,0 +1,15 @@
+X:1
+T:LEONI
+%%metre 6.6.8.4
+M:4/4
+L:1/4
+K:Em
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] B, | E F G A | B3 G | A B c d | B3 F | G A B c | d F G c | B2 A2 | G3 G | B B B B | A3 (G/ F/) | (E/ F/) (G/ A/) B E | ^D3 B, | E F G A | B (A/ B/) c (B/ A/) | G2 F2 | E3 |]
+[V:A] B, | B, B, B, E | ^D3 =D | E E E D | D3 B, | B, D D E | D C B, E | D2 (D C) | B,3 D | D F E D | D3 B, | B, E D C | B,3 B, | B, B, B, D | D E E F | E2 ^D2 | B,3 |]
+[V:T] G, | G, F, E, E, | F,3 G, | (E,/ F,/) ^G, A, F, | G,3 ^D, | E, F, G, G, | G, A, G, G, | G,2 F,2 | G,3 B, | G, A, G, G, | F,3 A, | G, (E,/ F,/) G, F, | F,3 ^D, | E, ^D, E, F, | G, (E,/ ^G,/) A, C | B,2 (B, A,) | G,3 |]
+[V:B] E, | E, ^D, E, C, | B,,3 B,, | C, B,, A,, D, | G,,3 B,, | E, D, G, E, | B,, D, E, C, | D,2 D,2 | G,,3 G,, | G, ^D, E, B,, | D,3 D, | E, C, G,, A,, | B,,3 (B,,/ A,,/) | G,, B,, E, D, | G,, (C,/ B,,/) A,, A,, | B,,2 B,,2 | E,3 |]

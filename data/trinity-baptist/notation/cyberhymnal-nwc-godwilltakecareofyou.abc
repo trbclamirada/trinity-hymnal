@@ -1,0 +1,16 @@
+X:1
+T:GOD WILL TAKE CARE OF YOU
+%%metre C. M. (with refrain)
+M:6/8
+L:1/4
+Q:1/4=95
+K:Bb
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] D/ E/ =E/ (F/ B/) c/ | d c/ B3/2 | F/ A/ G/ E G/ | (F3/2 D3/2) | D/ E/ =E/ (F/ B/) c/ | d c/ B3/2 | F/ A/ G/ F c/ | B3 || B3/2 A G/ | G F/ F3/2 | F/ A/ G/ E3/2 | E/ G/ F/ D3/2 | F3/2 B B/ | (c/ B/) c/ d3/2 | c/ B/ G/ (F/ B/) A/ | B3 |]
+[V:A] B,/ C/ ^C/ (D/ F/) F/ | F E/ D3/2 | E/ E/ E/ C E/ | (D3/2 B,3/2) | B,/ C/ ^C/ (D/ F/) F/ | F E/ D3/2 | E/ E/ E/ E E/ | D3 || G3/2 F E/ | E D/ D3/2 | D/ F/ E/ C3/2 | C/ E/ D/ B,3/2 | D3/2 F F/ | G G/ ^F3/2 | G/ G/ E/ D A/ | (D/ B,/ E/ D3/2) |]
+[V:T] F,/ F,/ F,/ B, A,/ | B, A,/ F,3/2 | A,/ C/ B,/ A, A,/ | (B,3/2 F,3/2) | F,/ F,/ F,/ B, A,/ | B, A,/ F,3/2 | A,/ C/ B,/ A, A,/ | B,3 || B,3/2 B, B,/ | B, B,/ B,3/2 | F,/ F,/ F,/ A,3/2 | A,/ A,/ F,/ F,3/2 | B,3/2 B, B,/ | B, G,/ A,3/2 | G,/ B,/ B,/ B, F,/ | (F,/ D,/ G,/ F,3/2) |]
+[V:B] B,,/ B,,/ B,,/ (B,,/ D,/) F,/ | B, F,/ B,,3/2 | F,/ F,/ F,/ F, F,/ | B,,3 | B,,/ B,,/ B,,/ (B,,/ D,/) F,/ | B, F,/ B,,3/2 | F,/ F,/ F,/ F, F,/ | B,,3 || E,3/2 E, E,/ | B,, B,,/ B,,3/2 | F,/ F,/ F,/ F,3/2 | F,/ F,/ F,/ B,,3/2 | B,,3/2 D, D,/ | E, E,/ D,3/2 | E,/ E,/ E,/ F, F,/ | B,,3 |]

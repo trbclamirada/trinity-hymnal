@@ -1,0 +1,16 @@
+X:1
+T:FAR AND NEAR
+%%metre 8. 7. 8. 7. (with refrain)
+M:3/4
+L:1/4
+Q:1/4=140
+K:Ab
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+%%score (S A) (T B)
+[V:S] c2 c | (c B) A | A2 A | (B A) F | E2 E | A2 A | (c3/2 B/) A | B3 | c2 c | (c B) A | A2 A | (B A) F | E2 A | (c e) d | c2 B | A3 || e2 c | e2 c | d2 d | (d3/2 c/) B | c2 (c/ d/) | e2 e | (f e) c | B3 | c2 c | (c B) A | A2 A | (B A) F | E2 A | (c e) d | c2 B | A3 |]
+[V:A] E2 E | E2 E | F2 F | F2 D | C2 C | C2 C | E2 =D | E3 | E2 E | E2 E | F2 F | F2 D | C2 C | E2 F | E2 D | C3 || A2 A | A2 E | G2 G | (G3/2 A/) G | A2 A | A2 A | A2 A | G3 | E2 E | E2 E | F2 F | F2 D | C2 C | E2 F | E2 D | C3 |]
+[V:T] A,2 A, | (A, G,) A, | A,2 D | D2 A, | A,2 A, | E,2 E, | (A,3/2 B,/) B, | G,3 | A,2 A, | (A, G,) A, | A,2 D | D2 A, | A,2 A, | A,2 A, | A,2 G, | A,3 || C2 E | C2 A, | B,2 B, | E2 E | E2 (E/ B,/) | C2 C | (D C) E | E3 | A,2 A, | (A, G,) A, | A,2 D | D2 A, | A,2 A, | A,2 A, | A,2 G, | A,3 |]
+[V:B] A,,2 A,, | (A,, B,,) C, | D,2 D, | D,2 D, | A,,2 A,, | A,,2 A,, | (A,3/2 G,/) F, | E,3 | A,,2 A,, | (A,, B,,) C, | D,2 D, | D,2 D, | A,,2 A,, | (A,, C,) D, | E,2 E, | A,,3 || A,2 A, | A,2 A, | E,2 E, | E,2 E, | A,2 A, | A,2 A, | F,2 A, | E,3 | A,,2 A,, | (A,, B,,) C, | D,2 D, | D,2 D, | A,,2 A,, | A,, C, D, | E,2 E, | A,,3 |]
