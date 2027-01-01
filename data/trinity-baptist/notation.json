@@ -176,6 +176,19 @@
   "confident": true,
   "notes": []
  },
+ "15|": {
+  "file": "hymnshare-tISz5S4R5_3m.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "tISz5S4R5_3m",
+  "name": "Duke Street",
+  "meter": "L.M.",
+  "url": "https://hymnshare.org/tune/tISz5S4R5_3m/duke-street",
+  "key": "E♭ major",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": []
+ },
  "16|": {
   "file": "hymnshare-ZEwlPxQQMrke.musicxml",
   "source": "hymnshare",
@@ -4042,6 +4055,21 @@
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff."
   ]
  },
+ "279|": {
+  "file": "cceh-000032.abc",
+  "source": "cceh",
+  "from": "nwc",
+  "id": "000032",
+  "name": "JOANNA",
+  "meter": "11.11.11.11",
+  "url": "https://www.ccel.org/cceh/0000/x000032.htm",
+  "key": null,
+  "license": "Public domain (Christian Classics Ethereal Hymnary, ccel.org/cceh): free to use in any manner",
+  "confident": true,
+  "notes": [
+   "Converted from CCEH's NoteWorthy Composer file (version 1.50): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
  "280|FIRST TUNE": {
   "file": "cyberhymnal-nwc-veni.abc",
   "source": "cyberhymnal",
@@ -4432,6 +4460,21 @@
   "notes": [
    "Matched by the words or another name, not the book's tune name: the Cyber Hymnal sets “Open now thy gates of beauty” to Unser Herrscher, which the book calls NEANDER; the composer (Joachim Neander, 1680) agrees.",
    "Converted from the Cyber Hymnal's NoteWorthy Composer file (version 2.75): notes, barlines, ties and slurs as written there; the voices (SATB) were split from the chords on each staff; its repeat signs (or D.C./D.S. al Fine) are written out in full."
+  ]
+ },
+ "305|": {
+  "file": "hymnshare-qxd_H-L9N3BL.musicxml",
+  "source": "hymnshare",
+  "from": null,
+  "id": "qxd_H-L9N3BL",
+  "name": "Llangloffan",
+  "meter": "7.6.7.6 D.",
+  "url": "https://hymnshare.org/tune/qxd_H-L9N3BL/llangloffan",
+  "key": "G minor",
+  "license": "Public domain; compilation CC0 1.0 (hymnshare.org)",
+  "confident": true,
+  "notes": [
+   "The book's words did not fit the notes exactly: stanza 3, line 7: fewer syllables than notes (5 syllables, 7 notes): “I'll choose thy threshold,”; stanza 3, line 8: more syllables than notes (8 syllables, 6 notes): “rather than dwell in tents of sin.”"
   ]
  },
  "306|": {

@@ -710,6 +710,77 @@
   "notes": null
  },
  {
+  "number": 15,
+  "variant": null,
+  "type": "hymn",
+  "title": null,
+  "first_line": "Come, let us sing unto the Lord",
+  "topic": "GOD: HIS BEING, WORKS, AND WORD > The Glory of God > The Divine Perfections",
+  "section": "THE DIVINE PERFECTIONS",
+  "subsection": null,
+  "tune": "DUKE STREET",
+  "meter": "L. M.",
+  "key": "Eb major",
+  "key_signature": "3 flats",
+  "mode": "major",
+  "time_signature": "4/4",
+  "stanza_count": 7,
+  "has_refrain": false,
+  "refrain": null,
+  "amen": true,
+  "author": "PSALM 98, Associate Reformed Presbyterian Psalter, 1931",
+  "composer": "John Hatton, c. 1793",
+  "scripture_ref": "Psalm 98:1",
+  "scripture_text": "O sing unto the Lord a new song; for he hath done marvellous things...",
+  "stanzas": [
+   [
+    "Come, let us sing unto the Lord",
+    "New songs of praise with sweet accord;",
+    "For wonders great by him are done,",
+    "His hand and arm have vic'try won."
+   ],
+   [
+    "The great salvation of our God",
+    "Is seen through all the earth abroad;",
+    "Before the heathen's wond'ring sight",
+    "He hath revealed his truth and right."
+   ],
+   [
+    "He called to mind his truth and grace",
+    "In promise made to Israel's race;",
+    "And unto earth's remotest bound",
+    "Glad tidings of salvation sound."
+   ],
+   [
+    "All lands, to God lift up your voice;",
+    "Sing praise to him, with shouts rejoice;",
+    "With voice of joy and loud acclaim",
+    "Let all unite and praise his Name."
+   ],
+   [
+    "Praise God with harp, with harp sing praise,",
+    "With voice of psalms his glory raise;",
+    "With trumpets, cornets, gladly sing",
+    "And shout before the Lord, the King."
+   ],
+   [
+    "Let earth be glad, let billows roar",
+    "And all that dwell from shore to shore;",
+    "Let floods clap hands with one accord,",
+    "Let hills rejoice before the Lord."
+   ],
+   [
+    "For lo, he comes; at his command",
+    "All nations shall in judgment stand;",
+    "In justice robed and throned in light,",
+    "The Lord shall judge, dispensing right."
+   ]
+  ],
+  "copyright": null,
+  "pages": [],
+  "notes": null
+ },
+ {
   "number": 16,
   "variant": null,
   "type": "hymn",
@@ -17292,6 +17363,65 @@
   "notes": null
  },
  {
+  "number": 279,
+  "variant": null,
+  "type": "hymn",
+  "title": null,
+  "first_line": "O thou who the Shepherd of Israel art",
+  "topic": "THE CHURCH > The Church of Christ",
+  "section": "THE CHURCH OF CHRIST",
+  "subsection": null,
+  "tune": "JOANNA",
+  "meter": "11. 11. 11. 11.",
+  "key": "Ab major",
+  "key_signature": "4 flats",
+  "mode": "major",
+  "time_signature": "3/4",
+  "stanza_count": 5,
+  "has_refrain": false,
+  "refrain": null,
+  "amen": true,
+  "author": "From PSALM 80:1-3, 8-9, 16-19; Associate Reformed Presbyterian Psalter, 1931",
+  "composer": "Welsh hymn melody",
+  "scripture_ref": "Psalm 80:1",
+  "scripture_text": "Give ear, O Shepherd of Israel, thou that leadest Joseph like a flock...",
+  "stanzas": [
+   [
+    "O thou who the Shepherd of Israel art,",
+    "Give ear to our pray'r and thy favor impart;",
+    "Thou leader of Joseph, thou guide of his way,",
+    "'Mid cherubim dwelling, thy glory display."
+   ],
+   [
+    "In Ephraim's, Manasseh's and Benjamin's sight,",
+    "O come thou and save us; awake in thy might.",
+    "O God, give us favor, restore to thy grace;",
+    "And then we shall live in the light of thy face."
+   ],
+   [
+    "From Egypt's dark border a vine thou didst take;",
+    "Destroying the heathen didst room for it make.",
+    "Where planted it grew at thy sov'reign command,",
+    "With roots deeply set and boughs filling the land."
+   ],
+   [
+    "The axe hews it down; it is burned in the fire;",
+    "They perish, rebuked in thy terrible ire.",
+    "O lay then thy hand on the Man of thy might,",
+    "The Son of Man made to stand strong in thy sight."
+   ],
+   [
+    "No more shall we wander, delighting in shame;",
+    "Revive us, O Lord, we will call on thy Name.",
+    "O Lord God of Hosts, us restore to thy grace.",
+    "And then we shall live in the light of thy face."
+   ]
+  ],
+  "copyright": null,
+  "pages": [],
+  "notes": "For a higher setting of this tune, see No. 79"
+ },
+ {
   "number": 280,
   "variant": "FIRST TUNE",
   "type": "hymn",
@@ -18850,6 +18980,75 @@
   "copyright": null,
   "pages": [],
   "notes": null
+ },
+ {
+  "number": 305,
+  "variant": null,
+  "type": "hymn",
+  "title": null,
+  "first_line": "O Lord of Hosts, how lovely the place where thou dost dwell",
+  "topic": "THE CHURCH > The Lord's House",
+  "section": "THE LORD'S HOUSE",
+  "subsection": null,
+  "tune": "LLANGLOFFAN",
+  "meter": "7. 6. 7. 6. D.",
+  "key": "G minor",
+  "key_signature": "2 flats",
+  "mode": "minor",
+  "time_signature": "4/4",
+  "stanza_count": 4,
+  "has_refrain": false,
+  "refrain": null,
+  "amen": true,
+  "author": "From PSALM 84; Associate Reformed Presbyterian Psalter, 1931",
+  "composer": "Welsh hymn melody",
+  "scripture_ref": "Psalm 84:1",
+  "scripture_text": "How amiable are thy tabernacles, O Lord of hosts!",
+  "stanzas": [
+   [
+    "O Lord of Hosts, how lovely",
+    "the place where thou dost dwell!",
+    "Thy tabernacles holy",
+    "in pleasantness excel.",
+    "My soul is longing, fainting,",
+    "Jehovah's courts to see;",
+    "My heart and flesh are crying,",
+    "O living God, for thee."
+   ],
+   [
+    "Blest who thy house inhabit,",
+    "they ever give thee praise;",
+    "Blest all whom thou dost strengthen,",
+    "who love the sacred ways.",
+    "So they from strength unwearied",
+    "go forward unto strength,",
+    "Till they appear in Zion",
+    "before the Lord at length."
+   ],
+   [
+    "O hear, Lord God of Jacob,",
+    "to me an answer yield;",
+    "The face of thine Anointed,",
+    "behold, O God, our shield.",
+    "One day excels a thousand",
+    "if spent thy courts within;",
+    "I'll choose thy threshold,",
+    "rather than dwell in tents of sin."
+   ],
+   [
+    "Our sun and shield, Jehovah,",
+    "will grace and glory give;",
+    "No good will he deny them",
+    "that uprightly do live.",
+    "O God of Hosts, Jehovah,",
+    "how blest is ev'ry one",
+    "Who confidence reposes",
+    "on thee, O Lord, alone."
+   ]
+  ],
+  "copyright": null,
+  "pages": [],
+  "notes": "St. 1, line 1, alt."
  },
  {
   "number": 306,
