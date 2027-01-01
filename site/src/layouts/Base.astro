@@ -39,6 +39,7 @@ const url = new URL(Astro.url.pathname, Astro.site), image = new URL('/og-image.
     <div class="icons"><button id="theme" type="button" aria-label="Switch between light and dark" title="Light or dark" onclick="toggleTheme()"></button><button id="find" type="button">Search <kbd>/</kbd></button></div>
   </header>
   <main class={wide ? 'wide' : ''}><slot /></main>
+  <footer class="foot"><a href="https://github.com/trbclamirada/trinity-hymnal">Source on GitHub</a></footer>
   <dialog id="search" aria-label="Search">
     <form method="dialog"><input id="q" type="search" placeholder="Number, title, tune, author or any words" autocomplete="off" aria-label="Search the hymnals" /><button>Close</button></form>
     <ol id="hits"></ol>
