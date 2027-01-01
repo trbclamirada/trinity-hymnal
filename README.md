@@ -25,3 +25,12 @@ so it is not offered there.
 Every push to `main` is built and published by Cloudflare (Workers & Pages → trbc-hymnal → Settings → Build): root directory `site`, build
 command `npm run build`, deploy command `npx wrangler deploy`. Cloudflare's GitHub app must have access to this repository (GitHub →
 trbclamirada → Settings → GitHub Apps → Cloudflare Workers and Pages). `npm run deploy` still publishes by hand, until the next push replaces it.
+
+## License
+
+To the extent possible under law, the work in this repository is dedicated to the public domain under [CC0 1.0](LICENSE). That does not cover
+what others made:
+
+- The fonts in `site/public/fonts/` (Leland and Liberation Serif) are under the SIL Open Font License; their license files are beside them.
+- The hymns are in the public domain, and their notation comes from public-domain and CC0 sources. Each tune's source and terms are in
+  `data/<id>/notation.json`. The Cyber Hymnal™ asks to be credited, with a link to <http://hymntime.com/tch/>.
